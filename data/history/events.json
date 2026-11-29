@@ -11515,5 +11515,101 @@
       }
     ],
     "at": "2026-11-28T19:57:37+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#80LP8PCVJ",
+    "name": "paraDOXX",
+    "arena": "Little Prince's Tavern",
+    "raw": "Arena_L17",
+    "at": "2026-11-29T01:14:41+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#80LP8PCVJ",
+    "name": "paraDOXX",
+    "cards": [
+      {
+        "name": "Giant Snowball",
+        "level": 16
+      }
+    ],
+    "at": "2026-11-29T01:14:41+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2QQG2QPCY",
+    "name": "Clasher",
+    "cards": [
+      {
+        "name": "Spirit Empress",
+        "level": 12
+      }
+    ],
+    "at": "2026-11-29T01:14:41+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#J2LGV98JU",
+    "name": "dibil",
+    "cards": [
+      {
+        "name": "Barbarians",
+        "level": 10
+      },
+      {
+        "name": "Three Musketeers",
+        "level": 10
+      },
+      {
+        "name": "Minion Horde",
+        "level": 10
+      },
+      {
+        "name": "Rascals",
+        "level": 10
+      },
+      {
+        "name": "Night Witch",
+        "level": 10
+      }
+    ],
+    "at": "2026-11-29T01:14:41+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9282CQQ90",
+    "name": "Чушпан",
+    "cards": [
+      {
+        "name": "Valkyrie",
+        "level": 12
+      }
+    ],
+    "at": "2026-11-29T01:14:41+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VUR0YRJLV",
+    "name": "EEEE.",
+    "cards": [
+      {
+        "name": "Barbarians",
+        "level": 13
+      },
+      {
+        "name": "Baby Dragon",
+        "level": 8
+      },
+      {
+        "name": "Freeze",
+        "level": 8
+      },
+      {
+        "name": "Electro Dragon",
+        "level": 8
+      }
+    ],
+    "at": "2026-11-29T01:14:41+00:00"
   }
 ]
