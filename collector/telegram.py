@@ -77,7 +77,7 @@ class WarDay:
 
 
 class WarMessages:
-    SITE = "https://swaga-team.github.io/"
+    SITE = "https://swagateam.site/"
     TOP = 5
     PLACES = {1: "🥇", 2: "🥈", 3: "🥉"}
 
