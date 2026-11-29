@@ -11611,5 +11611,138 @@
       }
     ],
     "at": "2026-11-29T01:14:41+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#U0QJL29PY",
+    "name": "egor",
+    "cards": [
+      {
+        "name": "Wizard",
+        "level": 13
+      }
+    ],
+    "at": "2026-11-29T08:47:48+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YGQU2GCJR",
+    "name": "Fen1ks",
+    "cards": [
+      {
+        "name": "Rune Giant",
+        "level": 12
+      }
+    ],
+    "at": "2026-11-29T08:47:48+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#22JLP29RV",
+    "name": "Kale",
+    "cards": [
+      "P.E.K.K.A"
+    ],
+    "at": "2026-11-29T08:47:48+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "arena": "Royal Crypt",
+    "raw": "Arena_L3",
+    "at": "2026-11-29T08:47:48+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "cards": [
+      {
+        "name": "Arrows",
+        "level": 13
+      },
+      {
+        "name": "Bandit",
+        "level": 12
+      },
+      {
+        "name": "Mortar",
+        "level": 11
+      },
+      {
+        "name": "Fireball",
+        "level": 10
+      },
+      {
+        "name": "Skeleton Army",
+        "level": 10
+      },
+      {
+        "name": "Goblin Gang",
+        "level": 10
+      },
+      {
+        "name": "Electro Wizard",
+        "level": 10
+      },
+      {
+        "name": "Lava Hound",
+        "level": 10
+      },
+      {
+        "name": "Battle Ram",
+        "level": 9
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 9
+      },
+      {
+        "name": "Rocket",
+        "level": 9
+      },
+      {
+        "name": "Firecracker",
+        "level": 9
+      },
+      {
+        "name": "Guards",
+        "level": 9
+      },
+      {
+        "name": "Rune Giant",
+        "level": 9
+      },
+      {
+        "name": "Bowler",
+        "level": 9
+      }
+    ],
+    "at": "2026-11-29T08:47:48+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VC298L8UV",
+    "name": "ink",
+    "cards": [
+      {
+        "name": "Prince",
+        "level": 9
+      },
+      {
+        "name": "Goblin Gang",
+        "level": 8
+      },
+      {
+        "name": "X-Bow",
+        "level": 8
+      },
+      {
+        "name": "Skeleton Barrel",
+        "level": 2
+      }
+    ],
+    "at": "2026-11-29T08:47:48+00:00"
   }
 ]
