@@ -9427,7 +9427,7 @@
       0
     ],
     "Barbarian Barrel": [
-      10,
+      11,
       0
     ],
     "Balloon": [
@@ -9755,7 +9755,7 @@
       0
     ],
     "Mega Knight": [
-      11,
+      12,
       0
     ],
     "Valkyrie": [
@@ -11655,7 +11655,7 @@
       0
     ],
     "Minion Horde": [
-      10,
+      11,
       0
     ],
     "Magic Archer": [
@@ -11747,7 +11747,7 @@
       0
     ],
     "Goblin Curse": [
-      10,
+      11,
       0
     ],
     "Goblin Drill": [
@@ -17963,6 +17963,10 @@
     "Ram Rider": [
       10,
       0
+    ],
+    "Wall Breakers": [
+      9,
+      1
     ]
   },
   "#VGVQG0CVG": {
@@ -18647,7 +18651,7 @@
       0
     ],
     "Valkyrie": [
-      9,
+      10,
       1
     ],
     "Goblin Curse": [
@@ -18679,7 +18683,7 @@
       0
     ],
     "Goblin Hut": [
-      7,
+      8,
       0
     ],
     "Mega Minion": [
@@ -18751,11 +18755,11 @@
       0
     ],
     "Guards": [
-      7,
+      8,
       0
     ],
     "Skeleton Army": [
-      9,
+      10,
       0
     ],
     "Goblin Barrel": [
@@ -18843,7 +18847,7 @@
       0
     ],
     "Rune Giant": [
-      8,
+      9,
       0
     ],
     "Prince": [
@@ -18863,7 +18867,7 @@
       0
     ],
     "Hunter": [
-      6,
+      8,
       0
     ],
     "Zappies": [
@@ -18871,16 +18875,24 @@
       0
     ],
     "Golem": [
-      7,
+      8,
       0
     ],
     "X-Bow": [
-      7,
+      8,
       0
     ],
     "Wall Breakers": [
       9,
       1
+    ],
+    "Furnace": [
+      8,
+      0
+    ],
+    "Minion Horde": [
+      6,
+      0
     ]
   },
   "#PLUQRR22G": {
@@ -25047,7 +25059,7 @@
       0
     ],
     "Elixir Golem": [
-      7,
+      8,
       0
     ],
     "Mirror": [
@@ -25888,6 +25900,10 @@
     ],
     "Furnace": [
       3,
+      0
+    ],
+    "Hunter": [
+      6,
       0
     ]
   },
@@ -28305,7 +28321,7 @@
       1
     ],
     "Hunter": [
-      13,
+      14,
       0
     ],
     "Ram Rider": [
@@ -28685,7 +28701,7 @@
       1
     ],
     "Goblin Demolisher": [
-      14,
+      15,
       0
     ],
     "Fisherman": [
@@ -30767,7 +30783,7 @@
       0
     ],
     "The Log": [
-      13,
+      14,
       0
     ],
     "Rune Giant": [
@@ -32831,7 +32847,7 @@
       0
     ],
     "Rage": [
-      9,
+      10,
       0
     ],
     "Elixir Collector": [
@@ -33381,7 +33397,7 @@
       0
     ],
     "Goblin Curse": [
-      12,
+      13,
       0
     ],
     "Spirit Empress": [
@@ -33776,6 +33792,10 @@
     ],
     "Bowler": [
       9,
+      0
+    ],
+    "Rune Giant": [
+      8,
       0
     ]
   },

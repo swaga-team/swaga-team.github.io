@@ -11744,5 +11744,149 @@
       }
     ],
     "at": "2026-11-29T08:47:48+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#GU0VGJCJC",
+    "name": "тайный хомячёк",
+    "cards": [
+      {
+        "name": "Goblin Demolisher",
+        "level": 15
+      },
+      {
+        "name": "Hunter",
+        "level": 14
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#Q80220028",
+    "name": "end",
+    "cards": [
+      {
+        "name": "Goblin Curse",
+        "level": 13
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#J2LGV98JU",
+    "name": "dibil",
+    "cards": [
+      {
+        "name": "The Log",
+        "level": 14
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#222YY9YCC",
+    "name": "king abolfazl",
+    "cards": [
+      {
+        "name": "Mega Knight",
+        "level": 12
+      },
+      {
+        "name": "Barbarian Barrel",
+        "level": 11
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      {
+        "name": "Minion Horde",
+        "level": 11
+      },
+      {
+        "name": "Goblin Curse",
+        "level": 11
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#LVP2CL9RQ",
+    "name": "rawrr",
+    "cards": [
+      {
+        "name": "Rage",
+        "level": 10
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "cards": [
+      {
+        "name": "Elixir Golem",
+        "level": 8
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "promoted",
+    "tag": "#V0RCP20LR",
+    "name": "Clasher",
+    "role": "elder",
+    "previous": "member",
+    "at": "2026-11-29T17:45:30+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJQQLCJP8",
+    "name": "Генри lll",
+    "cards": [
+      {
+        "name": "Valkyrie",
+        "level": 10
+      },
+      {
+        "name": "Skeleton Army",
+        "level": 10
+      },
+      {
+        "name": "Rune Giant",
+        "level": 9
+      },
+      {
+        "name": "Goblin Hut",
+        "level": 8
+      },
+      {
+        "name": "Guards",
+        "level": 8
+      },
+      {
+        "name": "Hunter",
+        "level": 8
+      },
+      {
+        "name": "Golem",
+        "level": 8
+      },
+      {
+        "name": "X-Bow",
+        "level": 8
+      }
+    ],
+    "at": "2026-11-29T17:45:30+00:00"
   }
 ]
