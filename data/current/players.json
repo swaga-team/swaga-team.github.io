@@ -95,13 +95,13 @@
     "expLevel": 69,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 3831,
-    "losses": 2142,
-    "battleCount": 5973,
+    "wins": 3833,
+    "losses": 2143,
+    "battleCount": 5976,
     "threeCrownWins": 1099,
     "warDayWins": 30,
     "clanCardsCollected": 92376,
-    "totalDonations": 42933,
+    "totalDonations": 43007,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 3,
       "trophies": 0,
@@ -119,13 +119,6 @@
     },
     "currentDeck": [
       {
-        "name": "Dart Goblin",
-        "rarity": "rare",
-        "elixirCost": 3,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png"
-      },
-      {
         "name": "Valkyrie",
         "rarity": "rare",
         "elixirCost": 4,
@@ -133,54 +126,61 @@
         "icon": "https://api-assets.clashroyale.com/cardevolutions/300/0lIoYf3Y_plFTzo95zZL93JVxpfb3MMgFDDhgSDGU9A.png"
       },
       {
-        "name": "Firecracker",
+        "name": "Ice Spirit",
         "rarity": "common",
+        "elixirCost": 1,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
+      },
+      {
+        "name": "Goblin Barrel",
+        "rarity": "epic",
         "elixirCost": 3,
         "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/c1rL3LO1U2D9-TkeFfAC18gP3AO8ztSwrcHMZplwL2Q.png"
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/CoZdp5PpsTH858l212lAMeJxVJ0zxv9V-f5xC8Bvj5g.png"
       },
       {
-        "name": "Elixir Golem",
-        "rarity": "rare",
+        "name": "Goblin Gang",
+        "rarity": "common",
         "elixirCost": 3,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/puhMsZjCIqy21HW3hYxjrk_xt8NIPyFqjRy-BeLKZwo.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/NHflxzVAQT4oAz7eDfdueqpictb5vrWezn1nuqFhE4w.png"
       },
       {
-        "name": "Battle Healer",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/KdwXcoigS2Kg-cgA7BJJIANbUJG6SNgjetRQ-MegZ08.png"
+        "name": "Princess",
+        "rarity": "legendary",
+        "elixirCost": 3,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/bAwMcqp9EKVIKH3ZLm_m0MqZFSG72zG-vKxpx8aKoVs.png"
       },
       {
-        "name": "Goblins",
-        "rarity": "common",
+        "name": "The Log",
+        "rarity": "legendary",
         "elixirCost": 2,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cards/300/X_DQUye_OaS3QN6VC9CPw05Fit7wvSm3XegXIXKP--0.png"
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
       },
       {
-        "name": "Electro Dragon",
-        "rarity": "epic",
+        "name": "Inferno Tower",
+        "rarity": "rare",
         "elixirCost": 5,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/tN9h6lnMNPCNsx0LMFmvpHgznbDZ1fBRkx-C7UfNmfY.png"
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/GSHY_wrooMMLET6bG_WJB8redtwx66c4i80ipi4gYOM.png"
       },
       {
-        "name": "Lightning",
-        "rarity": "epic",
+        "name": "Rocket",
+        "rarity": "rare",
         "elixirCost": 6,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/fpnESbYqe5GyZmaVVYe-SEu7tE0Kxh_HZyVigzvLjks.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
       }
     ],
     "currentFavouriteCard": {
-      "name": "Hog Rider",
+      "name": "Royal Hogs",
       "rarity": "rare",
-      "elixirCost": 4,
+      "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png"
     }
   },
   "#LV0GVYYL8": {
@@ -193,7 +193,7 @@
     "threeCrownWins": 1081,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 36530,
+    "totalDonations": 36572,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -279,13 +279,13 @@
     "expLevel": 59,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 11212,
-    "losses": 10857,
-    "battleCount": 22069,
-    "threeCrownWins": 5644,
+    "wins": 11215,
+    "losses": 10862,
+    "battleCount": 22077,
+    "threeCrownWins": 5646,
     "warDayWins": 136,
     "clanCardsCollected": 394128,
-    "totalDonations": 139231,
+    "totalDonations": 139251,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 2,
       "trophies": 0,
@@ -371,13 +371,13 @@
     "expLevel": 62,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 2983,
-    "losses": 2564,
-    "battleCount": 5547,
-    "threeCrownWins": 1123,
+    "wins": 2984,
+    "losses": 2566,
+    "battleCount": 5550,
+    "threeCrownWins": 1124,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 16633,
+    "totalDonations": 16641,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -452,11 +452,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Three Musketeers",
+      "name": "Musketeer",
       "rarity": "rare",
-      "elixirCost": 9,
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/_J2GhbkX3vswaFk1wG-dopwiHyNc_YiPhwroiKF3Mek.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
     }
   },
   "#8UCG80RYR": {
@@ -739,13 +739,13 @@
     "expLevel": 57,
     "trophies": 13500,
     "bestTrophies": 13590,
-    "wins": 3532,
-    "losses": 3631,
-    "battleCount": 7163,
-    "threeCrownWins": 1474,
+    "wins": 3536,
+    "losses": 3636,
+    "battleCount": 7172,
+    "threeCrownWins": 1478,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 20237,
+    "totalDonations": 20287,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -820,24 +820,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Sparky",
-      "rarity": "legendary",
-      "elixirCost": 6,
+      "name": "Fireball",
+      "rarity": "rare",
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/2GKMkBrArZXgQxf2ygFjDs4VvGYPbx8F6Lj_68iVhIM.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
     }
   },
   "#YQ2VLPJ0L": {
     "expLevel": 58,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 2506,
-    "losses": 1833,
-    "battleCount": 4339,
+    "wins": 2508,
+    "losses": 1838,
+    "battleCount": 4346,
     "threeCrownWins": 626,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 31968,
+    "totalDonations": 32004,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -912,11 +912,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Ram Rider",
-      "rarity": "legendary",
-      "elixirCost": 5,
+      "name": "Knight",
+      "rarity": "common",
+      "elixirCost": 3,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/QaJyerT7f7oMyZ3Fv1glKymtLSvx7YUXisAulxl7zRI.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png"
     }
   },
   "#8LRPG2VPQ": {
@@ -1297,7 +1297,7 @@
     "threeCrownWins": 640,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 26267,
+    "totalDonations": 26317,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -1374,15 +1374,15 @@
   },
   "#29GJQ0G9Q": {
     "expLevel": 63,
-    "trophies": 12034,
-    "bestTrophies": 12090,
-    "wins": 3697,
-    "losses": 2863,
-    "battleCount": 6560,
-    "threeCrownWins": 2746,
+    "trophies": 12093,
+    "bestTrophies": 12093,
+    "wins": 3699,
+    "losses": 2864,
+    "battleCount": 6563,
+    "threeCrownWins": 2748,
     "warDayWins": 87,
     "clanCardsCollected": 215555,
-    "totalDonations": 74253,
+    "totalDonations": 74297,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -1450,24 +1450,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "P.E.K.K.A",
-      "rarity": "epic",
-      "elixirCost": 7,
+      "name": "Hog Rider",
+      "rarity": "rare",
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/MlArURKhn_zWAZY-Xj1qIRKLVKquarG25BXDjUQajNs.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
     }
   },
   "#PQQ2JYL2G": {
     "expLevel": 48,
-    "trophies": 12276,
-    "bestTrophies": 12280,
-    "wins": 2513,
-    "losses": 2701,
-    "battleCount": 5214,
-    "threeCrownWins": 1125,
+    "trophies": 12246,
+    "bestTrophies": 12305,
+    "wins": 2517,
+    "losses": 2708,
+    "battleCount": 5225,
+    "threeCrownWins": 1126,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 14994,
+    "totalDonations": 15036,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -1485,18 +1485,11 @@
     },
     "currentDeck": [
       {
-        "name": "Cannon",
-        "rarity": "common",
-        "elixirCost": 3,
+        "name": "Mega Knight",
+        "rarity": "legendary",
+        "elixirCost": 7,
         "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
-      },
-      {
-        "name": "Knight",
-        "rarity": "common",
-        "elixirCost": 3,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png"
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
       },
       {
         "name": "Electro Wizard",
@@ -1506,25 +1499,25 @@
         "icon": "https://api-assets.clashroyale.com/cards/300/RsFaHgB3w6vXsTjXdPr3x8l_GbV9TbOUCvIx07prbrQ.png"
       },
       {
-        "name": "Rocket",
-        "rarity": "rare",
-        "elixirCost": 6,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
-      },
-      {
-        "name": "Skeletons",
+        "name": "Tesla",
         "rarity": "common",
-        "elixirCost": 1,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png"
+        "elixirCost": 4,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/OiwnGrxFMNiHetYEerE-UZt0L_uYNzFY7qV_CA_OxR4.png"
       },
       {
-        "name": "Electro Giant",
+        "name": "Vines",
         "rarity": "epic",
-        "elixirCost": 7,
+        "elixirCost": 3,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/V5sJlPuo2WBRtirJ1lGEPJA4NvQ0KPwFeMrpxLX5z_8.png"
+      },
+      {
+        "name": "Hog Rider",
+        "rarity": "rare",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
       },
       {
         "name": "The Log",
@@ -1534,19 +1527,26 @@
         "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
       },
       {
-        "name": "Skeleton Barrel",
-        "rarity": "common",
+        "name": "Skeleton Army",
+        "rarity": "epic",
         "elixirCost": 3,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/vCB4DWCcrGbTkarjcOiVz4aNDx6GWLm0yUepg9E1MGo.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/fAOToOi1pRy7svN2xQS6mDkhQw2pj9m_17FauaNqyl4.png"
+      },
+      {
+        "name": "Night Witch",
+        "rarity": "legendary",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/NpCrXDEDBBJgNv9QrBAcJmmMFbS7pe3KCY8xJ5VB18A.png"
       }
     ],
     "currentFavouriteCard": {
-      "name": "Cannon",
-      "rarity": "common",
-      "elixirCost": 3,
+      "name": "Hog Rider",
+      "rarity": "rare",
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
     }
   },
   "#YR2GG8C2": {
@@ -1737,10 +1737,10 @@
     "expLevel": 35,
     "trophies": 10126,
     "bestTrophies": 10219,
-    "wins": 2690,
-    "losses": 2369,
-    "battleCount": 5059,
-    "threeCrownWins": 955,
+    "wins": 2697,
+    "losses": 2376,
+    "battleCount": 5073,
+    "threeCrownWins": 956,
     "warDayWins": 40,
     "clanCardsCollected": 109447,
     "totalDonations": 31164,
@@ -1818,11 +1818,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Executioner",
+      "name": "Witch",
       "rarity": "epic",
       "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/9XL5BP2mqzV8kza6KF8rOxrpCZTyuGLp2l413DTjEoM.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/cfwk1vzehVyHC-uloEIH6NOI0hOdofCutR5PyhIgO6w.png"
     }
   },
   "#CY0LPRRUJ": {
@@ -2103,15 +2103,15 @@
   },
   "#9RJPRQLL2": {
     "expLevel": 20,
-    "trophies": 9809,
-    "bestTrophies": 9844,
-    "wins": 1094,
-    "losses": 735,
-    "battleCount": 1829,
-    "threeCrownWins": 526,
+    "trophies": 9893,
+    "bestTrophies": 9893,
+    "wins": 1109,
+    "losses": 745,
+    "battleCount": 1854,
+    "threeCrownWins": 538,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 3898,
+    "totalDonations": 3934,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -2134,6 +2134,13 @@
         "elixirCost": 6,
         "evolved": true,
         "icon": "https://api-assets.clashroyale.com/cardevolutions/300/C88C5JH_F3lLZj6K-tLcMo5DPjrFmvzIb1R2M6xCfTE.png"
+      },
+      {
+        "name": "Golden Knight",
+        "rarity": "champion",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/WJd207D0O1sN-l1FTb8P9KhYL2oF5jY26vRUfTUW3FQ.png"
       },
       {
         "name": "Valkyrie",
@@ -2179,11 +2186,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Elite Barbarians",
-      "rarity": "common",
-      "elixirCost": 6,
+      "name": "Golem",
+      "rarity": "epic",
+      "elixirCost": 8,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/C88C5JH_F3lLZj6K-tLcMo5DPjrFmvzIb1R2M6xCfTE.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/npdmCnET7jmVjJvjJQkFnNSNnDxYHDBigbvIAloFMds.png"
     }
   },
   "#JU2L2U8LG": {
@@ -2196,7 +2203,7 @@
     "threeCrownWins": 563,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 4181,
+    "totalDonations": 4191,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -2282,13 +2289,13 @@
     "expLevel": 39,
     "trophies": 9946,
     "bestTrophies": 9954,
-    "wins": 1296,
-    "losses": 1143,
-    "battleCount": 2439,
+    "wins": 1297,
+    "losses": 1144,
+    "battleCount": 2441,
     "threeCrownWins": 716,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 5469,
+    "totalDonations": 5501,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -2311,13 +2318,6 @@
         "elixirCost": 7,
         "evolved": true,
         "icon": "https://api-assets.clashroyale.com/cardevolutions/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
-      },
-      {
-        "name": "Goblinstein",
-        "rarity": "champion",
-        "elixirCost": 5,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/mQ20B49dXdk7Nv0lMdLw175M3YvkSpN6KNnho8UKBd8.png"
       },
       {
         "name": "Electro Wizard",
@@ -2363,11 +2363,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Dart Goblin",
+      "name": "Furnace",
       "rarity": "rare",
-      "elixirCost": 3,
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/iqbDiG7yYRIzvCPXdt9zPb3IvMt7F7Gi4wIPnh2x4aI.png"
     }
   },
   "#22JLP29RV": {
@@ -2912,13 +2912,13 @@
     "expLevel": 39,
     "trophies": 6935,
     "bestTrophies": 6935,
-    "wins": 2775,
-    "losses": 2886,
-    "battleCount": 5661,
-    "threeCrownWins": 1936,
+    "wins": 2789,
+    "losses": 2900,
+    "battleCount": 5689,
+    "threeCrownWins": 1943,
     "warDayWins": 31,
     "clanCardsCollected": 71356,
-    "totalDonations": 37931,
+    "totalDonations": 37955,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -3278,39 +3278,53 @@
   },
   "#V0RCP20LR": {
     "expLevel": 58,
-    "trophies": 3242,
+    "trophies": 3362,
     "bestTrophies": 3397,
-    "wins": 3480,
-    "losses": 2930,
-    "battleCount": 6410,
-    "threeCrownWins": 2666,
+    "wins": 3500,
+    "losses": 2936,
+    "battleCount": 6436,
+    "threeCrownWins": 2675,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 22841,
+    "totalDonations": 22949,
     "currentPathOfLegendSeasonResult": null,
     "lastPathOfLegendSeasonResult": null,
     "bestPathOfLegendSeasonResult": null,
     "currentDeck": [
       {
-        "name": "Furnace",
+        "name": "Lumberjack",
+        "rarity": "legendary",
+        "elixirCost": 4,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/E6RWrnCuk13xMX5OE1EQtLEKTZQV6B78d00y8PlXt6Q.png"
+      },
+      {
+        "name": "Electro Wizard",
+        "rarity": "legendary",
+        "elixirCost": 4,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cards/300/RsFaHgB3w6vXsTjXdPr3x8l_GbV9TbOUCvIx07prbrQ.png"
+      },
+      {
+        "name": "Battle Ram",
         "rarity": "rare",
         "elixirCost": 4,
         "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/iqbDiG7yYRIzvCPXdt9zPb3IvMt7F7Gi4wIPnh2x4aI.png"
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/dyc50V2cplKi4H7pq1B3I36pl_sEH5DQrNHboS_dbbM.png"
       },
       {
-        "name": "Bowler",
-        "rarity": "epic",
-        "elixirCost": 5,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cards/300/SU4qFXmbQXWjvASxVI6z9IJuTYolx4A0MKK90sTIE88.png"
+        "name": "Ice Spirit",
+        "rarity": "common",
+        "elixirCost": 1,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
       },
       {
-        "name": "Goblin Cage",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/vD24bBgK4rSq7wx5QEbuqChtPMRFviL_ep76GwQw1yA.png"
+        "name": "Bandit",
+        "rarity": "legendary",
+        "elixirCost": 3,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/QWDdXMKJNpv0go-HYaWQWP6p8uIOHjqn-zX7G0p3DyM.png"
       },
       {
         "name": "Arrows",
@@ -3320,40 +3334,26 @@
         "icon": "https://api-assets.clashroyale.com/cards/300/Flsoci-Y6y8ZFVi5uRFTmgkPnCmMyMVrU7YmmuPvSBo.png"
       },
       {
-        "name": "Magic Archer",
-        "rarity": "legendary",
+        "name": "Furnace",
+        "rarity": "rare",
         "elixirCost": 4,
         "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Avli3W7BxU9HQ2SoLiXnBgGx25FoNXUSFm7OcAk68ek.png"
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/iqbDiG7yYRIzvCPXdt9zPb3IvMt7F7Gi4wIPnh2x4aI.png"
       },
       {
-        "name": "Zappies",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/QZfHRpLRmutZbCr5fpLnTpIp89vLI6NrAwzGZ8tHEc4.png"
-      },
-      {
-        "name": "Bomb Tower",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/rirYRyHPc97emRjoH-c1O8uZCBzPVnToaGuNGusF3TQ.png"
-      },
-      {
-        "name": "Prince",
+        "name": "Giant Skeleton",
         "rarity": "epic",
-        "elixirCost": 5,
+        "elixirCost": 6,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/3JntJV62aY0G1Qh6LIs-ek-0ayeYFY3VItpG7cb9I60.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/0p0gd0XaVRu1Hb1iSG1hTYbz2AN6aEiZnhaAib5O8Z8.png"
       }
     ],
     "currentFavouriteCard": {
-      "name": "Rocket",
-      "rarity": "rare",
+      "name": "Giant Skeleton",
+      "rarity": "epic",
       "elixirCost": 6,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/0p0gd0XaVRu1Hb1iSG1hTYbz2AN6aEiZnhaAib5O8Z8.png"
     }
   },
   "#8LJQ29VPG": {
@@ -3610,11 +3610,11 @@
   },
   "#VJQQLCJP8": {
     "expLevel": 1,
-    "trophies": 3148,
-    "bestTrophies": 3148,
-    "wins": 159,
+    "trophies": 3181,
+    "bestTrophies": 3181,
+    "wins": 160,
     "losses": 50,
-    "battleCount": 209,
+    "battleCount": 210,
     "threeCrownWins": 92,
     "warDayWins": 0,
     "clanCardsCollected": 0,
@@ -3681,11 +3681,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "X-Bow",
-      "rarity": "epic",
-      "elixirCost": 6,
+      "name": "Goblin Cage",
+      "rarity": "rare",
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/zVQ9Hme1hlj9Dc6e1ORl9xWwglcSrP7ejow5mAhLUJc.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/vD24bBgK4rSq7wx5QEbuqChtPMRFviL_ep76GwQw1yA.png"
     }
   },
   "#PLUQRR22G": {
@@ -4857,10 +4857,10 @@
     "expLevel": 1,
     "trophies": 6016,
     "bestTrophies": 6016,
-    "wins": 906,
-    "losses": 476,
-    "battleCount": 1382,
-    "threeCrownWins": 229,
+    "wins": 917,
+    "losses": 481,
+    "battleCount": 1398,
+    "threeCrownWins": 233,
     "warDayWins": 0,
     "clanCardsCollected": 0,
     "totalDonations": 181,
@@ -4881,53 +4881,39 @@
     },
     "currentDeck": [
       {
-        "name": "Cannon",
+        "name": "Zap",
         "rarity": "common",
+        "elixirCost": 2,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/7dxh2-yCBy1x44GrBaL29vjqnEEeJXHEAlsi5g6D1eY.png"
+      },
+      {
+        "name": "Balloon",
+        "rarity": "epic",
+        "elixirCost": 5,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/qBipxLo-3hhCnPrApp2Nn3b2NgrSrvwzWytvREev0CY.png"
+      },
+      {
+        "name": "Inferno Dragon",
+        "rarity": "legendary",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/y5HDbKtTbWG6En6TGWU0xoVIGs1-iQpIP4HC-VM7u8A.png"
+      },
+      {
+        "name": "Miner",
+        "rarity": "legendary",
         "elixirCost": 3,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/Y4yWvdwBCg2FpAZgs8T09Gy34WOwpLZW-ttL52Ae8NE.png"
       },
       {
-        "name": "Ice Golem",
-        "rarity": "rare",
-        "elixirCost": 2,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/r05cmpwV1o7i7FHodtZwW3fmjbXCW34IJCsDEV5cZC4.png"
-      },
-      {
-        "name": "Skeletons",
-        "rarity": "common",
-        "elixirCost": 1,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png"
-      },
-      {
-        "name": "Hog Rider",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
-      },
-      {
-        "name": "The Log",
+        "name": "Lava Hound",
         "rarity": "legendary",
-        "elixirCost": 2,
+        "elixirCost": 7,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
-      },
-      {
-        "name": "Ice Spirit",
-        "rarity": "common",
-        "elixirCost": 1,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
-      },
-      {
-        "name": "Musketeer",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/unicRQ975sBY2oLtfgZbAI56ZvaWz7azj-vXTLxc0r8.png"
       },
       {
         "name": "Fireball",
@@ -4935,27 +4921,41 @@
         "elixirCost": 4,
         "evolved": false,
         "icon": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
+      },
+      {
+        "name": "Barbarians",
+        "rarity": "common",
+        "elixirCost": 5,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/TvJsuu2S4yhyk1jVYUAQwdKOnW4U77KuWWOTPOWnwfI.png"
+      },
+      {
+        "name": "Skeleton Dragons",
+        "rarity": "common",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/qPOtg9uONh47_NLxGhhFc_ww9PlZ6z3Ry507q1NZUXs.png"
       }
     ],
     "currentFavouriteCard": {
-      "name": "Skeleton Dragons",
-      "rarity": "common",
-      "elixirCost": 4,
+      "name": "Lava Hound",
+      "rarity": "legendary",
+      "elixirCost": 7,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/qPOtg9uONh47_NLxGhhFc_ww9PlZ6z3Ry507q1NZUXs.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/unicRQ975sBY2oLtfgZbAI56ZvaWz7azj-vXTLxc0r8.png"
     }
   },
   "#2G2VYP9G": {
     "expLevel": 40,
-    "trophies": 13347,
-    "bestTrophies": 13370,
-    "wins": 3461,
-    "losses": 2884,
-    "battleCount": 6345,
-    "threeCrownWins": 1656,
+    "trophies": 13342,
+    "bestTrophies": 13433,
+    "wins": 3466,
+    "losses": 2890,
+    "battleCount": 6356,
+    "threeCrownWins": 1657,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 35636,
+    "totalDonations": 35708,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -5030,24 +5030,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Goblin Cage",
-      "rarity": "rare",
-      "elixirCost": 4,
+      "name": "Knight",
+      "rarity": "common",
+      "elixirCost": 3,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/vD24bBgK4rSq7wx5QEbuqChtPMRFviL_ep76GwQw1yA.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png"
     }
   },
   "#VC298L8UV": {
     "expLevel": 1,
-    "trophies": 3253,
-    "bestTrophies": 3311,
-    "wins": 378,
-    "losses": 293,
-    "battleCount": 671,
-    "threeCrownWins": 132,
+    "trophies": 3348,
+    "bestTrophies": 3376,
+    "wins": 384,
+    "losses": 296,
+    "battleCount": 680,
+    "threeCrownWins": 133,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 786,
+    "totalDonations": 794,
     "currentPathOfLegendSeasonResult": null,
     "lastPathOfLegendSeasonResult": null,
     "bestPathOfLegendSeasonResult": null,
@@ -5110,24 +5110,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Wizard",
+      "name": "Valkyrie",
       "rarity": "rare",
-      "elixirCost": 5,
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Mej7vnv4H_3p_8qPs_N6_GKahy6HDr7pU7i9eTHS84U.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/0lIoYf3Y_plFTzo95zZL93JVxpfb3MMgFDDhgSDGU9A.png"
     }
   },
   "#2QQG2QPCY": {
     "expLevel": 57,
     "trophies": 10560,
     "bestTrophies": 10560,
-    "wins": 2425,
-    "losses": 1148,
-    "battleCount": 3573,
-    "threeCrownWins": 1157,
+    "wins": 2440,
+    "losses": 1155,
+    "battleCount": 3595,
+    "threeCrownWins": 1160,
     "warDayWins": 7,
     "clanCardsCollected": 6930,
-    "totalDonations": 27389,
+    "totalDonations": 27441,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -5202,11 +5202,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Dark Prince",
-      "rarity": "epic",
-      "elixirCost": 4,
+      "name": "Boss Bandit",
+      "rarity": "champion",
+      "elixirCost": 6,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/M7fXlrKXHu2IvpSGpk36kXVstslbR08Bbxcy0jQcln8.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/nuceG9o7rAyvyc7D3sp2QSiRYtSOEgraq0NJkDf729s.png"
     }
   },
   "#VU2P0VJYC": {
@@ -5534,15 +5534,15 @@
   },
   "#YGQU2GCJR": {
     "expLevel": 42,
-    "trophies": 12436,
+    "trophies": 12430,
     "bestTrophies": 12436,
-    "wins": 1247,
-    "losses": 695,
-    "battleCount": 1942,
+    "wins": 1248,
+    "losses": 696,
+    "battleCount": 1944,
     "threeCrownWins": 434,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 17007,
+    "totalDonations": 17050,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -5628,13 +5628,13 @@
     "expLevel": 58,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 4157,
-    "losses": 3578,
-    "battleCount": 7735,
-    "threeCrownWins": 1795,
+    "wins": 4160,
+    "losses": 3584,
+    "battleCount": 7744,
+    "threeCrownWins": 1796,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 8549,
+    "totalDonations": 8557,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 5,
       "trophies": 0,
@@ -5709,20 +5709,20 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Graveyard",
-      "rarity": "legendary",
-      "elixirCost": 5,
+      "name": "Knight",
+      "rarity": "common",
+      "elixirCost": 3,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Icp8BIyyfBTj1ncCJS7mb82SY7TPV-MAE-J2L2R48DI.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/jAj1Q5rclXxU9kVImGqSJxa4wEMfEhvwNQ_4jiGUuqg.png"
     }
   },
   "#VQJPUULJV": {
     "expLevel": 35,
-    "trophies": 8571,
+    "trophies": 8719,
     "bestTrophies": 8818,
-    "wins": 1653,
-    "losses": 1471,
-    "battleCount": 3124,
+    "wins": 1661,
+    "losses": 1474,
+    "battleCount": 3135,
     "threeCrownWins": 470,
     "warDayWins": 0,
     "clanCardsCollected": 0,
@@ -6074,12 +6074,12 @@
   },
   "#J2LGV98JU": {
     "expLevel": 31,
-    "trophies": 10500,
-    "bestTrophies": 10526,
-    "wins": 1073,
-    "losses": 812,
-    "battleCount": 1885,
-    "threeCrownWins": 461,
+    "trophies": 10646,
+    "bestTrophies": 10702,
+    "wins": 1082,
+    "losses": 815,
+    "battleCount": 1897,
+    "threeCrownWins": 463,
     "warDayWins": 0,
     "clanCardsCollected": 0,
     "totalDonations": 80,
@@ -6350,12 +6350,12 @@
   },
   "#RRPU2Y9": {
     "expLevel": 41,
-    "trophies": 11030,
+    "trophies": 11027,
     "bestTrophies": 11154,
-    "wins": 5051,
-    "losses": 5188,
-    "battleCount": 10239,
-    "threeCrownWins": 2805,
+    "wins": 5054,
+    "losses": 5191,
+    "battleCount": 10245,
+    "threeCrownWins": 2807,
     "warDayWins": 4,
     "clanCardsCollected": 7245,
     "totalDonations": 1043,
@@ -6442,15 +6442,15 @@
   },
   "#LVP2CL9RQ": {
     "expLevel": 27,
-    "trophies": 8794,
+    "trophies": 8765,
     "bestTrophies": 8854,
-    "wins": 654,
-    "losses": 316,
-    "battleCount": 970,
-    "threeCrownWins": 255,
+    "wins": 664,
+    "losses": 320,
+    "battleCount": 984,
+    "threeCrownWins": 256,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 888,
+    "totalDonations": 1018,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -6468,131 +6468,46 @@
     },
     "currentDeck": [
       {
-        "name": "Witch",
-        "rarity": "epic",
-        "elixirCost": 5,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/cfwk1vzehVyHC-uloEIH6NOI0hOdofCutR5PyhIgO6w.png"
-      },
-      {
-        "name": "Skeleton Army",
-        "rarity": "epic",
+        "name": "Skeleton Barrel",
+        "rarity": "common",
         "elixirCost": 3,
-        "evolved": true,
-        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/fAOToOi1pRy7svN2xQS6mDkhQw2pj9m_17FauaNqyl4.png"
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/vCB4DWCcrGbTkarjcOiVz4aNDx6GWLm0yUepg9E1MGo.png"
       },
       {
-        "name": "Rage",
-        "rarity": "epic",
+        "name": "Goblins",
+        "rarity": "common",
         "elixirCost": 2,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/bGP21OOmcpHMJ5ZA79bHVV2D-NzPtDkvBskCNJb7pg0.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/X_DQUye_OaS3QN6VC9CPw05Fit7wvSm3XegXIXKP--0.png"
       },
       {
-        "name": "Golem",
-        "rarity": "epic",
-        "elixirCost": 8,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/npdmCnET7jmVjJvjJQkFnNSNnDxYHDBigbvIAloFMds.png"
-      },
-      {
-        "name": "Elixir Golem",
-        "rarity": "rare",
-        "elixirCost": 3,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/puhMsZjCIqy21HW3hYxjrk_xt8NIPyFqjRy-BeLKZwo.png"
-      },
-      {
-        "name": "Night Witch",
+        "name": "Royal Ghost",
         "rarity": "legendary",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/NpCrXDEDBBJgNv9QrBAcJmmMFbS7pe3KCY8xJ5VB18A.png"
-      },
-      {
-        "name": "Arrows",
-        "rarity": "common",
         "elixirCost": 3,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Flsoci-Y6y8ZFVi5uRFTmgkPnCmMyMVrU7YmmuPvSBo.png"
-      }
-    ],
-    "currentFavouriteCard": {
-      "name": "Skeleton King",
-      "rarity": "champion",
-      "elixirCost": 4,
-      "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/dCd69_wN9f8DxwuqOGtR4QgWhHIPIaTNxZ1e23RzAAc.png"
-    }
-  },
-  "#Q80220028": {
-    "expLevel": 62,
-    "trophies": 14000,
-    "bestTrophies": 14000,
-    "wins": 2885,
-    "losses": 2612,
-    "battleCount": 5497,
-    "threeCrownWins": 839,
-    "warDayWins": 0,
-    "clanCardsCollected": 0,
-    "totalDonations": 28154,
-    "currentPathOfLegendSeasonResult": {
-      "leagueNumber": 1,
-      "trophies": 0,
-      "rank": null
-    },
-    "lastPathOfLegendSeasonResult": {
-      "leagueNumber": 1,
-      "trophies": 0,
-      "rank": null
-    },
-    "bestPathOfLegendSeasonResult": {
-      "leagueNumber": 1,
-      "trophies": 0,
-      "rank": null
-    },
-    "currentDeck": [
-      {
-        "name": "Cannon",
-        "rarity": "common",
-        "elixirCost": 3,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/3En2cz0ISQAaMTHY3hj3rTveFN2kJYq-H4VxvdJNvCM.png"
       },
       {
-        "name": "Musketeer",
+        "name": "Rascals",
+        "rarity": "common",
+        "elixirCost": 5,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/KV48DfwVHKx9XCjzBdk3daT_Eb52Me4VgjVO7WctRc4.png"
+      },
+      {
+        "name": "Dart Goblin",
         "rarity": "rare",
-        "elixirCost": 4,
+        "elixirCost": 3,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png"
       },
       {
-        "name": "Wall Breakers",
-        "rarity": "epic",
+        "name": "Suspicious Bush",
+        "rarity": "rare",
         "elixirCost": 2,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/_xPphEfC8eEwFNrfU3cMQG9-f5JaLQ31ARCA7l3XtW4.png"
-      },
-      {
-        "name": "Hog Rider",
-        "rarity": "rare",
-        "elixirCost": 4,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
-      },
-      {
-        "name": "Skeletons",
-        "rarity": "common",
-        "elixirCost": 1,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png"
-      },
-      {
-        "name": "Ice Spirit",
-        "rarity": "common",
-        "elixirCost": 1,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/vqTzGAjseQv9F5rf4tsFWeocvg0dyPw1j_nB1cmDZfI.png"
       },
       {
         "name": "The Log",
@@ -6602,19 +6517,54 @@
         "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
       },
       {
-        "name": "Fireball",
+        "name": "Rocket",
         "rarity": "rare",
-        "elixirCost": 4,
+        "elixirCost": 6,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
       }
     ],
     "currentFavouriteCard": {
-      "name": "Musketeer",
-      "rarity": "rare",
-      "elixirCost": 4,
+      "name": "Rascals",
+      "rarity": "common",
+      "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/KV48DfwVHKx9XCjzBdk3daT_Eb52Me4VgjVO7WctRc4.png"
+    }
+  },
+  "#Q80220028": {
+    "expLevel": 62,
+    "trophies": 14000,
+    "bestTrophies": 14000,
+    "wins": 2892,
+    "losses": 2619,
+    "battleCount": 5511,
+    "threeCrownWins": 841,
+    "warDayWins": 0,
+    "clanCardsCollected": 0,
+    "totalDonations": 28266,
+    "currentPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "lastPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "bestPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "currentDeck": [],
+    "currentFavouriteCard": {
+      "name": "Bowler",
+      "rarity": "epic",
+      "elixirCost": 5,
+      "evolved": false,
+      "icon": "https://api-assets.clashroyale.com/cards/300/SU4qFXmbQXWjvASxVI6z9IJuTYolx4A0MKK90sTIE88.png"
     }
   },
   "#VUR0YRJLV": {
@@ -6699,15 +6649,15 @@
   },
   "#80LP8PCVJ": {
     "expLevel": 63,
-    "trophies": 13087,
-    "bestTrophies": 13087,
-    "wins": 6334,
-    "losses": 3765,
-    "battleCount": 10099,
-    "threeCrownWins": 2493,
+    "trophies": 13144,
+    "bestTrophies": 13173,
+    "wins": 6337,
+    "losses": 3766,
+    "battleCount": 10103,
+    "threeCrownWins": 2494,
     "warDayWins": 55,
     "clanCardsCollected": 104252,
-    "totalDonations": 44444,
+    "totalDonations": 44452,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -6730,13 +6680,6 @@
         "elixirCost": 7,
         "evolved": true,
         "icon": "https://api-assets.clashroyale.com/cardevolutions/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
-      },
-      {
-        "name": "Archer Queen",
-        "rarity": "champion",
-        "elixirCost": 5,
-        "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/p7OQmOAFTery7zCzlpDdm-LOD1kINTm42AwIHchZfWk.png"
       },
       {
         "name": "Giant Snowball",
@@ -6968,11 +6911,11 @@
   },
   "#U209Q88J2": {
     "expLevel": 30,
-    "trophies": 7217,
+    "trophies": 7277,
     "bestTrophies": 7332,
-    "wins": 630,
+    "wins": 634,
     "losses": 377,
-    "battleCount": 1007,
+    "battleCount": 1011,
     "threeCrownWins": 329,
     "warDayWins": 0,
     "clanCardsCollected": 0,
@@ -7142,13 +7085,13 @@
     "expLevel": 66,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 3257,
-    "losses": 2440,
-    "battleCount": 5697,
+    "wins": 3263,
+    "losses": 2441,
+    "battleCount": 5704,
     "threeCrownWins": 1252,
     "warDayWins": 23,
     "clanCardsCollected": 23915,
-    "totalDonations": 63307,
+    "totalDonations": 63357,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 3,
       "trophies": 0,
@@ -7223,24 +7166,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Inferno Tower",
-      "rarity": "rare",
-      "elixirCost": 5,
+      "name": "Princess",
+      "rarity": "legendary",
+      "elixirCost": 3,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/GSHY_wrooMMLET6bG_WJB8redtwx66c4i80ipi4gYOM.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/bAwMcqp9EKVIKH3ZLm_m0MqZFSG72zG-vKxpx8aKoVs.png"
     }
   },
   "#CCRG20G8Q": {
     "expLevel": 42,
-    "trophies": 12702,
-    "bestTrophies": 12706,
-    "wins": 801,
-    "losses": 291,
-    "battleCount": 1092,
-    "threeCrownWins": 222,
+    "trophies": 12695,
+    "bestTrophies": 12758,
+    "wins": 805,
+    "losses": 295,
+    "battleCount": 1100,
+    "threeCrownWins": 223,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 6717,
+    "totalDonations": 6791,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -7416,15 +7359,15 @@
   },
   "#VRGCVLJ99": {
     "expLevel": 1,
-    "trophies": 3552,
-    "bestTrophies": 3584,
-    "wins": 130,
+    "trophies": 3706,
+    "bestTrophies": 3706,
+    "wins": 135,
     "losses": 10,
-    "battleCount": 140,
-    "threeCrownWins": 54,
+    "battleCount": 145,
+    "threeCrownWins": 55,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 508,
+    "totalDonations": 574,
     "currentPathOfLegendSeasonResult": null,
     "lastPathOfLegendSeasonResult": null,
     "bestPathOfLegendSeasonResult": null,
@@ -7444,11 +7387,11 @@
         "icon": "https://api-assets.clashroyale.com/cards/300/WKd4-IAFsgPpMo7dDi9sujmYjRhOMEWiE07OUJpvD9g.png"
       },
       {
-        "name": "Bats",
-        "rarity": "common",
+        "name": "The Log",
+        "rarity": "legendary",
         "elixirCost": 2,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/EnIcvO21hxiNpoI-zO6MDjLmzwPbq8Z4JPo2OKoVUjU.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
       },
       {
         "name": "Cannon",
@@ -7487,11 +7430,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Musketeer",
+      "name": "Hog Rider",
       "rarity": "rare",
       "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
     }
   },
   "#P22UPQVC9": {
@@ -7676,6 +7619,183 @@
       "elixirCost": 5,
       "evolved": false,
       "icon": "https://api-assets.clashroyale.com/cards/300/2onG4t4-CxqwFVZAn6zpWxFz3_mG2ksSj4Q7zldo1SM.png"
+    }
+  },
+  "#GRVRGVCY2": {
+    "expLevel": 67,
+    "trophies": 14000,
+    "bestTrophies": 14000,
+    "wins": 3578,
+    "losses": 3089,
+    "battleCount": 6667,
+    "threeCrownWins": 1666,
+    "warDayWins": 0,
+    "clanCardsCollected": 0,
+    "totalDonations": 39528,
+    "currentPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "lastPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "bestPathOfLegendSeasonResult": {
+      "leagueNumber": 7,
+      "trophies": 0,
+      "rank": null
+    },
+    "currentDeck": [
+      {
+        "name": "Royal Hogs",
+        "rarity": "rare",
+        "elixirCost": 5,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png"
+      },
+      {
+        "name": "Cannon",
+        "rarity": "common",
+        "elixirCost": 3,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
+      },
+      {
+        "name": "Earthquake",
+        "rarity": "rare",
+        "elixirCost": 3,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/XeQXcrUu59C52DslyZVwCnbi4yamID-WxfVZLShgZmE.png"
+      },
+      {
+        "name": "Skeletons",
+        "rarity": "common",
+        "elixirCost": 1,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png"
+      },
+      {
+        "name": "Ice Spirit",
+        "rarity": "common",
+        "elixirCost": 1,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
+      },
+      {
+        "name": "Royal Delivery",
+        "rarity": "common",
+        "elixirCost": 3,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/LPg7AGjGI3_xmi7gLLgGC50yKM1jJ2teWkZfoHJcIZo.png"
+      },
+      {
+        "name": "The Log",
+        "rarity": "legendary",
+        "elixirCost": 2,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
+      }
+    ],
+    "currentFavouriteCard": {
+      "name": "Hog Rider",
+      "rarity": "rare",
+      "elixirCost": 4,
+      "evolved": false,
+      "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
+    }
+  },
+  "#R89RQYRJV": {
+    "expLevel": 33,
+    "trophies": 8692,
+    "bestTrophies": 8848,
+    "wins": 775,
+    "losses": 565,
+    "battleCount": 1340,
+    "threeCrownWins": 261,
+    "warDayWins": 0,
+    "clanCardsCollected": 0,
+    "totalDonations": 1308,
+    "currentPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "lastPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "bestPathOfLegendSeasonResult": {
+      "leagueNumber": 1,
+      "trophies": 0,
+      "rank": null
+    },
+    "currentDeck": [
+      {
+        "name": "Skeletons",
+        "rarity": "common",
+        "elixirCost": 1,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/oO7iKMU5m0cdxhYPZA3nWQiAUh2yoGgdThLWB1rVSec.png"
+      },
+      {
+        "name": "Musketeer",
+        "rarity": "rare",
+        "elixirCost": 4,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
+      },
+      {
+        "name": "Cannon",
+        "rarity": "common",
+        "elixirCost": 3,
+        "evolved": true,
+        "icon": "https://api-assets.clashroyale.com/cardevolutions/300/nZK1y-beLxO5vnlyUhK6-2zH2NzXJwqykcosqQ1cmZ8.png"
+      },
+      {
+        "name": "Fireball",
+        "rarity": "rare",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
+      },
+      {
+        "name": "Ice Golem",
+        "rarity": "rare",
+        "elixirCost": 2,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/r05cmpwV1o7i7FHodtZwW3fmjbXCW34IJCsDEV5cZC4.png"
+      },
+      {
+        "name": "The Log",
+        "rarity": "legendary",
+        "elixirCost": 2,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/_iDwuDLexHPFZ_x4_a0eP-rxCS6vwWgTs6DLauwwoaY.png"
+      },
+      {
+        "name": "Hog Rider",
+        "rarity": "rare",
+        "elixirCost": 4,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
+      },
+      {
+        "name": "Ice Spirit",
+        "rarity": "common",
+        "elixirCost": 1,
+        "evolved": false,
+        "icon": "https://api-assets.clashroyale.com/cards/300/lv1budiafU9XmSdrDkk0NYyqASAFYyZ06CPysXKZXlA.png"
+      }
+    ],
+    "currentFavouriteCard": {
+      "name": "Electro Giant",
+      "rarity": "epic",
+      "elixirCost": 7,
+      "evolved": false,
+      "icon": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png"
     }
   }
 }

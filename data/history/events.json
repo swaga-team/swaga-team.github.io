@@ -12117,5 +12117,317 @@
     "tag": "#UY2UPL2GV",
     "name": "\"Erick\"",
     "at": "2026-11-30T08:10:19+00:00"
+  },
+  {
+    "type": "war_week",
+    "at": "2026-11-30T09:40:05+00:00",
+    "season": 138,
+    "week": 4,
+    "rank": 1,
+    "fame": 10000,
+    "trophy_change": 20,
+    "best": {
+      "tag": "#Q80220028",
+      "name": "end",
+      "fame": 2900
+    }
+  },
+  {
+    "type": "cards",
+    "tag": "#Q80220028",
+    "name": "end",
+    "cards": [
+      {
+        "name": "Witch",
+        "level": 13
+      },
+      {
+        "name": "Knight",
+        "level": 13
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 13
+      },
+      {
+        "name": "Baby Dragon",
+        "level": 13
+      },
+      {
+        "name": "Lumberjack",
+        "level": 12
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#P89G20JV8",
+    "name": "1xforever",
+    "cards": [
+      {
+        "name": "Ice Wizard",
+        "level": 15
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      {
+        "name": "Princess",
+        "level": 14
+      },
+      {
+        "name": "Electro Wizard",
+        "level": 13
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#GRVRGVCY2",
+    "name": "MegaSadas",
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#U0QJL29PY",
+    "name": "egor",
+    "cards": [
+      {
+        "name": "Zappies",
+        "level": 13
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#CCRG20G8Q",
+    "name": "SandR",
+    "cards": [
+      {
+        "name": "Suspicious Bush",
+        "level": 11
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YGQU2GCJR",
+    "name": "Fen1ks",
+    "cards": [
+      {
+        "name": "Goblin Demolisher",
+        "level": 12
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2QQG2QPCY",
+    "name": "Clasher",
+    "cards": [
+      {
+        "name": "Inferno Dragon",
+        "level": 11
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#R89RQYRJV",
+    "name": "Tomete kudasai",
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#U209Q88J2",
+    "name": "Myxa",
+    "cards": [
+      {
+        "name": "Elixir Collector",
+        "level": 8
+      },
+      {
+        "name": "Tombstone",
+        "level": 7
+      },
+      {
+        "name": "Berserker",
+        "level": 7
+      },
+      {
+        "name": "Poison",
+        "level": 7
+      },
+      {
+        "name": "Furnace",
+        "level": 7
+      },
+      {
+        "name": "Wall Breakers",
+        "level": 7
+      },
+      {
+        "name": "Electro Dragon",
+        "level": 7
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 7
+      },
+      {
+        "name": "Suspicious Bush",
+        "level": 7
+      },
+      {
+        "name": "Royal Delivery",
+        "level": 7
+      },
+      {
+        "name": "Elixir Golem",
+        "level": 7
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9282CQQ90",
+    "name": "Чушпан",
+    "cards": [
+      {
+        "name": "Royal Recruits",
+        "level": 14
+      },
+      {
+        "name": "Hunter",
+        "level": 13
+      },
+      {
+        "name": "Three Musketeers",
+        "level": 12
+      },
+      {
+        "name": "Giant Skeleton",
+        "level": 12
+      },
+      {
+        "name": "Rune Giant",
+        "level": 12
+      },
+      {
+        "name": "Void",
+        "level": 12
+      },
+      {
+        "name": "Earthquake",
+        "level": 11
+      },
+      {
+        "name": "Bowler",
+        "level": 11
+      },
+      {
+        "name": "Elixir Collector",
+        "level": 11
+      },
+      {
+        "name": "Elixir Golem",
+        "level": 11
+      },
+      {
+        "name": "P.E.K.K.A",
+        "level": 11
+      },
+      {
+        "name": "Barbarian Barrel",
+        "level": 11
+      },
+      {
+        "name": "Royal Delivery",
+        "level": 11
+      },
+      {
+        "name": "Flying Machine",
+        "level": 11
+      },
+      {
+        "name": "Battle Healer",
+        "level": 11
+      },
+      {
+        "name": "Lumberjack",
+        "level": 11
+      },
+      {
+        "name": "Freeze",
+        "level": 11
+      },
+      {
+        "name": "Tesla",
+        "level": 11
+      },
+      {
+        "name": "Witch",
+        "level": 11
+      },
+      {
+        "name": "Goblin Drill",
+        "level": 10
+      },
+      {
+        "name": "Vines",
+        "level": 10
+      },
+      {
+        "name": "Goblin Curse",
+        "level": 10
+      },
+      {
+        "name": "Minion Giant",
+        "level": 8
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 8
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VRGCVLJ99",
+    "name": "reward",
+    "cards": [
+      {
+        "name": "Royal Hogs",
+        "level": 8
+      },
+      {
+        "name": "Tombstone",
+        "level": 7
+      },
+      {
+        "name": "Ice Golem",
+        "level": 7
+      }
+    ],
+    "at": "2026-11-30T21:23:14+00:00"
+  },
+  {
+    "type": "left",
+    "tag": "#CVQ8Q2CJR",
+    "name": "OneTab1",
+    "at": "2026-11-30T21:23:14+00:00"
   }
 ]
