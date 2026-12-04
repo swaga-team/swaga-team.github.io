@@ -13571,5 +13571,23 @@
     "tag": "#2GVPJGQJR",
     "name": "Диман хулиган",
     "at": "2026-12-04T16:57:08+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#PYVPR02GJ",
+    "name": "Bagetto",
+    "at": "2026-12-04T23:52:55+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      {
+        "name": "Berserker",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-04T23:52:55+00:00"
   }
 ]
