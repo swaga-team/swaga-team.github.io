@@ -13700,5 +13700,86 @@
       }
     ],
     "at": "2026-12-05T07:38:46+00:00"
+  },
+  {
+    "type": "league",
+    "tag": "#GRVRGVCY2",
+    "name": "MegaSadas",
+    "league": 2,
+    "at": "2026-12-05T17:10:02+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#GRVRGVCY2",
+    "name": "MegaSadas",
+    "cards": [
+      {
+        "name": "Mini P.E.K.K.A",
+        "level": 12
+      },
+      {
+        "name": "Fireball",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-05T17:10:02+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      {
+        "name": "Goblin Demolisher",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-05T17:10:02+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      "Mirror"
+    ],
+    "at": "2026-12-05T17:10:02+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#U0QJL29PY",
+    "name": "egor",
+    "cards": [
+      {
+        "name": "Flying Machine",
+        "level": 13
+      },
+      {
+        "name": "Battle Ram",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-05T17:10:02+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#CCRG20G8Q",
+    "name": "SandR",
+    "cards": [
+      {
+        "name": "Knight",
+        "level": 15
+      }
+    ],
+    "at": "2026-12-05T17:10:02+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#CCRG20G8Q",
+    "name": "SandR",
+    "cards": [
+      "Electro Dragon"
+    ],
+    "at": "2026-12-05T17:10:02+00:00"
   }
 ]
