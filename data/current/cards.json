@@ -9407,15 +9407,15 @@
       0
     ],
     "Elixir Golem": [
-      9,
+      10,
       0
     ],
     "Ice Golem": [
-      9,
+      10,
       0
     ],
     "Spear Goblins": [
-      9,
+      10,
       0
     ],
     "Royal Giant": [
@@ -9467,7 +9467,7 @@
       0
     ],
     "Heal Spirit": [
-      9,
+      10,
       0
     ],
     "Three Musketeers": [
@@ -9475,7 +9475,7 @@
       0
     ],
     "Bowler": [
-      9,
+      10,
       0
     ],
     "Fire Spirit": [
@@ -9495,7 +9495,7 @@
       0
     ],
     "Guards": [
-      9,
+      10,
       0
     ],
     "Rocket": [
@@ -9511,7 +9511,7 @@
       1
     ],
     "Clone": [
-      9,
+      10,
       0
     ],
     "Dark Prince": [
@@ -9795,7 +9795,7 @@
       0
     ],
     "Suspicious Bush": [
-      9,
+      10,
       0
     ],
     "Goblin Machine": [
@@ -11491,7 +11491,7 @@
       1
     ],
     "Royal Delivery": [
-      10,
+      11,
       0
     ],
     "Electro Dragon": [
@@ -11623,7 +11623,7 @@
       1
     ],
     "Minions": [
-      10,
+      11,
       0
     ],
     "Hog Rider": [
@@ -11655,7 +11655,7 @@
       0
     ],
     "Minion Horde": [
-      11,
+      12,
       0
     ],
     "Magic Archer": [
@@ -18723,7 +18723,7 @@
       0
     ],
     "Rocket": [
-      7,
+      8,
       0
     ],
     "Mortar": [
@@ -18835,7 +18835,7 @@
       0
     ],
     "Goblin Giant": [
-      8,
+      9,
       0
     ],
     "Skeleton Barrel": [
@@ -24959,7 +24959,7 @@
       0
     ],
     "Skeleton Barrel": [
-      8,
+      9,
       0
     ],
     "Hunter": [
@@ -25140,6 +25140,10 @@
     ],
     "Ronin": [
       9,
+      0
+    ],
+    "Boss Bandit": [
+      11,
       0
     ]
   },
@@ -25940,6 +25944,10 @@
     ],
     "Goblin Demolisher": [
       3,
+      0
+    ],
+    "Miner": [
+      9,
       0
     ]
   },
@@ -33868,6 +33876,10 @@
     ],
     "Bandit": [
       9,
+      0
+    ],
+    "Electro Giant": [
+      6,
       0
     ]
   },
