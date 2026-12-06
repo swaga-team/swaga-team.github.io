@@ -13923,5 +13923,145 @@
       }
     ],
     "at": "2026-12-06T13:23:59+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      {
+        "name": "Phoenix",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "league",
+    "tag": "#CGPUY8P2",
+    "name": "BIG BOY",
+    "league": 4,
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2G2VYP9G",
+    "name": "THE BOSS G.",
+    "cards": [
+      {
+        "name": "Balloon",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YGQU2GCJR",
+    "name": "Fen1ks",
+    "cards": [
+      {
+        "name": "Electro Dragon",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#29GJQ0G9Q",
+    "name": "✨R_U_B_I_N✨",
+    "cards": [
+      {
+        "name": "Golem",
+        "level": 15
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#CJR008LV9",
+    "name": "cook",
+    "arena": "Lumberlove Cabin",
+    "raw": "Arena_L11",
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#22JLP29RV",
+    "name": "Kale",
+    "cards": [
+      {
+        "name": "Giant Skeleton",
+        "level": 13
+      },
+      {
+        "name": "Skeleton Barrel",
+        "level": 13
+      },
+      {
+        "name": "Rocket",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2VVYJQ29",
+    "name": "Wizard",
+    "cards": [
+      {
+        "name": "Goblin Giant",
+        "level": 8
+      },
+      {
+        "name": "Minion Giant",
+        "level": 6
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJQQLCJP8",
+    "name": "Генри lll",
+    "cards": [
+      {
+        "name": "Giant",
+        "level": 10
+      },
+      {
+        "name": "Zappies",
+        "level": 9
+      },
+      {
+        "name": "Minion Horde",
+        "level": 8
+      }
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#VJQQLCJP8",
+    "name": "Генри lll",
+    "cards": [
+      "Goblin Barrel"
+    ],
+    "at": "2026-12-06T21:49:24+00:00"
   }
 ]
