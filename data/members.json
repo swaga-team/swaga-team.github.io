@@ -2,8 +2,8 @@
   "#LV0GVYYL8": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 2376,
-      "current": 585,
+      "closed": 2961,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -24,12 +24,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 798
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 585
         }
       ]
     },
     "donations_received": {
-      "closed": 2425,
-      "current": 525,
+      "closed": 2950,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -50,21 +54,25 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 555
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 525
         }
       ]
     },
     "name": "kkyo",
     "role": "coLeader",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
   "#8UCG80RYR": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 840,
-      "current": 164,
+      "closed": 1004,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -85,12 +93,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 88
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 164
         }
       ]
     },
     "donations_received": {
-      "closed": 240,
-      "current": 80,
+      "closed": 320,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -103,13 +115,17 @@
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
           "value": 160
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 80
         }
       ]
     },
     "name": "Daisy Sprout",
     "role": "leader",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
@@ -161,8 +177,8 @@
   "#R98U8U290": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1505,
-      "current": 470,
+      "closed": 1975,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -183,6 +199,10 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 407
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 470
         }
       ]
     },
@@ -203,15 +223,15 @@
     "name": "tenkuu.☁️",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
   "#9JQ8PCJ": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 836,
-      "current": 241,
+      "closed": 1077,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -232,12 +252,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 133
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 241
         }
       ]
     },
     "donations_received": {
-      "closed": 1960,
-      "current": 360,
+      "closed": 2320,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -258,13 +282,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 360
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 360
         }
       ]
     },
     "name": "lastiq",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-10-05",
     "joined_precision": "approx"
   },
@@ -308,8 +336,8 @@
   "#CGPUY8P2": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 2401,
-      "current": 516,
+      "closed": 2917,
+      "current": 42,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -330,12 +358,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 670
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 516
         }
       ]
     },
     "donations_received": {
-      "closed": 2120,
-      "current": 480,
+      "closed": 2600,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -356,13 +388,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 600
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 480
         }
       ]
     },
     "name": "BIG BOY",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
@@ -386,8 +422,8 @@
   "#U0QJL29PY": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 880,
-      "current": 218,
+      "closed": 1098,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -408,12 +444,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 268
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 218
         }
       ]
     },
     "donations_received": {
-      "closed": 1160,
-      "current": 280,
+      "closed": 1440,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -434,21 +474,25 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 280
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 280
         }
       ]
     },
     "name": "egor",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
   "#YQ2VLPJ0L": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1975,
-      "current": 426,
+      "closed": 2401,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -469,12 +513,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 507
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 426
         }
       ]
     },
     "donations_received": {
-      "closed": 1686,
-      "current": 424,
+      "closed": 2110,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -495,13 +543,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 376
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 424
         }
       ]
     },
     "name": "arch1tector",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-31",
     "joined_precision": "approx"
   },
@@ -640,8 +692,8 @@
   "#PL82RPJUJ": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1718,
-      "current": 401,
+      "closed": 2119,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -662,12 +714,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 340
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 401
         }
       ]
     },
     "donations_received": {
-      "closed": 2030,
-      "current": 496,
+      "closed": 2526,
+      "current": 16,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -688,21 +744,25 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 488
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 496
         }
       ]
     },
     "name": ")))",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-10-05",
     "joined_precision": "approx"
   },
   "#29GJQ0G9Q": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1636,
-      "current": 910,
+      "closed": 2546,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -723,12 +783,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 808
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 910
         }
       ]
     },
     "donations_received": {
-      "closed": 1920,
-      "current": 600,
+      "closed": 2520,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -749,21 +813,25 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 616
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 600
         }
       ]
     },
     "name": "✨R_U_B_I_N✨",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
   "#PQQ2JYL2G": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 3297,
-      "current": 371,
+      "closed": 3668,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -784,12 +852,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 642
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 371
         }
       ]
     },
     "donations_received": {
-      "closed": 2560,
-      "current": 440,
+      "closed": 3000,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -810,13 +882,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 480
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 440
         }
       ]
     },
     "name": "MFbren",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-31",
     "joined_precision": "approx"
   },
@@ -880,12 +956,18 @@
   "#222YY9YCC": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 0,
-      "current": 10
+      "closed": 10,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 10
+        }
+      ]
     },
     "donations_received": {
-      "closed": 1992,
-      "current": 400,
+      "closed": 2392,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -906,13 +988,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 480
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 400
         }
       ]
     },
     "name": "king abolfazl",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-10-12",
     "joined_precision": "approx"
   },
@@ -1004,8 +1090,8 @@
   "#9RJPRQLL2": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1537,
-      "current": 481,
+      "closed": 2018,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1026,12 +1112,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 433
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 481
         }
       ]
     },
     "donations_received": {
-      "closed": 1840,
-      "current": 440,
+      "closed": 2280,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1052,21 +1142,25 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 470
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 440
         }
       ]
     },
     "name": "Morj",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "approx"
   },
   "#JU2L2U8LG": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1046,
-      "current": 10,
+      "closed": 1056,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1087,6 +1181,10 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 106
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 10
         }
       ]
     },
@@ -1115,15 +1213,15 @@
     "name": "адцкий гей",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-09-21",
     "joined_precision": "approx"
   },
   "#CJR008LV9": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 1787,
-      "current": 194,
+      "closed": 1981,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1144,12 +1242,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 273
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 194
         }
       ]
     },
     "donations_received": {
-      "closed": 1594,
-      "current": 200,
+      "closed": 1794,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1170,21 +1272,25 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 240
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 200
         }
       ]
     },
     "name": "cook",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-10-19",
     "joined_precision": "approx"
   },
   "#22JLP29RV": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 85,
-      "current": 58,
+      "closed": 143,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1201,12 +1307,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 18
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 58
         }
       ]
     },
     "donations_received": {
-      "closed": 1072,
-      "current": 280,
+      "closed": 1352,
+      "current": 8,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1227,13 +1337,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 120
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 280
         }
       ]
     },
     "name": "Kale",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-09-21",
     "joined_precision": "approx"
   },
@@ -1405,8 +1519,8 @@
   "#9282CQQ90": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 902,
-      "current": 134,
+      "closed": 1036,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1427,12 +1541,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 165
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 134
         }
       ]
     },
     "donations_received": {
-      "closed": 1240,
-      "current": 360,
+      "closed": 1600,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1453,13 +1571,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 320
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 360
         }
       ]
     },
     "name": "Чушпан",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-10-12",
     "joined_precision": "approx"
   },
@@ -1545,8 +1667,8 @@
   "#V0RCP20LR": {
     "first_seen": "2026-10-27T06:08:26+00:00",
     "donations": {
-      "closed": 2948,
-      "current": 646,
+      "closed": 3594,
+      "current": 34,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1567,12 +1689,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 638
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 646
         }
       ]
     },
     "donations_received": {
-      "closed": 2280,
-      "current": 480,
+      "closed": 2760,
+      "current": 16,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1593,13 +1719,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 360
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 480
         }
       ]
     },
     "name": "Clasher",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00",
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00",
     "joined": "2026-08-24",
     "joined_precision": "before"
   },
@@ -1660,8 +1790,8 @@
   "#VJQQLCJP8": {
     "first_seen": "2026-10-29T20:50:15+00:00",
     "donations": {
-      "closed": 311,
-      "current": 135,
+      "closed": 446,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1682,12 +1812,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 104
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 135
         }
       ]
     },
     "donations_received": {
-      "closed": 1080,
-      "current": 280,
+      "closed": 1360,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-02T01:09:11+00:00",
@@ -1708,13 +1842,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 400
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 280
         }
       ]
     },
     "name": "Генри lll",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#PLUQRR22G": {
     "first_seen": "2026-10-30T04:52:35+00:00",
@@ -1864,8 +2002,8 @@
   "#J0VGQP9PY": {
     "first_seen": "2026-11-05T20:55:06+00:00",
     "donations": {
-      "closed": 166,
-      "current": 66,
+      "closed": 232,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-09T01:12:28+00:00",
@@ -1878,12 +2016,16 @@
         {
           "closed_at": "2026-11-23T03:01:28+00:00",
           "value": 40
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 66
         }
       ]
     },
     "donations_received": {
-      "closed": 280,
-      "current": 50,
+      "closed": 330,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-09T01:12:28+00:00",
@@ -1900,13 +2042,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 40
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 50
         }
       ]
     },
     "name": "алиса спийс❤️",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#QU8082PC2": {
     "first_seen": "2026-11-05T23:48:59+00:00",
@@ -2084,7 +2230,7 @@
     "name": "Картошка Боб",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#90QGJUUG": {
     "first_seen": "2026-11-09T15:00:08+00:00",
@@ -2122,8 +2268,8 @@
       ]
     },
     "donations_received": {
-      "closed": 1440,
-      "current": 360,
+      "closed": 1800,
+      "current": 16,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2136,19 +2282,23 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 600
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 360
         }
       ]
     },
     "name": "Infamous",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#2G2VYP9G": {
     "first_seen": "2026-11-09T17:15:24+00:00",
     "donations": {
-      "closed": 248,
-      "current": 441,
+      "closed": 689,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2161,12 +2311,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 184
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 441
         }
       ]
     },
     "donations_received": {
-      "closed": 360,
-      "current": 360,
+      "closed": 720,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2179,19 +2333,23 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 200
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 360
         }
       ]
     },
     "name": "THE BOSS G.",
     "role": "elder",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#VC298L8UV": {
     "first_seen": "2026-11-09T19:59:11+00:00",
     "donations": {
-      "closed": 780,
-      "current": 344,
+      "closed": 1124,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2204,12 +2362,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 305
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 344
         }
       ]
     },
     "donations_received": {
-      "closed": 1720,
-      "current": 660,
+      "closed": 2380,
+      "current": 30,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2222,19 +2384,23 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 634
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 660
         }
       ]
     },
     "name": "ink",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#2QQG2QPCY": {
     "first_seen": "2026-11-09T22:51:48+00:00",
     "donations": {
-      "closed": 986,
-      "current": 614,
+      "closed": 1600,
+      "current": 26,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2247,12 +2413,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 278
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 614
         }
       ]
     },
     "donations_received": {
-      "closed": 1280,
-      "current": 575,
+      "closed": 1855,
+      "current": 16,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2265,13 +2435,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 440
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 575
         }
       ]
     },
     "name": "Clasher",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#VU2P0VJYC": {
     "first_seen": "2026-11-11T17:58:49+00:00",
@@ -2348,8 +2522,8 @@
   "#YGQU2GCJR": {
     "first_seen": "2026-11-13T13:13:44+00:00",
     "donations": {
-      "closed": 1069,
-      "current": 292,
+      "closed": 1361,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2362,12 +2536,16 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 449
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 292
         }
       ]
     },
     "donations_received": {
-      "closed": 1280,
-      "current": 400,
+      "closed": 1680,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-16T01:29:59+00:00",
@@ -2380,13 +2558,17 @@
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 520
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 400
         }
       ]
     },
     "name": "Fen1ks",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#GU0VGJCJC": {
     "first_seen": "2026-11-16T18:59:56+00:00",
@@ -2706,83 +2888,107 @@
   "#VUR0YRJLV": {
     "first_seen": "2026-11-23T19:08:30+00:00",
     "donations": {
-      "closed": 82,
-      "current": 94,
+      "closed": 176,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 82
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 94
         }
       ]
     },
     "donations_received": {
-      "closed": 160,
-      "current": 200,
+      "closed": 360,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 160
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 200
         }
       ]
     },
     "name": "EEEE.",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#80LP8PCVJ": {
     "first_seen": "2026-11-23T22:59:09+00:00",
     "donations": {
-      "closed": 412,
-      "current": 396,
+      "closed": 808,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 412
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 396
         }
       ]
     },
     "donations_received": {
-      "closed": 400,
-      "current": 360,
+      "closed": 760,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 400
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 360
         }
       ]
     },
     "name": "paraDOXX",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#2VVYJQ29": {
     "first_seen": "2026-11-24T16:18:56+00:00",
     "donations": {
-      "closed": 421,
-      "current": 518,
+      "closed": 939,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 421
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 518
         }
       ]
     },
     "donations_received": {
-      "closed": 320,
-      "current": 520,
+      "closed": 840,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 320
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 520
         }
       ]
     },
     "name": "Wizard",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#2GVPJGQJR": {
     "first_seen": "2026-11-24T23:03:38+00:00",
@@ -2808,29 +3014,37 @@
   "#U209Q88J2": {
     "first_seen": "2026-11-25T07:29:37+00:00",
     "donations": {
-      "closed": 188,
-      "current": 153,
+      "closed": 341,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 188
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 153
         }
       ]
     },
     "donations_received": {
-      "closed": 120,
-      "current": 160,
+      "closed": 280,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 120
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 160
         }
       ]
     },
     "name": "Myxa",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#QGGC9R0VC": {
     "first_seen": "2026-11-25T07:29:37+00:00",
@@ -2850,56 +3064,72 @@
   "#P89G20JV8": {
     "first_seen": "2026-11-26T07:28:15+00:00",
     "donations": {
-      "closed": 144,
-      "current": 332,
+      "closed": 476,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 144
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 332
         }
       ]
     },
     "donations_received": {
-      "closed": 120,
-      "current": 280,
+      "closed": 400,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 120
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 280
         }
       ]
     },
     "name": "1xforever",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#CCRG20G8Q": {
     "first_seen": "2026-11-26T07:28:15+00:00",
     "donations": {
-      "closed": 152,
-      "current": 387,
+      "closed": 539,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 152
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 387
         }
       ]
     },
     "donations_received": {
-      "closed": 80,
-      "current": 320,
+      "closed": 400,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 80
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 320
         }
       ]
     },
     "name": "SandR",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#UUPV98LRJ": {
     "first_seen": "2026-11-26T07:28:15+00:00",
@@ -2914,34 +3144,42 @@
     "name": "tt:KODY",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#VRGCVLJ99": {
     "first_seen": "2026-11-26T07:28:15+00:00",
     "donations": {
-      "closed": 70,
-      "current": 150,
+      "closed": 220,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 70
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 150
         }
       ]
     },
     "donations_received": {
-      "closed": 80,
-      "current": 120,
+      "closed": 200,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 80
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 120
         }
       ]
     },
     "name": "reward",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#P22UPQVC9": {
     "first_seen": "2026-11-27T10:48:45+00:00",
@@ -2967,68 +3205,114 @@
   "#PJ82CJY0C": {
     "first_seen": "2026-11-27T19:56:04+00:00",
     "donations": {
-      "closed": 0,
-      "current": 68
+      "closed": 68,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 68
+        }
+      ]
     },
     "donations_received": {
-      "closed": 40,
-      "current": 120,
+      "closed": 160,
+      "current": 0,
       "weeks": [
         {
           "closed_at": "2026-11-30T08:10:19+00:00",
           "value": 40
+        },
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 120
         }
       ]
     },
     "name": "Destroyee",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#GRVRGVCY2": {
     "first_seen": "2026-11-30T21:23:14+00:00",
     "donations": {
-      "closed": 0,
-      "current": 240
+      "closed": 240,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 240
+        }
+      ]
     },
     "donations_received": {
-      "closed": 0,
-      "current": 320
+      "closed": 320,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 320
+        }
+      ]
     },
     "name": "MegaSadas",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#R89RQYRJV": {
     "first_seen": "2026-11-30T21:23:14+00:00",
     "donations": {
-      "closed": 0,
-      "current": 16
+      "closed": 16,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 16
+        }
+      ]
     },
     "donations_received": {
-      "closed": 0,
-      "current": 80
+      "closed": 80,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 80
+        }
+      ]
     },
     "name": "Tomete kudasai",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#28YQVQJYV": {
     "first_seen": "2026-12-02T08:57:16+00:00",
     "donations": {
-      "closed": 0,
-      "current": 1062
+      "closed": 1062,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 1062
+        }
+      ]
     },
     "donations_received": {
-      "closed": 0,
-      "current": 520
+      "closed": 520,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 520
+        }
+      ]
     },
     "name": "Nastya",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#V9QVRJJ": {
     "first_seen": "2026-12-04T07:52:19+00:00",
@@ -3043,22 +3327,34 @@
     "name": "Monaivi",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#PYVPR02GJ": {
     "first_seen": "2026-12-04T23:52:55+00:00",
     "donations": {
-      "closed": 0,
-      "current": 80
+      "closed": 80,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 80
+        }
+      ]
     },
     "donations_received": {
-      "closed": 0,
-      "current": 80
+      "closed": 80,
+      "current": 0,
+      "weeks": [
+        {
+          "closed_at": "2026-12-07T03:25:24+00:00",
+          "value": 80
+        }
+      ]
     },
     "name": "Bagetto",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#2LRC9RQ8G": {
     "first_seen": "2026-12-06T03:55:36+00:00",
@@ -3073,7 +3369,7 @@
     "name": "ДАНОН",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#UU08QCUV8": {
     "first_seen": "2026-12-06T21:49:24+00:00",
@@ -3088,7 +3384,7 @@
     "name": "Lays",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   },
   "#2PGGQVVYY": {
     "first_seen": "2026-12-06T21:49:24+00:00",
@@ -3103,6 +3399,6 @@
     "name": "KBAHT",
     "role": "member",
     "in_clan": true,
-    "last_seen_in_clan": "2026-12-06T21:49:24+00:00"
+    "last_seen_in_clan": "2026-12-07T03:25:24+00:00"
   }
 }
