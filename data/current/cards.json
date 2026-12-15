@@ -4515,7 +4515,7 @@
       0
     ],
     "Golem": [
-      11,
+      12,
       0
     ],
     "Fire Spirit": [
@@ -4579,7 +4579,7 @@
       0
     ],
     "Giant Snowball": [
-      12,
+      13,
       0
     ],
     "Freeze": [
@@ -4623,7 +4623,7 @@
       0
     ],
     "Earthquake": [
-      11,
+      12,
       0
     ],
     "Tesla": [
@@ -4631,7 +4631,7 @@
       1
     ],
     "Royal Hogs": [
-      13,
+      14,
       0
     ],
     "Zappies": [
@@ -4743,7 +4743,7 @@
       0
     ],
     "Ice Wizard": [
-      12,
+      13,
       0
     ],
     "Lumberjack": [
@@ -6925,7 +6925,7 @@
       0
     ],
     "Giant Skeleton": [
-      13,
+      14,
       0
     ],
     "Goblin Hut": [
@@ -8237,7 +8237,7 @@
       0
     ],
     "Knight": [
-      15,
+      16,
       2
     ],
     "Elite Barbarians": [
@@ -23859,7 +23859,7 @@
       0
     ],
     "Hog Rider": [
-      10,
+      11,
       0
     ],
     "Bats": [
@@ -24743,7 +24743,7 @@
   },
   "#228RGGVQV2": {
     "Knight": [
-      11,
+      12,
       1
     ],
     "Archers": [
@@ -24771,7 +24771,7 @@
       0
     ],
     "Mini P.E.K.K.A": [
-      11,
+      12,
       0
     ],
     "Spear Goblins": [
@@ -24827,7 +24827,7 @@
       0
     ],
     "Electro Spirit": [
-      11,
+      12,
       0
     ],
     "Wizard": [
@@ -24875,7 +24875,7 @@
       0
     ],
     "Bomb Tower": [
-      8,
+      9,
       0
     ],
     "Firecracker": [
@@ -24895,7 +24895,7 @@
       0
     ],
     "Flying Machine": [
-      10,
+      12,
       0
     ],
     "Minion Giant": [
@@ -24943,7 +24943,7 @@
       2
     ],
     "Ice Golem": [
-      10,
+      11,
       0
     ],
     "Lightning": [
@@ -24959,11 +24959,11 @@
       1
     ],
     "Barbarian Barrel": [
-      10,
+      11,
       0
     ],
     "Poison": [
-      11,
+      12,
       0
     ],
     "Freeze": [
@@ -24975,7 +24975,7 @@
       0
     ],
     "Elite Barbarians": [
-      10,
+      11,
       0
     ],
     "Vines": [
@@ -25015,7 +25015,7 @@
       0
     ],
     "Hunter": [
-      9,
+      11,
       0
     ],
     "Zappies": [
@@ -25139,7 +25139,7 @@
       0
     ],
     "Spirit Empress": [
-      12,
+      13,
       0
     ],
     "Cannon Cart": [
@@ -25215,7 +25215,7 @@
       0
     ],
     "Archer Queen": [
-      11,
+      12,
       0
     ],
     "Mighty Miner": [
@@ -40047,7 +40047,7 @@
       0
     ],
     "Golem": [
-      10,
+      11,
       0
     ],
     "Cannon Cart": [
@@ -41811,6 +41811,10 @@
     "Minion Giant": [
       3,
       0
+    ],
+    "Barbarian King": [
+      11,
+      0
     ]
   },
   "#UU08QCUV8": {
@@ -42426,7 +42430,7 @@
     ],
     "Barbarians": [
       8,
-      0
+      1
     ],
     "Royal Ghost": [
       10,
@@ -42705,11 +42709,11 @@
       0
     ],
     "Electro Wizard": [
-      12,
+      13,
       0
     ],
     "Mirror": [
-      15,
+      16,
       0
     ],
     "The Log": [
@@ -42778,6 +42782,10 @@
     ],
     "Goblin Machine": [
       10,
+      0
+    ],
+    "Goblinstein": [
+      11,
       0
     ]
   },
@@ -44772,6 +44780,56 @@
     ],
     "Bomber": [
       5,
+      0
+    ]
+  },
+  "#229P9RJRQ8": {
+    "Knight": [
+      2,
+      0
+    ],
+    "Archers": [
+      1,
+      0
+    ],
+    "Minions": [
+      1,
+      0
+    ],
+    "Arrows": [
+      1,
+      0
+    ],
+    "Fireball": [
+      3,
+      0
+    ],
+    "Giant": [
+      3,
+      0
+    ],
+    "Mini P.E.K.K.A": [
+      3,
+      0
+    ],
+    "Musketeer": [
+      3,
+      0
+    ],
+    "Goblins": [
+      1,
+      0
+    ],
+    "Spear Goblins": [
+      1,
+      0
+    ],
+    "Goblin Hut": [
+      3,
+      0
+    ],
+    "Goblin Cage": [
+      3,
       0
     ]
   }
