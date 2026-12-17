@@ -193,7 +193,7 @@
     "threeCrownWins": 1094,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 37905,
+    "totalDonations": 37915,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -1289,15 +1289,15 @@
   },
   "#PL82RPJUJ": {
     "expLevel": 56,
-    "trophies": 11938,
-    "bestTrophies": 11967,
-    "wins": 1159,
+    "trophies": 12025,
+    "bestTrophies": 12025,
+    "wins": 1162,
     "losses": 1089,
-    "battleCount": 2248,
-    "threeCrownWins": 647,
+    "battleCount": 2251,
+    "threeCrownWins": 649,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 27301,
+    "totalDonations": 27311,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -1751,10 +1751,10 @@
     "expLevel": 35,
     "trophies": 10620,
     "bestTrophies": 10653,
-    "wins": 2804,
-    "losses": 2465,
-    "battleCount": 5269,
-    "threeCrownWins": 977,
+    "wins": 2813,
+    "losses": 2469,
+    "battleCount": 5282,
+    "threeCrownWins": 978,
     "warDayWins": 40,
     "clanCardsCollected": 109447,
     "totalDonations": 31174,
@@ -1832,11 +1832,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Executioner",
+      "name": "Goblin Drill",
       "rarity": "epic",
-      "elixirCost": 5,
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/9XL5BP2mqzV8kza6KF8rOxrpCZTyuGLp2l413DTjEoM.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/eN2TKUYbih-26yBi0xy5LVFOA0zDftgDqxxnVfdIg1o.png"
     }
   },
   "#CY0LPRRUJ": {
@@ -4699,15 +4699,15 @@
   },
   "#VJJUCQLVY": {
     "expLevel": 1,
-    "trophies": 8063,
+    "trophies": 8033,
     "bestTrophies": 8214,
     "wins": 1394,
-    "losses": 1112,
-    "battleCount": 2506,
+    "losses": 1113,
+    "battleCount": 2507,
     "threeCrownWins": 457,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 4646,
+    "totalDonations": 4664,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -4782,11 +4782,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Cannon Cart",
-      "rarity": "epic",
+      "name": "Giant",
+      "rarity": "rare",
       "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/aqwxRz8HXzqlMCO4WMXNA1txynjXTsLinknqsgZLbok.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Axr4ox5_b7edmLsoHxBX3vmgijAIibuF6RImTbqLlXE.png"
     }
   },
   "#90QGJUUG": {
@@ -5067,15 +5067,15 @@
   },
   "#VC298L8UV": {
     "expLevel": 1,
-    "trophies": 3982,
-    "bestTrophies": 3982,
-    "wins": 473,
+    "trophies": 4012,
+    "bestTrophies": 4012,
+    "wins": 474,
     "losses": 376,
-    "battleCount": 849,
-    "threeCrownWins": 161,
+    "battleCount": 850,
+    "threeCrownWins": 162,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 1384,
+    "totalDonations": 1408,
     "currentPathOfLegendSeasonResult": null,
     "lastPathOfLegendSeasonResult": null,
     "bestPathOfLegendSeasonResult": null,
@@ -5138,24 +5138,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Mini P.E.K.K.A",
+      "name": "Hog Rider",
       "rarity": "rare",
       "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Fmltc4j3Ve9vO_xhHHPEO3PRP3SmU2oKp2zkZQHRZT4.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
     }
   },
   "#2QQG2QPCY": {
     "expLevel": 57,
     "trophies": 11008,
     "bestTrophies": 11008,
-    "wins": 2597,
-    "losses": 1219,
-    "battleCount": 3816,
-    "threeCrownWins": 1190,
+    "wins": 2605,
+    "losses": 1223,
+    "battleCount": 3828,
+    "threeCrownWins": 1191,
     "warDayWins": 7,
     "clanCardsCollected": 6930,
-    "totalDonations": 28580,
+    "totalDonations": 28588,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -5230,11 +5230,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Dart Goblin",
-      "rarity": "rare",
-      "elixirCost": 3,
+      "name": "Phoenix",
+      "rarity": "legendary",
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/BmpK3bqEAviflqHCdxxnfm-_l3pRPJw3qxHkwS55nCY.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/i0RoY1fs6ay7VAxyFEfZGIPnD002nAKcne9FtJsWBHM.png"
     }
   },
   "#VU2P0VJYC": {
@@ -5562,15 +5562,15 @@
   },
   "#YGQU2GCJR": {
     "expLevel": 42,
-    "trophies": 12735,
+    "trophies": 12704,
     "bestTrophies": 12774,
     "wins": 1285,
-    "losses": 720,
-    "battleCount": 2005,
+    "losses": 721,
+    "battleCount": 2006,
     "threeCrownWins": 445,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 18058,
+    "totalDonations": 18066,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -5637,19 +5637,19 @@
         "icon": "https://api-assets.clashroyale.com/cardevolutions/300/0lIoYf3Y_plFTzo95zZL93JVxpfb3MMgFDDhgSDGU9A.png"
       },
       {
-        "name": "Ram Rider",
-        "rarity": "legendary",
-        "elixirCost": 5,
+        "name": "Hog Rider",
+        "rarity": "rare",
+        "elixirCost": 4,
         "evolved": false,
-        "icon": "https://api-assets.clashroyale.com/cards/300/QaJyerT7f7oMyZ3Fv1glKymtLSvx7YUXisAulxl7zRI.png"
+        "icon": "https://api-assets.clashroyale.com/cards/300/Ubu0oUl8tZkusnkZf8Xv9Vno5IO29Y-jbZ4fhoNJ5oc.png"
       }
     ],
     "currentFavouriteCard": {
-      "name": "Wizard",
+      "name": "Valkyrie",
       "rarity": "rare",
-      "elixirCost": 5,
+      "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Mej7vnv4H_3p_8qPs_N6_GKahy6HDr7pU7i9eTHS84U.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/0lIoYf3Y_plFTzo95zZL93JVxpfb3MMgFDDhgSDGU9A.png"
     }
   },
   "#GU0VGJCJC": {
@@ -6662,7 +6662,7 @@
     "threeCrownWins": 177,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 740,
+    "totalDonations": 748,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -6838,15 +6838,15 @@
   },
   "#2VVYJQ29": {
     "expLevel": 43,
-    "trophies": 8500,
-    "bestTrophies": 8512,
-    "wins": 2698,
-    "losses": 1980,
-    "battleCount": 4678,
-    "threeCrownWins": 1615,
+    "trophies": 8527,
+    "bestTrophies": 8527,
+    "wins": 2699,
+    "losses": 1981,
+    "battleCount": 4680,
+    "threeCrownWins": 1616,
     "warDayWins": 164,
     "clanCardsCollected": 286908,
-    "totalDonations": 131573,
+    "totalDonations": 131623,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -7911,15 +7911,15 @@
   },
   "#28YQVQJYV": {
     "expLevel": 41,
-    "trophies": 11538,
-    "bestTrophies": 11538,
-    "wins": 3167,
-    "losses": 2770,
-    "battleCount": 5937,
-    "threeCrownWins": 2336,
+    "trophies": 11563,
+    "bestTrophies": 11597,
+    "wins": 3174,
+    "losses": 2778,
+    "battleCount": 5952,
+    "threeCrownWins": 2339,
     "warDayWins": 90,
     "clanCardsCollected": 126636,
-    "totalDonations": 61679,
+    "totalDonations": 61703,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -8097,13 +8097,13 @@
     "expLevel": 70,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 4919,
-    "losses": 4469,
-    "battleCount": 9388,
+    "wins": 4920,
+    "losses": 4470,
+    "battleCount": 9390,
     "threeCrownWins": 2339,
     "warDayWins": 34,
     "clanCardsCollected": 72430,
-    "totalDonations": 81938,
+    "totalDonations": 81964,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -9083,15 +9083,15 @@
   },
   "#8V29V989": {
     "expLevel": 41,
-    "trophies": 8966,
-    "bestTrophies": 8966,
-    "wins": 3462,
-    "losses": 2826,
-    "battleCount": 6288,
-    "threeCrownWins": 1832,
+    "trophies": 9502,
+    "bestTrophies": 9502,
+    "wins": 3483,
+    "losses": 2829,
+    "battleCount": 6312,
+    "threeCrownWins": 1844,
     "warDayWins": 25,
     "clanCardsCollected": 91443,
-    "totalDonations": 48141,
+    "totalDonations": 48175,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -9176,10 +9176,10 @@
   "#R8R9Y9J8C": {
     "expLevel": 16,
     "trophies": 6121,
-    "bestTrophies": 6125,
-    "wins": 435,
-    "losses": 305,
-    "battleCount": 740,
+    "bestTrophies": 6151,
+    "wins": 437,
+    "losses": 307,
+    "battleCount": 744,
     "threeCrownWins": 230,
     "warDayWins": 0,
     "clanCardsCollected": 0,
