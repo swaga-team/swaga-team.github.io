@@ -17368,5 +17368,50 @@
       }
     ],
     "at": "2026-12-17T19:42:55+00:00"
+  },
+  {
+    "type": "league",
+    "tag": "#PYVPR02GJ",
+    "name": "Bagetto",
+    "league": 2,
+    "at": "2026-12-17T23:36:15+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "arena": "Royal Road",
+    "raw": "Arena_L12",
+    "at": "2026-12-17T23:36:15+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "cards": [
+      {
+        "name": "Sparky",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-17T23:36:15+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      {
+        "name": "Inferno Tower",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-17T23:36:15+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#Y8UJLQY9P",
+    "name": "CRAMBERRY",
+    "at": "2026-12-17T23:36:15+00:00"
   }
 ]
