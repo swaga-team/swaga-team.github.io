@@ -4,7 +4,7 @@
   "type": "open",
   "description": "Активно идём в топ 1000! Пропустил 2 кв подряд - кик. Семь дней афк так же. -> swagateam .site <-",
   "badgeId": 16000072,
-  "clanScore": 116991,
+  "clanScore": 116690,
   "clanWarTrophies": 2355,
   "location": {
     "id": 57000193,
@@ -13,17 +13,17 @@
     "countryCode": "RU"
   },
   "requiredTrophies": 3000,
-  "donationsPerWeek": 7828,
+  "donationsPerWeek": 8196,
   "clanChestStatus": "inactive",
   "clanChestLevel": 1,
   "clanChestMaxLevel": 0,
-  "members": 46,
+  "members": 45,
   "memberList": [
     {
-      "tag": "#LV0GVYYL8",
-      "name": "kkyo",
-      "role": "coLeader",
-      "lastSeen": "20261218T111753.000Z",
+      "tag": "#GRVRGVCY2",
+      "name": "MegaSadas",
+      "role": "member",
+      "lastSeen": "20261218T170539.000Z",
       "expLevel": 0,
       "trophies": 14000,
       "arena": {
@@ -32,16 +32,16 @@
         "rawName": "Arena_L18"
       },
       "clanRank": 1,
-      "previousClanRank": 5,
-      "donations": 346,
-      "donationsReceived": 346,
+      "previousClanRank": 3,
+      "donations": 500,
+      "donationsReceived": 360,
       "clanChestPoints": 0
     },
     {
-      "tag": "#9JQ8PCJ",
-      "name": "lastiq",
+      "tag": "#CGPUY8P2",
+      "name": "BIG BOY",
       "role": "elder",
-      "lastSeen": "20261218T085133.000Z",
+      "lastSeen": "20261218T170004.000Z",
       "expLevel": 0,
       "trophies": 14000,
       "arena": {
@@ -50,16 +50,16 @@
         "rawName": "Arena_L18"
       },
       "clanRank": 2,
-      "previousClanRank": 4,
-      "donations": 216,
-      "donationsReceived": 200,
+      "previousClanRank": 1,
+      "donations": 285,
+      "donationsReceived": 320,
       "clanChestPoints": 0
     },
     {
-      "tag": "#GRVRGVCY2",
-      "name": "MegaSadas",
-      "role": "member",
-      "lastSeen": "20261218T084702.000Z",
+      "tag": "#9JQ8PCJ",
+      "name": "lastiq",
+      "role": "elder",
+      "lastSeen": "20261218T163223.000Z",
       "expLevel": 0,
       "trophies": 14000,
       "arena": {
@@ -68,16 +68,16 @@
         "rawName": "Arena_L18"
       },
       "clanRank": 3,
-      "previousClanRank": 3,
-      "donations": 500,
-      "donationsReceived": 360,
+      "previousClanRank": 4,
+      "donations": 234,
+      "donationsReceived": 224,
       "clanChestPoints": 0
     },
     {
-      "tag": "#R98U8U290",
-      "name": "tenkuu.☁️",
-      "role": "member",
-      "lastSeen": "20261218T050745.000Z",
+      "tag": "#LV0GVYYL8",
+      "name": "kkyo",
+      "role": "coLeader",
+      "lastSeen": "20261218T153249.000Z",
       "expLevel": 0,
       "trophies": 14000,
       "arena": {
@@ -86,8 +86,44 @@
         "rawName": "Arena_L18"
       },
       "clanRank": 4,
+      "previousClanRank": 5,
+      "donations": 354,
+      "donationsReceived": 370,
+      "clanChestPoints": 0
+    },
+    {
+      "tag": "#R98U8U290",
+      "name": "tenkuu.☁️",
+      "role": "member",
+      "lastSeen": "20261218T151411.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 5,
       "previousClanRank": 6,
-      "donations": 104,
+      "donations": 120,
+      "donationsReceived": 0,
+      "clanChestPoints": 0
+    },
+    {
+      "tag": "#8UCG80RYR",
+      "name": "Daisy Sprout",
+      "role": "leader",
+      "lastSeen": "20261218T144950.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 6,
+      "previousClanRank": 7,
+      "donations": 26,
       "donationsReceived": 0,
       "clanChestPoints": 0
     },
@@ -103,28 +139,10 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 5,
+      "clanRank": 7,
       "previousClanRank": 2,
       "donations": 351,
       "donationsReceived": 236,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#CGPUY8P2",
-      "name": "BIG BOY",
-      "role": "elder",
-      "lastSeen": "20261217T210520.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 6,
-      "previousClanRank": 1,
-      "donations": 251,
-      "donationsReceived": 280,
       "clanChestPoints": 0
     },
     {
@@ -139,28 +157,10 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 7,
+      "clanRank": 8,
       "previousClanRank": 8,
       "donations": 189,
       "donationsReceived": 160,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#8UCG80RYR",
-      "name": "Daisy Sprout",
-      "role": "leader",
-      "lastSeen": "20261217T085656.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 8,
-      "previousClanRank": 7,
-      "donations": 18,
-      "donationsReceived": 0,
       "clanChestPoints": 0
     },
     {
@@ -185,9 +185,9 @@
       "tag": "#2G2VYP9G",
       "name": "THE BOSS G.",
       "role": "elder",
-      "lastSeen": "20261217T182448.000Z",
+      "lastSeen": "20261218T142842.000Z",
       "expLevel": 0,
-      "trophies": 13434,
+      "trophies": 13436,
       "arena": {
         "id": 54000143,
         "name": "Little Prince's Tavern",
@@ -203,9 +203,9 @@
       "tag": "#YGQU2GCJR",
       "name": "Fen1ks",
       "role": "member",
-      "lastSeen": "20261217T220656.000Z",
+      "lastSeen": "20261218T112824.000Z",
       "expLevel": 0,
-      "trophies": 12704,
+      "trophies": 12737,
       "arena": {
         "id": 54000142,
         "name": "Ultimate Clash Pit",
@@ -213,17 +213,17 @@
       },
       "clanRank": 11,
       "previousClanRank": 11,
-      "donations": 121,
-      "donationsReceived": 320,
+      "donations": 137,
+      "donationsReceived": 360,
       "clanChestPoints": 0
     },
     {
       "tag": "#PQQ2JYL2G",
       "name": "MFbren",
       "role": "elder",
-      "lastSeen": "20261218T090851.000Z",
+      "lastSeen": "20261218T123342.000Z",
       "expLevel": 0,
-      "trophies": 12349,
+      "trophies": 12318,
       "arena": {
         "id": 54000141,
         "name": "Magic Academy",
@@ -231,7 +231,7 @@
       },
       "clanRank": 12,
       "previousClanRank": 12,
-      "donations": 183,
+      "donations": 199,
       "donationsReceived": 240,
       "clanChestPoints": 0
     },
@@ -239,7 +239,7 @@
       "tag": "#29GJQ0G9Q",
       "name": "✨R_U_B_I_N✨",
       "role": "member",
-      "lastSeen": "20261218T102206.000Z",
+      "lastSeen": "20261218T171810.000Z",
       "expLevel": 0,
       "trophies": 12303,
       "arena": {
@@ -249,15 +249,15 @@
       },
       "clanRank": 13,
       "previousClanRank": 13,
-      "donations": 257,
-      "donationsReceived": 360,
+      "donations": 289,
+      "donationsReceived": 400,
       "clanChestPoints": 0
     },
     {
       "tag": "#PL82RPJUJ",
       "name": ")))",
       "role": "coLeader",
-      "lastSeen": "20261218T072555.000Z",
+      "lastSeen": "20261218T171552.000Z",
       "expLevel": 0,
       "trophies": 12000,
       "arena": {
@@ -267,17 +267,17 @@
       },
       "clanRank": 14,
       "previousClanRank": 14,
-      "donations": 394,
-      "donationsReceived": 280,
+      "donations": 444,
+      "donationsReceived": 320,
       "clanChestPoints": 0
     },
     {
       "tag": "#28YQVQJYV",
       "name": "Nastya",
       "role": "member",
-      "lastSeen": "20261218T092753.000Z",
+      "lastSeen": "20261218T135956.000Z",
       "expLevel": 0,
-      "trophies": 11773,
+      "trophies": 11746,
       "arena": {
         "id": 54000132,
         "name": "Summit of Heroes",
@@ -285,8 +285,8 @@
       },
       "clanRank": 15,
       "previousClanRank": 15,
-      "donations": 526,
-      "donationsReceived": 400,
+      "donations": 534,
+      "donationsReceived": 440,
       "clanChestPoints": 0
     },
     {
@@ -329,7 +329,7 @@
       "tag": "#2QQG2QPCY",
       "name": "Clasher",
       "role": "member",
-      "lastSeen": "20261217T220155.000Z",
+      "lastSeen": "20261218T121910.000Z",
       "expLevel": 0,
       "trophies": 11008,
       "arena": {
@@ -339,7 +339,7 @@
       },
       "clanRank": 18,
       "previousClanRank": 18,
-      "donations": 270,
+      "donations": 283,
       "donationsReceived": 360,
       "clanChestPoints": 0
     },
@@ -365,7 +365,7 @@
       "tag": "#UU08QCUV8",
       "name": "Lays",
       "role": "member",
-      "lastSeen": "20261218T084318.000Z",
+      "lastSeen": "20261218T135221.000Z",
       "expLevel": 0,
       "trophies": 10530,
       "arena": {
@@ -380,10 +380,28 @@
       "clanChestPoints": 0
     },
     {
+      "tag": "#8V29V989",
+      "name": "kubAHAHA",
+      "role": "member",
+      "lastSeen": "20261218T152010.000Z",
+      "expLevel": 0,
+      "trophies": 10517,
+      "arena": {
+        "id": 54000130,
+        "name": "Royal Road",
+        "rawName": "Arena_L12"
+      },
+      "clanRank": 21,
+      "previousClanRank": 24,
+      "donations": 384,
+      "donationsReceived": 200,
+      "clanChestPoints": 0
+    },
+    {
       "tag": "#CJR008LV9",
       "name": "cook",
       "role": "member",
-      "lastSeen": "20261218T094023.000Z",
+      "lastSeen": "20261218T132310.000Z",
       "expLevel": 0,
       "trophies": 10503,
       "arena": {
@@ -391,28 +409,10 @@
         "name": "Royal Road",
         "rawName": "Arena_L12"
       },
-      "clanRank": 21,
-      "previousClanRank": 20,
-      "donations": 508,
-      "donationsReceived": 320,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#8V29V989",
-      "name": "kubAHAHA",
-      "role": "member",
-      "lastSeen": "20261218T091021.000Z",
-      "expLevel": 0,
-      "trophies": 10208,
-      "arena": {
-        "id": 54000117,
-        "name": "Lumberlove Cabin",
-        "rawName": "Arena_L11"
-      },
       "clanRank": 22,
-      "previousClanRank": 24,
-      "donations": 336,
-      "donationsReceived": 200,
+      "previousClanRank": 20,
+      "donations": 516,
+      "donationsReceived": 360,
       "clanChestPoints": 0
     },
     {
@@ -491,7 +491,7 @@
       "tag": "#CVJVPG9LP",
       "name": "PANCAKES44375",
       "role": "member",
-      "lastSeen": "20261218T092703.000Z",
+      "lastSeen": "20261218T124856.000Z",
       "expLevel": 0,
       "trophies": 9686,
       "arena": {
@@ -509,9 +509,9 @@
       "tag": "#20L098UL9C",
       "name": "zxc_maslina",
       "role": "member",
-      "lastSeen": "20261218T081710.000Z",
+      "lastSeen": "20261218T133744.000Z",
       "expLevel": 0,
-      "trophies": 9115,
+      "trophies": 9118,
       "arena": {
         "id": 54000020,
         "name": "Valkalla",
@@ -545,7 +545,7 @@
       "tag": "#VJJUCQLVY",
       "name": "Monkey D Luffy",
       "role": "member",
-      "lastSeen": "20261218T103819.000Z",
+      "lastSeen": "20261218T144510.000Z",
       "expLevel": 0,
       "trophies": 8206,
       "arena": {
@@ -555,7 +555,7 @@
       },
       "clanRank": 30,
       "previousClanRank": 30,
-      "donations": 814,
+      "donations": 872,
       "donationsReceived": 360,
       "clanChestPoints": 0
     },
@@ -599,7 +599,7 @@
       "tag": "#9282CQQ90",
       "name": "Чушпан",
       "role": "member",
-      "lastSeen": "20261217T155319.000Z",
+      "lastSeen": "20261218T153510.000Z",
       "expLevel": 0,
       "trophies": 7500,
       "arena": {
@@ -632,6 +632,24 @@
       "clanChestPoints": 0
     },
     {
+      "tag": "#2VV092RCP",
+      "name": "Last",
+      "role": "member",
+      "lastSeen": "20261218T112237.000Z",
+      "expLevel": 0,
+      "trophies": 7001,
+      "arena": {
+        "id": 54000016,
+        "name": "Dragon Spa",
+        "rawName": "Arena_L5"
+      },
+      "clanRank": 35,
+      "previousClanRank": 36,
+      "donations": 96,
+      "donationsReceived": 160,
+      "clanChestPoints": 0
+    },
+    {
       "tag": "#VRRUQR9UP",
       "name": "gemoroy",
       "role": "member",
@@ -643,35 +661,17 @@
         "name": "Silent Sanctuary",
         "rawName": "Arena_L4"
       },
-      "clanRank": 35,
+      "clanRank": 36,
       "previousClanRank": 35,
       "donations": 0,
       "donationsReceived": 0,
       "clanChestPoints": 0
     },
     {
-      "tag": "#2VV092RCP",
-      "name": "Last",
-      "role": "member",
-      "lastSeen": "20261218T021917.000Z",
-      "expLevel": 0,
-      "trophies": 6742,
-      "arena": {
-        "id": 54000015,
-        "name": "Silent Sanctuary",
-        "rawName": "Arena_L4"
-      },
-      "clanRank": 36,
-      "previousClanRank": 36,
-      "donations": 80,
-      "donationsReceived": 120,
-      "clanChestPoints": 0
-    },
-    {
       "tag": "#228RGGVQV2",
       "name": "Infamous",
       "role": "member",
-      "lastSeen": "20261218T111802.000Z",
+      "lastSeen": "20261218T132534.000Z",
       "expLevel": 0,
       "trophies": 6506,
       "arena": {
@@ -686,36 +686,18 @@
       "clanChestPoints": 0
     },
     {
-      "tag": "#R8R9Y9J8C",
-      "name": "yourpassionbaby",
+      "tag": "#Y8UJLQY9P",
+      "name": "CRAMBERRY",
       "role": "member",
-      "lastSeen": "20261217T124656.000Z",
+      "lastSeen": "20261218T141045.000Z",
       "expLevel": 0,
-      "trophies": 6121,
+      "trophies": 6146,
       "arena": {
         "id": 54000014,
         "name": "Royal Crypt",
         "rawName": "Arena_L3"
       },
       "clanRank": 38,
-      "previousClanRank": 38,
-      "donations": 0,
-      "donationsReceived": 0,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#Y8UJLQY9P",
-      "name": "CRAMBERRY",
-      "role": "member",
-      "lastSeen": "20261218T110809.000Z",
-      "expLevel": 0,
-      "trophies": 6061,
-      "arena": {
-        "id": 54000014,
-        "name": "Royal Crypt",
-        "rawName": "Arena_L3"
-      },
-      "clanRank": 39,
       "previousClanRank": 0,
       "donations": 18,
       "donationsReceived": 40,
@@ -725,15 +707,15 @@
       "tag": "#VC298L8UV",
       "name": "ink",
       "role": "member",
-      "lastSeen": "20261218T083219.000Z",
+      "lastSeen": "20261218T115630.000Z",
       "expLevel": 0,
-      "trophies": 4013,
+      "trophies": 4043,
       "arena": {
         "id": 54000011,
         "name": "Spooky Town",
         "rawName": "Arena_T"
       },
-      "clanRank": 40,
+      "clanRank": 39,
       "previousClanRank": 40,
       "donations": 160,
       "donationsReceived": 320,
@@ -751,7 +733,7 @@
         "name": "Electro Valley",
         "rawName": "Arena_Electric"
       },
-      "clanRank": 41,
+      "clanRank": 40,
       "previousClanRank": 41,
       "donations": 41,
       "donationsReceived": 80,
@@ -761,25 +743,25 @@
       "tag": "#V0RCP20LR",
       "name": "Clasher",
       "role": "coLeader",
-      "lastSeen": "20261218T082810.000Z",
+      "lastSeen": "20261218T165639.000Z",
       "expLevel": 0,
-      "trophies": 3192,
+      "trophies": 3163,
       "arena": {
         "id": 54000007,
         "name": "Hog Mountain",
         "rawName": "Arena_L"
       },
-      "clanRank": 42,
+      "clanRank": 41,
       "previousClanRank": 42,
-      "donations": 453,
-      "donationsReceived": 320,
+      "donations": 469,
+      "donationsReceived": 360,
       "clanChestPoints": 0
     },
     {
       "tag": "#PQVLQGR0C",
       "name": "KY6EJIA",
       "role": "member",
-      "lastSeen": "20261218T090011.000Z",
+      "lastSeen": "20261218T130147.000Z",
       "expLevel": 0,
       "trophies": 3111,
       "arena": {
@@ -787,9 +769,9 @@
         "name": "Hog Mountain",
         "rawName": "Arena_L"
       },
-      "clanRank": 43,
+      "clanRank": 42,
       "previousClanRank": 0,
-      "donations": 0,
+      "donations": 3,
       "donationsReceived": 40,
       "clanChestPoints": 0
     },
@@ -805,7 +787,7 @@
         "name": "Royal Arena",
         "rawName": "Arena7"
       },
-      "clanRank": 44,
+      "clanRank": 43,
       "previousClanRank": 43,
       "donations": 10,
       "donationsReceived": 30,
@@ -823,7 +805,7 @@
         "name": "Bone Pit",
         "rawName": "Arena2"
       },
-      "clanRank": 45,
+      "clanRank": 44,
       "previousClanRank": 44,
       "donations": 0,
       "donationsReceived": 0,
@@ -841,7 +823,7 @@
         "name": "Goblin Stadium",
         "rawName": "Arena1"
       },
-      "clanRank": 46,
+      "clanRank": 45,
       "previousClanRank": 45,
       "donations": 0,
       "donationsReceived": 0,
