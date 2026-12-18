@@ -17413,5 +17413,82 @@
     "tag": "#Y8UJLQY9P",
     "name": "CRAMBERRY",
     "at": "2026-12-17T23:36:15+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      {
+        "name": "Poison",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-18T05:14:13+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8V29V989",
+    "name": "kubAHAHA",
+    "cards": [
+      {
+        "name": "Executioner",
+        "level": 11
+      },
+      {
+        "name": "Berserker",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-18T05:14:13+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#8V29V989",
+    "name": "kubAHAHA",
+    "cards": [
+      "Hunter"
+    ],
+    "at": "2026-12-18T05:14:13+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2VV092RCP",
+    "name": "Last",
+    "cards": [
+      {
+        "name": "Goblin Barrel",
+        "level": 15
+      },
+      {
+        "name": "Princess",
+        "level": 12
+      },
+      {
+        "name": "Skeletons",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-18T05:14:13+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#Y8UJLQY9P",
+    "name": "CRAMBERRY",
+    "arena": "Royal Crypt",
+    "raw": "Arena_L3",
+    "at": "2026-12-18T05:14:13+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#Y8UJLQY9P",
+    "name": "CRAMBERRY",
+    "cards": [
+      {
+        "name": "Graveyard",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-18T05:14:13+00:00"
   }
 ]
