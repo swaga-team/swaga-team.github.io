@@ -938,15 +938,6 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#UU82G89GL",
-          "name": "ebi",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
-          "decksUsedToday": 3
-        },
-        {
           "tag": "#2Y98RC892",
           "name": "mehrab",
           "fame": 900,
@@ -968,6 +959,15 @@
           "tag": "#CVVQ0J009",
           "name": "ali",
           "fame": 1050,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#UU82G89GL",
+          "name": "ebi",
+          "fame": 1100,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 8,
@@ -1001,7 +1001,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 7150,
+      "periodPoints": 7350,
       "clanScore": 2333
     },
     {
@@ -2231,15 +2231,6 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#20QG0GC2GQ",
-          "name": "DaBoiMonke",
-          "fame": 500,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 4,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#22802GVC0L",
           "name": "Tuffguy",
           "fame": 500,
@@ -2252,15 +2243,6 @@
           "tag": "#220VGJQG9P",
           "name": "Froggie",
           "fame": 500,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 4,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#20YCU08R0R",
-          "name": "GoofyGus",
-          "fame": 600,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 4,
@@ -2288,6 +2270,24 @@
           "tag": "#G9G8Y82PY",
           "name": "Dozer",
           "fame": 1000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#20QG0GC2GQ",
+          "name": "DaBoiMonke",
+          "fame": 1000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#20YCU08R0R",
+          "name": "GoofyGus",
+          "fame": 1100,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 8,
@@ -2339,7 +2339,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 4850,
+      "periodPoints": 5850,
       "clanScore": 2330
     },
     {
@@ -2602,15 +2602,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#RU2U0YL8V",
-          "name": "خان",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#GUQCQ0VL8",
           "name": "amirali",
           "fame": 0,
@@ -2800,15 +2791,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#ULGGR0RJ8",
-          "name": "Awat.king",
-          "fame": 500,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 4,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#8L8RJ20YL",
           "name": "Mehdi",
           "fame": 500,
@@ -2816,6 +2798,15 @@
           "boatAttacks": 0,
           "decksUsed": 3,
           "decksUsedToday": 0
+        },
+        {
+          "tag": "#RU2U0YL8V",
+          "name": "خان",
+          "fame": 500,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 2,
+          "decksUsedToday": 2
         },
         {
           "tag": "#V2ULGYJUV",
@@ -2890,6 +2881,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#ULGGR0RJ8",
+          "name": "Awat.king",
+          "fame": 1000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#VG02VVY90",
           "name": "abolfazl9",
           "fame": 1000,
@@ -2935,7 +2935,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 7400,
+      "periodPoints": 8400,
       "clanScore": 2346
     }
   ],
