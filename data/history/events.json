@@ -17958,5 +17958,22 @@
     "arena": "Silent Sanctuary",
     "raw": "Arena_L4",
     "at": "2026-12-19T16:58:41+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "arena": "Magic Academy",
+    "raw": "Arena_L15",
+    "at": "2026-12-19T20:14:21+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "cards": [
+      "Archer Queen"
+    ],
+    "at": "2026-12-19T20:14:21+00:00"
   }
 ]
