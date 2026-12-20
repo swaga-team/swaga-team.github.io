@@ -25297,7 +25297,7 @@
       0
     ],
     "Bandit": [
-      11,
+      12,
       0
     ],
     "Goblin Gang": [
@@ -25405,7 +25405,7 @@
       2
     ],
     "Phoenix": [
-      11,
+      12,
       0
     ],
     "Earthquake": [
@@ -25413,7 +25413,7 @@
       0
     ],
     "Cannon Cart": [
-      11,
+      12,
       0
     ],
     "Goblin Hut": [
@@ -25485,7 +25485,7 @@
       0
     ],
     "Skeleton Dragons": [
-      11,
+      12,
       0
     ],
     "Executioner": [
@@ -25610,7 +25610,7 @@
     ],
     "Bowler": [
       15,
-      0
+      2
     ],
     "Magic Archer": [
       12,
@@ -47115,7 +47115,7 @@
       0
     ],
     "Skeleton Barrel": [
-      11,
+      12,
       0
     ],
     "Musketeer": [
@@ -47739,27 +47739,27 @@
       0
     ],
     "Battle Ram": [
-      5,
+      8,
       0
     ],
     "Mega Minion": [
-      5,
+      7,
       0
     ],
     "Barbarians": [
-      2,
+      8,
       0
     ],
     "P.E.K.K.A": [
-      6,
-      0
+      7,
+      1
     ],
     "Rocket": [
-      6,
+      7,
       0
     ],
     "Wizard": [
-      5,
+      7,
       0
     ],
     "Wall Breakers": [
@@ -47775,15 +47775,15 @@
       0
     ],
     "Zap": [
-      7,
+      8,
       1
     ],
     "Princess": [
-      9,
+      10,
       0
     ],
     "Archers": [
-      6,
+      7,
       0
     ],
     "Flying Machine": [
@@ -47791,11 +47791,11 @@
       0
     ],
     "Mini P.E.K.K.A": [
-      6,
+      8,
       0
     ],
     "Balloon": [
-      9,
+      11,
       0
     ],
     "Mortar": [
@@ -47803,19 +47803,19 @@
       0
     ],
     "Giant": [
-      5,
+      7,
       0
     ],
     "Royal Giant": [
-      5,
+      7,
       0
     ],
     "Royal Hogs": [
-      8,
+      11,
       0
     ],
     "Dark Prince": [
-      6,
+      9,
       0
     ],
     "Miner": [
@@ -47823,11 +47823,11 @@
       0
     ],
     "Prince": [
-      6,
+      10,
       0
     ],
     "Freeze": [
-      6,
+      8,
       0
     ],
     "Giant Snowball": [
@@ -47839,15 +47839,15 @@
       0
     ],
     "Baby Dragon": [
-      8,
+      9,
       0
     ],
     "Goblin Gang": [
-      3,
+      11,
       0
     ],
     "Minions": [
-      5,
+      7,
       0
     ],
     "Inferno Tower": [
@@ -47855,15 +47855,15 @@
       0
     ],
     "Knight": [
-      7,
+      9,
       0
     ],
     "Bats": [
-      5,
+      9,
       0
     ],
     "Bomber": [
-      5,
+      8,
       0
     ],
     "Spear Goblins": [
@@ -47875,11 +47875,11 @@
       0
     ],
     "Zappies": [
-      7,
+      8,
       0
     ],
     "Witch": [
-      6,
+      8,
       0
     ],
     "Ice Wizard": [
@@ -47887,7 +47887,7 @@
       0
     ],
     "Three Musketeers": [
-      5,
+      6,
       0
     ],
     "Arrows": [
@@ -47895,7 +47895,7 @@
       0
     ],
     "X-Bow": [
-      6,
+      7,
       0
     ],
     "Mega Knight": [
@@ -47903,11 +47903,11 @@
       0
     ],
     "Goblin Barrel": [
-      9,
+      10,
       0
     ],
     "Lightning": [
-      6,
+      8,
       0
     ],
     "Skeleton Dragons": [
@@ -47915,23 +47915,23 @@
       0
     ],
     "Fire Spirit": [
-      5,
+      7,
       0
     ],
     "Goblins": [
-      5,
+      8,
       0
     ],
     "Goblin Hut": [
-      4,
-      0
-    ],
-    "Dart Goblin": [
       5,
       0
     ],
-    "Poison": [
+    "Dart Goblin": [
       6,
+      0
+    ],
+    "Poison": [
+      8,
       0
     ],
     "Skeleton Barrel": [
@@ -47947,7 +47947,7 @@
       0
     ],
     "Barbarian Hut": [
-      5,
+      10,
       0
     ],
     "Hog Rider": [
@@ -47959,11 +47959,11 @@
       0
     ],
     "Musketeer": [
-      9,
+      10,
       0
     ],
     "Skeletons": [
-      9,
+      10,
       0
     ],
     "Cannon": [
@@ -47983,51 +47983,51 @@
       0
     ],
     "Berserker": [
-      5,
+      7,
       0
     ],
     "Goblin Giant": [
-      6,
+      9,
       0
     ],
     "Minion Giant": [
-      5,
+      7,
       0
     ],
     "Giant Skeleton": [
-      6,
+      7,
       0
     ],
     "Battle Healer": [
-      5,
+      9,
       0
     ],
     "Hunter": [
-      6,
+      9,
       0
     ],
     "Tesla": [
-      1,
+      5,
       0
     ],
     "Rune Giant": [
-      6,
+      7,
       0
     ],
     "Elite Barbarians": [
-      5,
+      9,
       0
     ],
     "Minion Horde": [
-      5,
+      8,
       0
     ],
     "Furnace": [
-      5,
+      9,
       0
     ],
     "Golem": [
-      6,
+      8,
       0
     ],
     "Barbarian King": [
@@ -48035,11 +48035,19 @@
       0
     ],
     "Vines": [
-      6,
+      9,
       0
     ],
     "Sparky": [
       9,
+      0
+    ],
+    "Goblin Demolisher": [
+      7,
+      0
+    ],
+    "Electro Dragon": [
+      8,
       0
     ]
   },
