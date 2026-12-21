@@ -278,29 +278,11 @@
         "decksUsedToday": 0
       },
       {
-        "tag": "#2QQG2QPCY",
-        "name": "Clasher",
-        "fame": 500,
-        "repairPoints": 0,
-        "boatAttacks": 4,
-        "decksUsed": 4,
-        "decksUsedToday": 1
-      },
-      {
         "tag": "#8UCG80RYR",
         "name": "Daisy Sprout",
         "fame": 500,
         "repairPoints": 0,
         "boatAttacks": 4,
-        "decksUsed": 4,
-        "decksUsedToday": 0
-      },
-      {
-        "tag": "#YGQU2GCJR",
-        "name": "Fen1ks",
-        "fame": 600,
-        "repairPoints": 0,
-        "boatAttacks": 0,
         "decksUsed": 4,
         "decksUsedToday": 0
       },
@@ -314,6 +296,15 @@
         "decksUsedToday": 0
       },
       {
+        "tag": "#2QQG2QPCY",
+        "name": "Clasher",
+        "fame": 625,
+        "repairPoints": 0,
+        "boatAttacks": 5,
+        "decksUsed": 5,
+        "decksUsedToday": 2
+      },
+      {
         "tag": "#2G2VYP9G",
         "name": "THE BOSS G.",
         "fame": 700,
@@ -321,6 +312,15 @@
         "boatAttacks": 0,
         "decksUsed": 4,
         "decksUsedToday": 2
+      },
+      {
+        "tag": "#YGQU2GCJR",
+        "name": "Fen1ks",
+        "fame": 700,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 5,
+        "decksUsedToday": 1
       },
       {
         "tag": "#CJR008LV9",
@@ -530,7 +530,7 @@
         "decksUsedToday": 4
       }
     ],
-    "periodPoints": 7100,
+    "periodPoints": 7325,
     "clanScore": 2355
   },
   "clans": [
@@ -1300,29 +1300,11 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#2QQG2QPCY",
-          "name": "Clasher",
-          "fame": 500,
-          "repairPoints": 0,
-          "boatAttacks": 4,
-          "decksUsed": 4,
-          "decksUsedToday": 1
-        },
-        {
           "tag": "#8UCG80RYR",
           "name": "Daisy Sprout",
           "fame": 500,
           "repairPoints": 0,
           "boatAttacks": 4,
-          "decksUsed": 4,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#YGQU2GCJR",
-          "name": "Fen1ks",
-          "fame": 600,
-          "repairPoints": 0,
-          "boatAttacks": 0,
           "decksUsed": 4,
           "decksUsedToday": 0
         },
@@ -1336,6 +1318,15 @@
           "decksUsedToday": 0
         },
         {
+          "tag": "#2QQG2QPCY",
+          "name": "Clasher",
+          "fame": 625,
+          "repairPoints": 0,
+          "boatAttacks": 5,
+          "decksUsed": 5,
+          "decksUsedToday": 2
+        },
+        {
           "tag": "#2G2VYP9G",
           "name": "THE BOSS G.",
           "fame": 700,
@@ -1343,6 +1334,15 @@
           "boatAttacks": 0,
           "decksUsed": 4,
           "decksUsedToday": 2
+        },
+        {
+          "tag": "#YGQU2GCJR",
+          "name": "Fen1ks",
+          "fame": 700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 5,
+          "decksUsedToday": 1
         },
         {
           "tag": "#CJR008LV9",
@@ -1552,7 +1552,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 7100,
+      "periodPoints": 7325,
       "clanScore": 2355
     },
     {
@@ -2377,14 +2377,14 @@
         {
           "tag": "#2YYUQQGL2",
           "name": "CRIXUS",
-          "fame": 3000,
+          "fame": 3100,
           "repairPoints": 0,
           "boatAttacks": 0,
-          "decksUsed": 15,
-          "decksUsedToday": 3
+          "decksUsed": 16,
+          "decksUsedToday": 4
         }
       ],
-      "periodPoints": 1800,
+      "periodPoints": 1900,
       "clanScore": 2330
     },
     {
@@ -2980,15 +2980,6 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#VG02VVY90",
-          "name": "abolfazl9",
-          "fame": 1800,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 11,
-          "decksUsedToday": 2
-        },
-        {
           "tag": "#YJVUC9P",
           "name": "hamed",
           "fame": 1800,
@@ -3013,6 +3004,15 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 16,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#VG02VVY90",
+          "name": "abolfazl9",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 13,
           "decksUsedToday": 4
         },
         {
@@ -3043,7 +3043,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 7350,
+      "periodPoints": 7550,
       "clanScore": 2346
     }
   ],
