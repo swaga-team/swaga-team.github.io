@@ -19157,5 +19157,153 @@
     "tag": "#2LCP8U02Q",
     "name": "death",
     "at": "2026-12-22T11:29:49+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#LCUV20JQU",
+    "name": "Colbreak",
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#U0QJL29PY",
+    "name": "egor",
+    "cards": [
+      {
+        "name": "Wizard",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YGQU2GCJR",
+    "name": "Fen1ks",
+    "cards": [
+      {
+        "name": "Skeletons",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2QQG2QPCY",
+    "name": "Clasher",
+    "cards": [
+      {
+        "name": "Bowler",
+        "level": 11
+      },
+      {
+        "name": "Barbarian Hut",
+        "level": 11
+      },
+      {
+        "name": "Goblin Giant",
+        "level": 11
+      },
+      {
+        "name": "Elixir Collector",
+        "level": 11
+      },
+      {
+        "name": "Goblin Hut",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8V29V989",
+    "name": "kubAHAHA",
+    "cards": [
+      {
+        "name": "Goblin Machine",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "cards": [
+      {
+        "name": "Giant Snowball",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#2YGL2J098",
+    "name": "xkyuby",
+    "arena": "Dragon Spa",
+    "raw": "Arena_L5",
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2YGL2J098",
+    "name": "xkyuby",
+    "cards": [
+      {
+        "name": "Goblin Barrel",
+        "level": 14
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 13
+      },
+      {
+        "name": "Princess",
+        "level": 12
+      },
+      {
+        "name": "Witch",
+        "level": 11
+      },
+      {
+        "name": "Hog Rider",
+        "level": 11
+      },
+      {
+        "name": "Inferno Dragon",
+        "level": 10
+      },
+      {
+        "name": "Zappies",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#2YGL2J098",
+    "name": "xkyuby",
+    "cards": [
+      "Barbarians",
+      "Inferno Dragon"
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "cards": [
+      {
+        "name": "Mega Minion",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-22T19:15:28+00:00"
   }
 ]
