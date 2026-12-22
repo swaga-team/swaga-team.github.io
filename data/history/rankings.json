@@ -1510,13 +1510,13 @@
   {
     "date": "2026-12-22",
     "score": {
-      "trophies": 117699,
+      "trophies": 117608,
       "war": 2375
     },
     "global": {
       "trophies": {
         "rank": null,
-        "cutoff": 139883
+        "cutoff": 139885
       },
       "war": {
         "rank": null,
@@ -1526,11 +1526,11 @@
     "local": {
       "trophies": {
         "rank": null,
-        "cutoff": 133447
+        "cutoff": 133467
       },
       "war": {
         "rank": null,
-        "cutoff": 2655
+        "cutoff": 2658
       }
     }
   }
