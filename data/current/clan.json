@@ -4,7 +4,7 @@
   "type": "open",
   "description": "Активно идём в топ 1000! Пропустил 2 кв подряд - кик. Семь дней афк так же. -> swagateam .site <-",
   "badgeId": 16000072,
-  "clanScore": 118889,
+  "clanScore": 117699,
   "clanWarTrophies": 2375,
   "location": {
     "id": 57000193,
@@ -13,17 +13,17 @@
     "countryCode": "RU"
   },
   "requiredTrophies": 3000,
-  "donationsPerWeek": 1982,
+  "donationsPerWeek": 2062,
   "clanChestStatus": "inactive",
   "clanChestLevel": 1,
   "clanChestMaxLevel": 0,
-  "members": 44,
+  "members": 42,
   "memberList": [
     {
       "tag": "#LV0GVYYL8",
       "name": "kkyo",
       "role": "coLeader",
-      "lastSeen": "20261221T213538.000Z",
+      "lastSeen": "20261222T025319.000Z",
       "expLevel": 0,
       "trophies": 14000,
       "arena": {
@@ -33,8 +33,26 @@
       },
       "clanRank": 1,
       "previousClanRank": 6,
-      "donations": 96,
-      "donationsReceived": 80,
+      "donations": 124,
+      "donationsReceived": 96,
+      "clanChestPoints": 0
+    },
+    {
+      "tag": "#PYVPR02GJ",
+      "name": "Bagetto",
+      "role": "member",
+      "lastSeen": "20261222T003501.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 2,
+      "previousClanRank": 7,
+      "donations": 88,
+      "donationsReceived": 60,
       "clanChestPoints": 0
     },
     {
@@ -49,7 +67,7 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 2,
+      "clanRank": 3,
       "previousClanRank": 4,
       "donations": 32,
       "donationsReceived": 80,
@@ -67,28 +85,10 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 3,
+      "clanRank": 4,
       "previousClanRank": 2,
       "donations": 78,
       "donationsReceived": 80,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#PYVPR02GJ",
-      "name": "Bagetto",
-      "role": "member",
-      "lastSeen": "20261221T182933.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 4,
-      "previousClanRank": 7,
-      "donations": 62,
-      "donationsReceived": 40,
       "clanChestPoints": 0
     },
     {
@@ -277,7 +277,7 @@
       "role": "member",
       "lastSeen": "20261221T211854.000Z",
       "expLevel": 0,
-      "trophies": 12143,
+      "trophies": 12206,
       "arena": {
         "id": 54000141,
         "name": "Magic Academy",
@@ -304,7 +304,7 @@
       "clanRank": 16,
       "previousClanRank": 15,
       "donations": 221,
-      "donationsReceived": 96,
+      "donationsReceived": 120,
       "clanChestPoints": 0
     },
     {
@@ -347,7 +347,7 @@
       "tag": "#2QQG2QPCY",
       "name": "Clasher",
       "role": "member",
-      "lastSeen": "20261221T212917.000Z",
+      "lastSeen": "20261222T001720.000Z",
       "expLevel": 0,
       "trophies": 11008,
       "arena": {
@@ -357,7 +357,7 @@
       },
       "clanRank": 19,
       "previousClanRank": 19,
-      "donations": 28,
+      "donations": 54,
       "donationsReceived": 80,
       "clanChestPoints": 0
     },
@@ -452,24 +452,6 @@
       "clanChestPoints": 0
     },
     {
-      "tag": "#20828GPUCU",
-      "name": "мтан",
-      "role": "member",
-      "lastSeen": "20261216T081933.000Z",
-      "expLevel": 0,
-      "trophies": 10127,
-      "arena": {
-        "id": 54000117,
-        "name": "Lumberlove Cabin",
-        "rawName": "Arena_L11"
-      },
-      "clanRank": 25,
-      "previousClanRank": 25,
-      "donations": 0,
-      "donationsReceived": 0,
-      "clanChestPoints": 0
-    },
-    {
       "tag": "#22JLP29RV",
       "name": "Kale",
       "role": "member",
@@ -481,7 +463,7 @@
         "name": "Legendary Arena",
         "rawName": "Arena_L10"
       },
-      "clanRank": 26,
+      "clanRank": 25,
       "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 40,
@@ -499,7 +481,7 @@
         "name": "Legendary Arena",
         "rawName": "Arena_L10"
       },
-      "clanRank": 27,
+      "clanRank": 26,
       "previousClanRank": 27,
       "donations": 26,
       "donationsReceived": 40,
@@ -517,7 +499,7 @@
         "name": "Legendary Arena",
         "rawName": "Arena_L10"
       },
-      "clanRank": 28,
+      "clanRank": 27,
       "previousClanRank": 28,
       "donations": 0,
       "donationsReceived": 0,
@@ -527,15 +509,15 @@
       "tag": "#20L098UL9C",
       "name": "zxc_maslina",
       "role": "member",
-      "lastSeen": "20261221T133158.000Z",
+      "lastSeen": "20261222T032231.000Z",
       "expLevel": 0,
-      "trophies": 9180,
+      "trophies": 9210,
       "arena": {
         "id": 54000020,
         "name": "Valkalla",
         "rawName": "Arena_L9"
       },
-      "clanRank": 29,
+      "clanRank": 28,
       "previousClanRank": 29,
       "donations": 52,
       "donationsReceived": 40,
@@ -553,7 +535,7 @@
         "name": "PANCAKES!",
         "rawName": "Arena_L8"
       },
-      "clanRank": 30,
+      "clanRank": 29,
       "previousClanRank": 0,
       "donations": 28,
       "donationsReceived": 40,
@@ -571,10 +553,10 @@
         "name": "PANCAKES!",
         "rawName": "Arena_L8"
       },
-      "clanRank": 31,
+      "clanRank": 30,
       "previousClanRank": 30,
       "donations": 40,
-      "donationsReceived": 90,
+      "donationsReceived": 110,
       "clanChestPoints": 0
     },
     {
@@ -589,7 +571,7 @@
         "name": "Clash Fest",
         "rawName": "Arena_L7"
       },
-      "clanRank": 32,
+      "clanRank": 31,
       "previousClanRank": 31,
       "donations": 118,
       "donationsReceived": 80,
@@ -607,7 +589,7 @@
         "name": "Boot Camp",
         "rawName": "Arena_L6"
       },
-      "clanRank": 33,
+      "clanRank": 32,
       "previousClanRank": 33,
       "donations": 0,
       "donationsReceived": 0,
@@ -625,7 +607,7 @@
         "name": "Boot Camp",
         "rawName": "Arena_L6"
       },
-      "clanRank": 34,
+      "clanRank": 33,
       "previousClanRank": 34,
       "donations": 0,
       "donationsReceived": 80,
@@ -643,7 +625,7 @@
         "name": "Dragon Spa",
         "rawName": "Arena_L5"
       },
-      "clanRank": 35,
+      "clanRank": 34,
       "previousClanRank": 35,
       "donations": 56,
       "donationsReceived": 40,
@@ -661,26 +643,8 @@
         "name": "Dragon Spa",
         "rawName": "Arena_L5"
       },
-      "clanRank": 36,
+      "clanRank": 35,
       "previousClanRank": 36,
-      "donations": 0,
-      "donationsReceived": 0,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#VRRUQR9UP",
-      "name": "gemoroy",
-      "role": "member",
-      "lastSeen": "20261220T195331.000Z",
-      "expLevel": 0,
-      "trophies": 7000,
-      "arena": {
-        "id": 54000016,
-        "name": "Dragon Spa",
-        "rawName": "Arena_L5"
-      },
-      "clanRank": 37,
-      "previousClanRank": 37,
       "donations": 0,
       "donationsReceived": 0,
       "clanChestPoints": 0
@@ -697,7 +661,7 @@
         "name": "Silent Sanctuary",
         "rawName": "Arena_L4"
       },
-      "clanRank": 38,
+      "clanRank": 36,
       "previousClanRank": 39,
       "donations": 24,
       "donationsReceived": 0,
@@ -715,7 +679,7 @@
         "name": "Silent Sanctuary",
         "rawName": "Arena_L4"
       },
-      "clanRank": 39,
+      "clanRank": 37,
       "previousClanRank": 38,
       "donations": 34,
       "donationsReceived": 0,
@@ -733,7 +697,7 @@
         "name": "Silent Sanctuary",
         "rawName": "Arena_L4"
       },
-      "clanRank": 40,
+      "clanRank": 38,
       "previousClanRank": 40,
       "donations": 0,
       "donationsReceived": 50,
@@ -751,7 +715,7 @@
         "name": "Spooky Town",
         "rawName": "Arena_T"
       },
-      "clanRank": 41,
+      "clanRank": 39,
       "previousClanRank": 42,
       "donations": 0,
       "donationsReceived": 0,
@@ -769,7 +733,7 @@
         "name": "Electro Valley",
         "rawName": "Arena_Electric"
       },
-      "clanRank": 42,
+      "clanRank": 40,
       "previousClanRank": 43,
       "donations": 26,
       "donationsReceived": 40,
@@ -787,7 +751,7 @@
         "name": "Hog Mountain",
         "rawName": "Arena_L"
       },
-      "clanRank": 43,
+      "clanRank": 41,
       "previousClanRank": 44,
       "donations": 0,
       "donationsReceived": 0,
@@ -805,7 +769,7 @@
         "name": "Hog Mountain",
         "rawName": "Arena_L"
       },
-      "clanRank": 44,
+      "clanRank": 42,
       "previousClanRank": 45,
       "donations": 98,
       "donationsReceived": 120,
