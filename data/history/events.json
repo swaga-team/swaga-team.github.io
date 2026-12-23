@@ -19581,5 +19581,49 @@
       }
     ],
     "at": "2026-12-23T05:54:59+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      {
+        "name": "Firecracker",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-23T13:40:34+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJJUCQLVY",
+    "name": "Monkey D Luffy",
+    "cards": [
+      {
+        "name": "Dart Goblin",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-23T13:40:34+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#9VCGV2YQV",
+    "name": "Faafih",
+    "arena": "Royal Crypt",
+    "raw": "Arena_L3",
+    "at": "2026-12-23T13:40:34+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9VCGV2YQV",
+    "name": "Faafih",
+    "cards": [
+      {
+        "name": "Golden Knight",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-23T13:40:34+00:00"
   }
 ]
