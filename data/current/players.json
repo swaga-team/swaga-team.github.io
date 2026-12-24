@@ -101,7 +101,7 @@
     "threeCrownWins": 1125,
     "warDayWins": 30,
     "clanCardsCollected": 92376,
-    "totalDonations": 44384,
+    "totalDonations": 44404,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -187,13 +187,13 @@
     "expLevel": 63,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 2314,
-    "losses": 1645,
-    "battleCount": 3959,
+    "wins": 2315,
+    "losses": 1646,
+    "battleCount": 3961,
     "threeCrownWins": 1094,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 38410,
+    "totalDonations": 38430,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -268,24 +268,24 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Rocket",
-      "rarity": "rare",
-      "elixirCost": 6,
+      "name": "Bowler",
+      "rarity": "epic",
+      "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/SU4qFXmbQXWjvASxVI6z9IJuTYolx4A0MKK90sTIE88.png"
     }
   },
   "#9JQ8PCJ": {
     "expLevel": 59,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 11376,
-    "losses": 11008,
-    "battleCount": 22384,
+    "wins": 11379,
+    "losses": 11011,
+    "battleCount": 22390,
     "threeCrownWins": 5687,
     "warDayWins": 136,
     "clanCardsCollected": 394128,
-    "totalDonations": 140125,
+    "totalDonations": 140145,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -1384,12 +1384,12 @@
     "trophies": 12335,
     "bestTrophies": 12335,
     "wins": 3908,
-    "losses": 2992,
-    "battleCount": 6900,
+    "losses": 2993,
+    "battleCount": 6901,
     "threeCrownWins": 2823,
     "warDayWins": 87,
     "clanCardsCollected": 215555,
-    "totalDonations": 76782,
+    "totalDonations": 76844,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -2303,13 +2303,13 @@
     "expLevel": 39,
     "trophies": 10620,
     "bestTrophies": 10620,
-    "wins": 1391,
-    "losses": 1232,
-    "battleCount": 2623,
-    "threeCrownWins": 753,
+    "wins": 1392,
+    "losses": 1238,
+    "battleCount": 2630,
+    "threeCrownWins": 754,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 7019,
+    "totalDonations": 7065,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -2384,11 +2384,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Fireball",
-      "rarity": "rare",
-      "elixirCost": 4,
+      "name": "Mega Knight",
+      "rarity": "legendary",
+      "elixirCost": 7,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
     }
   },
   "#22JLP29RV": {
@@ -4699,15 +4699,15 @@
   },
   "#VJJUCQLVY": {
     "expLevel": 1,
-    "trophies": 8349,
+    "trophies": 8322,
     "bestTrophies": 8475,
-    "wins": 1501,
-    "losses": 1202,
-    "battleCount": 2703,
+    "wins": 1504,
+    "losses": 1203,
+    "battleCount": 2707,
     "threeCrownWins": 492,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 5495,
+    "totalDonations": 5563,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -4782,11 +4782,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Electro Giant",
-      "rarity": "epic",
-      "elixirCost": 7,
+      "name": "Ronin",
+      "rarity": "legendary",
+      "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/X0dTFs7OGUavreDEzOtYd_YNZ8Zly6qgAE-dd-bNfWU.png"
     }
   },
   "#90QGJUUG": {
@@ -4885,10 +4885,10 @@
     "expLevel": 1,
     "trophies": 6506,
     "bestTrophies": 6506,
-    "wins": 1210,
+    "wins": 1213,
     "losses": 638,
-    "battleCount": 1848,
-    "threeCrownWins": 274,
+    "battleCount": 1851,
+    "threeCrownWins": 275,
     "warDayWins": 0,
     "clanCardsCollected": 0,
     "totalDonations": 189,
@@ -4966,11 +4966,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Goblin Drill",
-      "rarity": "epic",
+      "name": "Musketeer",
+      "rarity": "rare",
       "elixirCost": 4,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/eN2TKUYbih-26yBi0xy5LVFOA0zDftgDqxxnVfdIg1o.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Tex1C48UTq9FKtAX-3tzG0FJmc9jzncUZG3bb5Vf-Ds.png"
     }
   },
   "#2G2VYP9G": {
@@ -7015,15 +7015,15 @@
   },
   "#U209Q88J2": {
     "expLevel": 30,
-    "trophies": 7660,
-    "bestTrophies": 7662,
-    "wins": 728,
-    "losses": 455,
-    "battleCount": 1183,
-    "threeCrownWins": 364,
+    "trophies": 7717,
+    "bestTrophies": 7717,
+    "wins": 735,
+    "losses": 456,
+    "battleCount": 1191,
+    "threeCrownWins": 366,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 1022,
+    "totalDonations": 1046,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -7098,11 +7098,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Royal Hogs",
-      "rarity": "rare",
+      "name": "Bowler",
+      "rarity": "epic",
       "elixirCost": 5,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/SU4qFXmbQXWjvASxVI6z9IJuTYolx4A0MKK90sTIE88.png"
     }
   },
   "#QGGC9R0VC": {
@@ -7911,15 +7911,15 @@
   },
   "#28YQVQJYV": {
     "expLevel": 41,
-    "trophies": 12500,
+    "trophies": 12533,
     "bestTrophies": 12617,
-    "wins": 3271,
-    "losses": 2861,
-    "battleCount": 6132,
+    "wins": 3272,
+    "losses": 2863,
+    "battleCount": 6135,
     "threeCrownWins": 2370,
     "warDayWins": 90,
     "clanCardsCollected": 126636,
-    "totalDonations": 62526,
+    "totalDonations": 62578,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -8379,7 +8379,7 @@
     "threeCrownWins": 1559,
     "warDayWins": 43,
     "clanCardsCollected": 64618,
-    "totalDonations": 58799,
+    "totalDonations": 58819,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -9625,9 +9625,9 @@
     "expLevel": 35,
     "trophies": 7738,
     "bestTrophies": 7738,
-    "wins": 1359,
-    "losses": 1255,
-    "battleCount": 2614,
+    "wins": 1360,
+    "losses": 1256,
+    "battleCount": 2616,
     "threeCrownWins": 841,
     "warDayWins": 4,
     "clanCardsCollected": 3740,
@@ -9803,7 +9803,7 @@
     "threeCrownWins": 1571,
     "warDayWins": 5,
     "clanCardsCollected": 10695,
-    "totalDonations": 8201,
+    "totalDonations": 8211,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -10073,13 +10073,13 @@
     "expLevel": 70,
     "trophies": 14000,
     "bestTrophies": 14000,
-    "wins": 5944,
-    "losses": 8844,
-    "battleCount": 14788,
-    "threeCrownWins": 2034,
+    "wins": 5952,
+    "losses": 8851,
+    "battleCount": 14803,
+    "threeCrownWins": 2036,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 18333,
+    "totalDonations": 18351,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -10154,11 +10154,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Electro Giant",
-      "rarity": "epic",
-      "elixirCost": 7,
+      "name": "Rocket",
+      "rarity": "rare",
+      "elixirCost": 6,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/_uChZkNHAMq6tPb3v6A49xinOe3CnhjstOhG6OZbPYc.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/Ie07nQNK9CjhKOa4-arFAewi4EroqaA-86Xo7r5tx94.png"
     }
   },
   "#9VCGV2YQV": {
@@ -10257,13 +10257,13 @@
     "expLevel": 42,
     "trophies": 13531,
     "bestTrophies": 13531,
-    "wins": 1983,
-    "losses": 1377,
-    "battleCount": 3360,
-    "threeCrownWins": 647,
+    "wins": 1988,
+    "losses": 1378,
+    "battleCount": 3366,
+    "threeCrownWins": 650,
     "warDayWins": 0,
     "clanCardsCollected": 0,
-    "totalDonations": 23978,
+    "totalDonations": 24030,
     "currentPathOfLegendSeasonResult": {
       "leagueNumber": 1,
       "trophies": 0,
@@ -10338,11 +10338,11 @@
       }
     ],
     "currentFavouriteCard": {
-      "name": "Mega Knight",
-      "rarity": "legendary",
-      "elixirCost": 7,
+      "name": "Firecracker",
+      "rarity": "common",
+      "elixirCost": 3,
       "evolved": false,
-      "icon": "https://api-assets.clashroyale.com/cards/300/O2NycChSNhn_UK9nqBXUhhC_lILkiANzPuJjtjoz0CE.png"
+      "icon": "https://api-assets.clashroyale.com/cards/300/c1rL3LO1U2D9-TkeFfAC18gP3AO8ztSwrcHMZplwL2Q.png"
     }
   }
 }
