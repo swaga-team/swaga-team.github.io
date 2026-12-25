@@ -20750,5 +20750,57 @@
     "tag": "#LCUV20JQU",
     "name": "Colbreak",
     "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#2QQG2QPCY",
+    "name": "Clasher",
+    "arena": "Summit of Heroes",
+    "raw": "Arena_L14",
+    "at": "2026-12-25T23:57:26+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9VCGV2YQV",
+    "name": "Faafih",
+    "cards": [
+      {
+        "name": "Ice Wizard",
+        "level": 10
+      },
+      {
+        "name": "Prince",
+        "level": 9
+      },
+      {
+        "name": "Zap",
+        "level": 9
+      },
+      {
+        "name": "Guards",
+        "level": 9
+      },
+      {
+        "name": "Bomber",
+        "level": 9
+      },
+      {
+        "name": "Skeletons",
+        "level": 7
+      }
+    ],
+    "at": "2026-12-25T23:57:26+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PQVLQGR0C",
+    "name": "KY6EJIA",
+    "cards": [
+      {
+        "name": "Berserker",
+        "level": 8
+      }
+    ],
+    "at": "2026-12-25T23:57:26+00:00"
   }
 ]
