@@ -20146,5 +20146,97 @@
       "Baby Dragon"
     ],
     "at": "2026-12-25T00:11:43+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8CYJU0CRR",
+    "name": "Lilpipa",
+    "cards": [
+      {
+        "name": "Balloon",
+        "level": 16
+      },
+      {
+        "name": "Poison",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-25T05:54:27+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJJUCQLVY",
+    "name": "Monkey D Luffy",
+    "cards": [
+      {
+        "name": "Tornado",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-25T05:54:27+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2YGL2J098",
+    "name": "xkyuby",
+    "cards": [
+      {
+        "name": "Elixir Collector",
+        "level": 12
+      },
+      {
+        "name": "Elite Barbarians",
+        "level": 11
+      },
+      {
+        "name": "Musketeer",
+        "level": 10
+      },
+      {
+        "name": "Guards",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-25T05:54:27+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#Y8UJLQY9P",
+    "name": "CRAMBERRY",
+    "arena": "Boot Camp",
+    "raw": "Arena_L6",
+    "at": "2026-12-25T05:54:27+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#Y8UJLQY9P",
+    "name": "CRAMBERRY",
+    "cards": [
+      {
+        "name": "Dark Prince",
+        "level": 13
+      },
+      {
+        "name": "Skeleton Dragons",
+        "level": 11
+      },
+      {
+        "name": "X-Bow",
+        "level": 11
+      },
+      {
+        "name": "Royal Giant",
+        "level": 11
+      },
+      {
+        "name": "Vines",
+        "level": 11
+      },
+      {
+        "name": "Minion Giant",
+        "level": 7
+      }
+    ],
+    "at": "2026-12-25T05:54:27+00:00"
   }
 ]
