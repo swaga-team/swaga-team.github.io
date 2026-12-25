@@ -69,7 +69,7 @@
       0
     ],
     "Battle Ram": [
-      11,
+      12,
       0
     ],
     "Magic Archer": [
@@ -121,7 +121,7 @@
       0
     ],
     "Rascals": [
-      10,
+      11,
       0
     ],
     "Bowler": [
@@ -137,7 +137,7 @@
       0
     ],
     "Goblin Giant": [
-      10,
+      11,
       0
     ],
     "Witch": [
@@ -161,7 +161,7 @@
       0
     ],
     "Mirror": [
-      10,
+      11,
       1
     ],
     "Cannon": [
@@ -173,7 +173,7 @@
       0
     ],
     "Giant": [
-      10,
+      11,
       0
     ],
     "Spear Goblins": [
@@ -185,7 +185,7 @@
       1
     ],
     "X-Bow": [
-      11,
+      12,
       0
     ],
     "Baby Dragon": [
@@ -193,7 +193,7 @@
       1
     ],
     "Sparky": [
-      11,
+      12,
       0
     ],
     "Heal Spirit": [
@@ -205,7 +205,7 @@
       0
     ],
     "Three Musketeers": [
-      10,
+      11,
       0
     ],
     "Royal Recruits": [
@@ -213,7 +213,7 @@
       1
     ],
     "Prince": [
-      12,
+      14,
       0
     ],
     "Electro Giant": [
@@ -245,7 +245,7 @@
       0
     ],
     "Lumberjack": [
-      11,
+      12,
       1
     ],
     "Arrows": [
@@ -281,7 +281,7 @@
       0
     ],
     "Wizard": [
-      11,
+      12,
       0
     ],
     "Bomb Tower": [
@@ -317,7 +317,7 @@
       0
     ],
     "Electro Dragon": [
-      11,
+      12,
       1
     ],
     "Mortar": [
@@ -357,7 +357,7 @@
       0
     ],
     "Freeze": [
-      11,
+      12,
       0
     ],
     "Miner": [
@@ -457,11 +457,11 @@
       0
     ],
     "Boss Bandit": [
-      11,
+      12,
       0
     ],
     "Little Prince": [
-      12,
+      13,
       0
     ],
     "Monk": [
@@ -485,7 +485,7 @@
       0
     ],
     "Ronin": [
-      9,
+      10,
       0
     ],
     "Minion Giant": [
@@ -1101,7 +1101,7 @@
       0
     ],
     "Fire Spirit": [
-      15,
+      16,
       0
     ],
     "Barbarian Hut": [
@@ -1233,7 +1233,7 @@
       0
     ],
     "Skeletons": [
-      15,
+      16,
       0
     ],
     "Sparky": [
@@ -1341,7 +1341,7 @@
       0
     ],
     "Inferno Tower": [
-      15,
+      16,
       0
     ],
     "Goblin Hut": [
@@ -12379,7 +12379,7 @@
       2
     ],
     "Giant": [
-      10,
+      11,
       2
     ],
     "Musketeer": [
@@ -12439,7 +12439,7 @@
       0
     ],
     "Cannon": [
-      10,
+      11,
       1
     ],
     "Mini P.E.K.K.A": [
@@ -12667,7 +12667,7 @@
       1
     ],
     "Rascals": [
-      10,
+      11,
       0
     ],
     "Suspicious Bush": [
@@ -12695,7 +12695,7 @@
       0
     ],
     "Elixir Golem": [
-      10,
+      11,
       0
     ],
     "Executioner": [
@@ -16165,7 +16165,7 @@
       0
     ],
     "Zap": [
-      15,
+      16,
       1
     ],
     "Lava Hound": [
@@ -16174,7 +16174,7 @@
     ],
     "Balloon": [
       15,
-      0
+      2
     ],
     "Tombstone": [
       14,
@@ -40251,7 +40251,7 @@
       0
     ],
     "Valkyrie": [
-      15,
+      16,
       0
     ],
     "Minion Horde": [
@@ -41900,7 +41900,7 @@
     ],
     "Valkyrie": [
       15,
-      0
+      2
     ],
     "Goblin Hut": [
       11,
@@ -42023,7 +42023,7 @@
       0
     ],
     "Battle Healer": [
-      11,
+      12,
       0
     ],
     "Giant Snowball": [
@@ -42207,7 +42207,7 @@
       0
     ],
     "Electro Wizard": [
-      14,
+      15,
       0
     ],
     "Goblin Curse": [
@@ -46783,7 +46783,7 @@
       0
     ],
     "Clone": [
-      9,
+      12,
       0
     ],
     "Wall Breakers": [
@@ -47039,7 +47039,7 @@
       0
     ],
     "Knight": [
-      11,
+      13,
       0
     ],
     "Spear Goblins": [
@@ -47063,7 +47063,7 @@
       0
     ],
     "Baby Dragon": [
-      13,
+      14,
       1
     ],
     "Freeze": [
@@ -47819,7 +47819,7 @@
       0
     ],
     "Royal Giant": [
-      7,
+      11,
       0
     ],
     "Royal Hogs": [
@@ -48080,6 +48080,14 @@
     ],
     "Heal Spirit": [
       7,
+      0
+    ],
+    "Bowler": [
+      7,
+      0
+    ],
+    "Electro Giant": [
+      9,
       0
     ]
   },

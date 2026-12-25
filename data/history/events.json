@@ -20522,5 +20522,233 @@
     "months": 1,
     "approx": false,
     "at": "2026-12-25T13:39:12+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#LV0GVYYL8",
+    "name": "kkyo",
+    "cards": [
+      {
+        "name": "Prince",
+        "level": 14
+      },
+      {
+        "name": "Little Prince",
+        "level": 13
+      },
+      {
+        "name": "Battle Ram",
+        "level": 12
+      },
+      {
+        "name": "X-Bow",
+        "level": 12
+      },
+      {
+        "name": "Sparky",
+        "level": 12
+      },
+      {
+        "name": "Lumberjack",
+        "level": 12
+      },
+      {
+        "name": "Wizard",
+        "level": 12
+      },
+      {
+        "name": "Electro Dragon",
+        "level": 12
+      },
+      {
+        "name": "Freeze",
+        "level": 12
+      },
+      {
+        "name": "Boss Bandit",
+        "level": 12
+      },
+      {
+        "name": "Rascals",
+        "level": 11
+      },
+      {
+        "name": "Goblin Giant",
+        "level": 11
+      },
+      {
+        "name": "Mirror",
+        "level": 11
+      },
+      {
+        "name": "Giant",
+        "level": 11
+      },
+      {
+        "name": "Three Musketeers",
+        "level": 11
+      },
+      {
+        "name": "Ronin",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#CGPUY8P2",
+    "name": "BIG BOY",
+    "cards": [
+      {
+        "name": "Fire Spirit",
+        "level": 16
+      },
+      {
+        "name": "Skeletons",
+        "level": 16
+      },
+      {
+        "name": "Inferno Tower",
+        "level": 16
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      {
+        "name": "Valkyrie",
+        "level": 16
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#CJR008LV9",
+    "name": "cook",
+    "arena": "Musketeer Street",
+    "raw": "Arena_L13",
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#CJR008LV9",
+    "name": "cook",
+    "cards": [
+      {
+        "name": "Giant",
+        "level": 11
+      },
+      {
+        "name": "Cannon",
+        "level": 11
+      },
+      {
+        "name": "Rascals",
+        "level": 11
+      },
+      {
+        "name": "Elixir Golem",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "arena": "Musketeer Street",
+    "raw": "Arena_L13",
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "cards": [
+      {
+        "name": "Electro Wizard",
+        "level": 15
+      },
+      {
+        "name": "Battle Healer",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "cards": [
+      "Valkyrie"
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#Y8UJLQY9P",
+    "name": "CRAMBERRY",
+    "cards": [
+      {
+        "name": "Baby Dragon",
+        "level": 14
+      },
+      {
+        "name": "Knight",
+        "level": 13
+      },
+      {
+        "name": "Clone",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9282CQQ90",
+    "name": "Чушпан",
+    "cards": [
+      {
+        "name": "Zap",
+        "level": 16
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#9282CQQ90",
+    "name": "Чушпан",
+    "cards": [
+      "Balloon"
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PQVLQGR0C",
+    "name": "KY6EJIA",
+    "cards": [
+      {
+        "name": "Royal Giant",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-25T19:48:06+00:00"
+  },
+  {
+    "type": "left",
+    "tag": "#LCUV20JQU",
+    "name": "Colbreak",
+    "at": "2026-12-25T19:48:06+00:00"
   }
 ]
