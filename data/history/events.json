@@ -21636,5 +21636,1213 @@
     "tag": "#2VV092RCP",
     "name": "Last",
     "at": "2026-12-27T08:46:11+00:00"
+  },
+  {
+    "type": "league",
+    "tag": "#8UCG80RYR",
+    "name": "Daisy Sprout",
+    "league": 2,
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8UCG80RYR",
+    "name": "Daisy Sprout",
+    "cards": [
+      {
+        "name": "Earthquake",
+        "level": 16
+      },
+      {
+        "name": "Archer Queen",
+        "level": 16
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#8UCG80RYR",
+    "name": "Daisy Sprout",
+    "cards": [
+      "Archer Queen"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#YJY9JRRPL",
+    "name": "Windy",
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#R98U8U290",
+    "name": "tenkuu.☁️",
+    "cards": [
+      {
+        "name": "Wizard",
+        "level": 16
+      },
+      {
+        "name": "Firecracker",
+        "level": 15
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PYVPR02GJ",
+    "name": "Bagetto",
+    "cards": [
+      {
+        "name": "Berserker",
+        "level": 16
+      },
+      {
+        "name": "Ice Spirit",
+        "level": 15
+      },
+      {
+        "name": "Giant Snowball",
+        "level": 15
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      {
+        "name": "Skeleton Barrel",
+        "level": 16
+      },
+      {
+        "name": "Dark Prince",
+        "level": 15
+      },
+      {
+        "name": "Little Prince",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#GRVRGVCY2",
+    "name": "MegaSadas",
+    "cards": [
+      {
+        "name": "Cannon",
+        "level": 16
+      },
+      {
+        "name": "Royal Delivery",
+        "level": 15
+      },
+      {
+        "name": "Archers",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#GRVRGVCY2",
+    "name": "MegaSadas",
+    "cards": [
+      "Princess",
+      "Archer Queen"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#U0QJL29PY",
+    "name": "egor",
+    "cards": [
+      {
+        "name": "Royal Hogs",
+        "level": 16
+      },
+      {
+        "name": "Inferno Tower",
+        "level": 15
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 15
+      },
+      {
+        "name": "Barbarian King",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#LUG9G9GC8",
+    "name": "Algo",
+    "cards": [
+      {
+        "name": "Archer Queen",
+        "level": 15
+      },
+      {
+        "name": "Witch",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#2VY89UPVC",
+    "name": "Georgeksc_45",
+    "arena": "Spirit Square",
+    "raw": "Arena_L18",
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#2VY89UPVC",
+    "name": "Georgeksc_45",
+    "cards": [
+      "Minion Horde",
+      "Electro Wizard"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2G2VYP9G",
+    "name": "THE BOSS G.",
+    "cards": [
+      {
+        "name": "Minion Horde",
+        "level": 16
+      },
+      {
+        "name": "Electro Giant",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      {
+        "name": "Minion Horde",
+        "level": 16
+      },
+      {
+        "name": "Wizard",
+        "level": 16
+      },
+      {
+        "name": "P.E.K.K.A",
+        "level": 15
+      },
+      {
+        "name": "Electro Wizard",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      "Valkyrie",
+      "Archer Queen"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YGQU2GCJR",
+    "name": "Fen1ks",
+    "cards": [
+      {
+        "name": "Princess",
+        "level": 16
+      },
+      {
+        "name": "Ram Rider",
+        "level": 16
+      },
+      {
+        "name": "Tesla",
+        "level": 15
+      },
+      {
+        "name": "Freeze",
+        "level": 12
+      },
+      {
+        "name": "Rocket",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#29GJQ0G9Q",
+    "name": "✨R_U_B_I_N✨",
+    "cards": [
+      {
+        "name": "Royal Hogs",
+        "level": 16
+      },
+      {
+        "name": "Electro Wizard",
+        "level": 16
+      },
+      {
+        "name": "Lumberjack",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#29GJQ0G9Q",
+    "name": "✨R_U_B_I_N✨",
+    "cards": [
+      "Inferno Dragon"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#PQQ2JYL2G",
+    "name": "MFbren",
+    "cards": [
+      "Royal Recruits",
+      "Royal Giant"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#PL82RPJUJ",
+    "name": ")))",
+    "cards": [
+      "Musketeer"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2QQG2QPCY",
+    "name": "Clasher",
+    "cards": [
+      {
+        "name": "Bats",
+        "level": 15
+      },
+      {
+        "name": "Baby Dragon",
+        "level": 15
+      },
+      {
+        "name": "Musketeer",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8V29V989",
+    "name": "kubAHAHA",
+    "cards": [
+      {
+        "name": "Tombstone",
+        "level": 16
+      },
+      {
+        "name": "Lightning",
+        "level": 15
+      },
+      {
+        "name": "Minions",
+        "level": 15
+      },
+      {
+        "name": "Bomb Tower",
+        "level": 11
+      },
+      {
+        "name": "Ice Wizard",
+        "level": 11
+      },
+      {
+        "name": "Three Musketeers",
+        "level": 11
+      },
+      {
+        "name": "Goblin Giant",
+        "level": 11
+      },
+      {
+        "name": "Electro Dragon",
+        "level": 11
+      },
+      {
+        "name": "Magic Archer",
+        "level": 11
+      },
+      {
+        "name": "Heal Spirit",
+        "level": 11
+      },
+      {
+        "name": "Barbarian Hut",
+        "level": 11
+      },
+      {
+        "name": "Giant Skeleton",
+        "level": 11
+      },
+      {
+        "name": "Electro Giant",
+        "level": 11
+      },
+      {
+        "name": "Mother Witch",
+        "level": 11
+      },
+      {
+        "name": "Golem",
+        "level": 11
+      },
+      {
+        "name": "Baby Dragon",
+        "level": 11
+      },
+      {
+        "name": "Princess",
+        "level": 11
+      },
+      {
+        "name": "Mirror",
+        "level": 11
+      },
+      {
+        "name": "Goblin Machine",
+        "level": 11
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#8V29V989",
+    "name": "kubAHAHA",
+    "cards": [
+      "Archers",
+      "Mega Minion"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8CYJU0CRR",
+    "name": "Lilpipa",
+    "cards": [
+      {
+        "name": "Mega Minion",
+        "level": 14
+      },
+      {
+        "name": "Mirror",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#8CYJU0CRR",
+    "name": "Lilpipa",
+    "cards": [
+      "Mega Minion"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "cards": [
+      {
+        "name": "Valkyrie",
+        "level": 16
+      },
+      {
+        "name": "Cannon",
+        "level": 13
+      },
+      {
+        "name": "Royal Hogs",
+        "level": 13
+      },
+      {
+        "name": "Royal Delivery",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#UU08QCUV8",
+    "name": "Lays",
+    "cards": [
+      "Royal Ghost"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#222YY9YCC",
+    "name": "king abolfazl",
+    "cards": [
+      {
+        "name": "Tesla",
+        "level": 16
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      {
+        "name": "Wizard",
+        "level": 14
+      },
+      {
+        "name": "P.E.K.K.A",
+        "level": 14
+      },
+      {
+        "name": "Boss Bandit",
+        "level": 14
+      },
+      {
+        "name": "Cannon",
+        "level": 12
+      },
+      {
+        "name": "Mini P.E.K.K.A",
+        "level": 12
+      },
+      {
+        "name": "Skeleton Army",
+        "level": 12
+      },
+      {
+        "name": "Inferno Tower",
+        "level": 12
+      },
+      {
+        "name": "Fireball",
+        "level": 11
+      },
+      {
+        "name": "Royal Hogs",
+        "level": 11
+      },
+      {
+        "name": "Spirit Empress",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      "P.E.K.K.A"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#22JLP29RV",
+    "name": "Kale",
+    "cards": [
+      "Executioner"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#CVJVPG9LP",
+    "name": "PANCAKES44375",
+    "cards": [
+      {
+        "name": "Hunter",
+        "level": 15
+      },
+      {
+        "name": "Knight",
+        "level": 14
+      },
+      {
+        "name": "Valkyrie",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#CL029YQ9P",
+    "name": "феликс",
+    "cards": [
+      "Wizard"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#JV9QP0C2Q",
+    "name": "NicaBaby",
+    "cards": [
+      {
+        "name": "Electro Wizard",
+        "level": 16
+      },
+      {
+        "name": "Fireball",
+        "level": 15
+      },
+      {
+        "name": "Dark Prince",
+        "level": 14
+      },
+      {
+        "name": "Royal Ghost",
+        "level": 14
+      },
+      {
+        "name": "Mega Minion",
+        "level": 11
+      },
+      {
+        "name": "Sparky",
+        "level": 11
+      },
+      {
+        "name": "Wizard",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#JV9QP0C2Q",
+    "name": "NicaBaby",
+    "cards": [
+      "Skeleton Barrel",
+      "Royal Ghost",
+      "Battle Ram"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJJUCQLVY",
+    "name": "Monkey D Luffy",
+    "cards": [
+      {
+        "name": "Elite Barbarians",
+        "level": 14
+      },
+      {
+        "name": "Valkyrie",
+        "level": 12
+      },
+      {
+        "name": "Hog Rider",
+        "level": 12
+      },
+      {
+        "name": "P.E.K.K.A",
+        "level": 12
+      },
+      {
+        "name": "Skeleton Barrel",
+        "level": 12
+      },
+      {
+        "name": "Night Witch",
+        "level": 12
+      },
+      {
+        "name": "Barbarian King",
+        "level": 12
+      },
+      {
+        "name": "Spear Goblins",
+        "level": 11
+      },
+      {
+        "name": "Zap",
+        "level": 11
+      },
+      {
+        "name": "Freeze",
+        "level": 11
+      },
+      {
+        "name": "Golem",
+        "level": 11
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 11
+      },
+      {
+        "name": "Goblin Gang",
+        "level": 11
+      },
+      {
+        "name": "Executioner",
+        "level": 11
+      },
+      {
+        "name": "The Log",
+        "level": 11
+      },
+      {
+        "name": "Magic Archer",
+        "level": 11
+      },
+      {
+        "name": "Knight",
+        "level": 10
+      },
+      {
+        "name": "Wizard",
+        "level": 10
+      },
+      {
+        "name": "Electro Spirit",
+        "level": 10
+      },
+      {
+        "name": "Royal Hogs",
+        "level": 10
+      },
+      {
+        "name": "Lightning",
+        "level": 10
+      },
+      {
+        "name": "Furnace",
+        "level": 10
+      },
+      {
+        "name": "Electro Giant",
+        "level": 10
+      },
+      {
+        "name": "Giant Snowball",
+        "level": 9
+      },
+      {
+        "name": "Barbarian Hut",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#VJJUCQLVY",
+    "name": "Monkey D Luffy",
+    "cards": [
+      "Zap"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "arena": "Boot Camp",
+    "raw": "Arena_L6",
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "cards": [
+      {
+        "name": "Hog Rider",
+        "level": 16
+      },
+      {
+        "name": "Goblin Gang",
+        "level": 15
+      },
+      {
+        "name": "Goblin Barrel",
+        "level": 14
+      },
+      {
+        "name": "Witch",
+        "level": 13
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "cards": [
+      "Electro Wizard"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#9282CQQ90",
+    "name": "Чушпан",
+    "cards": [
+      "Mega Minion"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "cards": [
+      {
+        "name": "Archers",
+        "level": 14
+      },
+      {
+        "name": "Goblins",
+        "level": 13
+      },
+      {
+        "name": "Cannon",
+        "level": 13
+      },
+      {
+        "name": "Skeletons",
+        "level": 12
+      },
+      {
+        "name": "Battle Ram",
+        "level": 12
+      },
+      {
+        "name": "Skeleton Dragons",
+        "level": 12
+      },
+      {
+        "name": "Barbarian Barrel",
+        "level": 12
+      },
+      {
+        "name": "Berserker",
+        "level": 12
+      },
+      {
+        "name": "Heal Spirit",
+        "level": 12
+      },
+      {
+        "name": "Goblin Drill",
+        "level": 12
+      },
+      {
+        "name": "Princess",
+        "level": 11
+      },
+      {
+        "name": "Cannon Cart",
+        "level": 10
+      },
+      {
+        "name": "Night Witch",
+        "level": 10
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "cards": [
+      "Mortar"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9VCGV2YQV",
+    "name": "Faafih",
+    "cards": [
+      {
+        "name": "Mother Witch",
+        "level": 10
+      },
+      {
+        "name": "Barbarian Hut",
+        "level": 6
+      },
+      {
+        "name": "Battle Ram",
+        "level": 6
+      },
+      {
+        "name": "Flying Machine",
+        "level": 6
+      },
+      {
+        "name": "Inferno Tower",
+        "level": 6
+      },
+      {
+        "name": "Battle Healer",
+        "level": 6
+      },
+      {
+        "name": "Skeleton Dragons",
+        "level": 6
+      },
+      {
+        "name": "Mega Minion",
+        "level": 6
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PQVLQGR0C",
+    "name": "KY6EJIA",
+    "cards": [
+      {
+        "name": "Barbarian King",
+        "level": 13
+      },
+      {
+        "name": "Knight",
+        "level": 12
+      },
+      {
+        "name": "Battle Healer",
+        "level": 12
+      },
+      {
+        "name": "Golem",
+        "level": 12
+      },
+      {
+        "name": "Barbarian Barrel",
+        "level": 11
+      },
+      {
+        "name": "Baby Dragon",
+        "level": 11
+      },
+      {
+        "name": "Electro Dragon",
+        "level": 11
+      },
+      {
+        "name": "P.E.K.K.A",
+        "level": 10
+      },
+      {
+        "name": "Electro Spirit",
+        "level": 10
+      },
+      {
+        "name": "Berserker",
+        "level": 10
+      },
+      {
+        "name": "Arrows",
+        "level": 9
+      },
+      {
+        "name": "Earthquake",
+        "level": 9
+      },
+      {
+        "name": "Rascals",
+        "level": 9
+      },
+      {
+        "name": "Flying Machine",
+        "level": 8
+      },
+      {
+        "name": "Mortar",
+        "level": 8
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 8
+      },
+      {
+        "name": "Skeleton Barrel",
+        "level": 7
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#PQVLQGR0C",
+    "name": "KY6EJIA",
+    "cards": [
+      "Knight",
+      "Witch"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJQQLCJP8",
+    "name": "Генри lll",
+    "cards": [
+      {
+        "name": "Elite Barbarians",
+        "level": 14
+      },
+      {
+        "name": "Skeletons",
+        "level": 12
+      },
+      {
+        "name": "Giant Snowball",
+        "level": 12
+      },
+      {
+        "name": "Skeleton Barrel",
+        "level": 12
+      },
+      {
+        "name": "Archer Queen",
+        "level": 12
+      },
+      {
+        "name": "Giant",
+        "level": 11
+      },
+      {
+        "name": "Goblin Cage",
+        "level": 11
+      },
+      {
+        "name": "Cannon",
+        "level": 11
+      },
+      {
+        "name": "Ice Golem",
+        "level": 11
+      },
+      {
+        "name": "Poison",
+        "level": 11
+      },
+      {
+        "name": "Mega Knight",
+        "level": 11
+      },
+      {
+        "name": "Ice Spirit",
+        "level": 10
+      },
+      {
+        "name": "Golem",
+        "level": 10
+      },
+      {
+        "name": "Knight",
+        "level": 9
+      },
+      {
+        "name": "Archers",
+        "level": 9
+      },
+      {
+        "name": "Battle Ram",
+        "level": 9
+      },
+      {
+        "name": "Rocket",
+        "level": 9
+      },
+      {
+        "name": "Electro Spirit",
+        "level": 9
+      },
+      {
+        "name": "Minion Giant",
+        "level": 9
+      },
+      {
+        "name": "Goblin Gang",
+        "level": 9
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 9
+      },
+      {
+        "name": "Barbarian Barrel",
+        "level": 9
+      },
+      {
+        "name": "Minion Horde",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#V0RCP20LR",
+    "name": "Clasher",
+    "cards": [
+      {
+        "name": "Giant",
+        "level": 13
+      },
+      {
+        "name": "Goblin Cage",
+        "level": 13
+      },
+      {
+        "name": "Goblin Hut",
+        "level": 13
+      },
+      {
+        "name": "Tombstone",
+        "level": 13
+      },
+      {
+        "name": "Skeleton Dragons",
+        "level": 13
+      },
+      {
+        "name": "Zap",
+        "level": 13
+      },
+      {
+        "name": "Mortar",
+        "level": 13
+      },
+      {
+        "name": "Witch",
+        "level": 13
+      },
+      {
+        "name": "Royal Recruits",
+        "level": 13
+      },
+      {
+        "name": "Royal Giant",
+        "level": 13
+      },
+      {
+        "name": "Balloon",
+        "level": 13
+      },
+      {
+        "name": "Giant Snowball",
+        "level": 13
+      },
+      {
+        "name": "Lightning",
+        "level": 13
+      },
+      {
+        "name": "Battle Healer",
+        "level": 13
+      },
+      {
+        "name": "Giant Skeleton",
+        "level": 13
+      },
+      {
+        "name": "Rune Giant",
+        "level": 13
+      },
+      {
+        "name": "Minion Horde",
+        "level": 13
+      },
+      {
+        "name": "Golem",
+        "level": 13
+      },
+      {
+        "name": "Elite Barbarians",
+        "level": 13
+      },
+      {
+        "name": "Bowler",
+        "level": 13
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 12
+      },
+      {
+        "name": "Mirror",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#V0RCP20LR",
+    "name": "Clasher",
+    "cards": [
+      "Goblin Barrel",
+      "Baby Dragon",
+      "Ice Spirit",
+      "Mega Knight"
+    ],
+    "at": "2026-12-27T16:06:50+00:00"
   }
 ]
