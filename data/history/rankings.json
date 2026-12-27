@@ -1641,5 +1641,32 @@
         "cutoff": 2660
       }
     }
+  },
+  {
+    "date": "2026-12-27",
+    "score": {
+      "trophies": 121099,
+      "war": 2375
+    },
+    "global": {
+      "trophies": {
+        "rank": null,
+        "cutoff": 139903
+      },
+      "war": {
+        "rank": null,
+        "cutoff": 4395
+      }
+    },
+    "local": {
+      "trophies": {
+        "rank": null,
+        "cutoff": 133770
+      },
+      "war": {
+        "rank": null,
+        "cutoff": 2663
+      }
+    }
   }
 ]
