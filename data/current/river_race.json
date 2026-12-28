@@ -422,15 +422,6 @@
         "decksUsedToday": 0
       },
       {
-        "tag": "#CJR008LV9",
-        "name": "cook",
-        "fame": 800,
-        "repairPoints": 0,
-        "boatAttacks": 8,
-        "decksUsed": 8,
-        "decksUsedToday": 0
-      },
-      {
         "tag": "#9VCGV2YQV",
         "name": "Faafih",
         "fame": 800,
@@ -455,6 +446,15 @@
         "repairPoints": 0,
         "boatAttacks": 0,
         "decksUsed": 6,
+        "decksUsedToday": 1
+      },
+      {
+        "tag": "#CJR008LV9",
+        "name": "cook",
+        "fame": 925,
+        "repairPoints": 0,
+        "boatAttacks": 9,
+        "decksUsed": 9,
         "decksUsedToday": 1
       },
       {
@@ -629,7 +629,7 @@
         "decksUsedToday": 4
       }
     ],
-    "periodPoints": 9800,
+    "periodPoints": 9925,
     "clanScore": 2375
   },
   "clans": [
@@ -1073,15 +1073,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#8GC2GLGJJ",
-          "name": "hasan KING",
-          "fame": 975,
-          "repairPoints": 0,
-          "boatAttacks": 3,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#RYR002PRJ",
           "name": "ببرخفته",
           "fame": 1000,
@@ -1136,6 +1127,15 @@
           "decksUsedToday": 0
         },
         {
+          "tag": "#8GC2GLGJJ",
+          "name": "hasan KING",
+          "fame": 1800,
+          "repairPoints": 0,
+          "boatAttacks": 4,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#9YLVQPP0",
           "name": "Black men",
           "fame": 2300,
@@ -1154,7 +1154,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 3700,
+      "periodPoints": 4525,
       "clanScore": 2328
     },
     {
@@ -1579,15 +1579,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#CJR008LV9",
-          "name": "cook",
-          "fame": 800,
-          "repairPoints": 0,
-          "boatAttacks": 8,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#9VCGV2YQV",
           "name": "Faafih",
           "fame": 800,
@@ -1612,6 +1603,15 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 6,
+          "decksUsedToday": 1
+        },
+        {
+          "tag": "#CJR008LV9",
+          "name": "cook",
+          "fame": 925,
+          "repairPoints": 0,
+          "boatAttacks": 9,
+          "decksUsed": 9,
           "decksUsedToday": 1
         },
         {
@@ -1786,7 +1786,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 9800,
+      "periodPoints": 9925,
       "clanScore": 2375
     },
     {
@@ -2166,15 +2166,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#UGJ0LLLL0",
-          "name": "rich",
-          "fame": 1050,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 6,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#2U2GQJG99",
           "name": "ReinaKati",
           "fame": 1100,
@@ -2182,6 +2173,15 @@
           "boatAttacks": 0,
           "decksUsed": 8,
           "decksUsedToday": 4
+        },
+        {
+          "tag": "#UGJ0LLLL0",
+          "name": "rich",
+          "fame": 1250,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8,
+          "decksUsedToday": 2
         },
         {
           "tag": "#LYPCRCRUY",
@@ -2247,7 +2247,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 3400,
+      "periodPoints": 3600,
       "clanScore": 2292
     },
     {
@@ -2438,15 +2438,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#20PPYULVVJ",
-          "name": "swagprincess",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#JCVJPQU9P",
           "name": "dazedbanana",
           "fame": 0,
@@ -2564,6 +2555,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#20PPYULVVJ",
+          "name": "swagprincess",
+          "fame": 600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#UPCP08JUL",
           "name": "crabbybill",
           "fame": 1600,
@@ -2672,7 +2672,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 4850,
+      "periodPoints": 5450,
       "clanScore": 2320
     },
     {
@@ -3160,15 +3160,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#V8U00CU2L",
-          "name": "SOLTAN",
-          "fame": 400,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 2,
-          "decksUsedToday": 1
-        },
-        {
           "tag": "#UURQPJU9R",
           "name": "Morteza",
           "fame": 400,
@@ -3185,6 +3176,15 @@
           "boatAttacks": 0,
           "decksUsed": 4,
           "decksUsedToday": 0
+        },
+        {
+          "tag": "#V8U00CU2L",
+          "name": "SOLTAN",
+          "fame": 500,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 3,
+          "decksUsedToday": 2
         },
         {
           "tag": "#200C80LV",
@@ -3250,15 +3250,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#VG02VVY90",
-          "name": "abolfazl9",
-          "fame": 1500,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 13,
-          "decksUsedToday": 1
-        },
-        {
           "tag": "#RGRLY2J",
           "name": "babak",
           "fame": 1500,
@@ -3275,6 +3266,15 @@
           "boatAttacks": 0,
           "decksUsed": 11,
           "decksUsedToday": 3
+        },
+        {
+          "tag": "#VG02VVY90",
+          "name": "abolfazl9",
+          "fame": 1600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 14,
+          "decksUsedToday": 2
         },
         {
           "tag": "#RCJQCV2PU",
@@ -3367,7 +3367,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 8600,
+      "periodPoints": 8800,
       "clanScore": 2356
     }
   ],
