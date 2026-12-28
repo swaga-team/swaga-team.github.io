@@ -7369,7 +7369,7 @@
       0
     ],
     "Golden Knight": [
-      15,
+      16,
       0
     ],
     "Skeleton King": [
@@ -11503,7 +11503,7 @@
       0
     ],
     "Fire Spirit": [
-      10,
+      11,
       0
     ],
     "Elixir Golem": [
@@ -25634,7 +25634,7 @@
     ],
     "Witch": [
       12,
-      0
+      1
     ],
     "Arrows": [
       12,
@@ -25657,7 +25657,7 @@
       0
     ],
     "Fireball": [
-      11,
+      14,
       0
     ],
     "Mother Witch": [
@@ -25685,7 +25685,7 @@
       0
     ],
     "Wall Breakers": [
-      14,
+      15,
       1
     ],
     "Goblin Barrel": [
@@ -25725,8 +25725,8 @@
       0
     ],
     "Archer Queen": [
-      15,
-      0
+      16,
+      1
     ],
     "Void": [
       11,
@@ -35007,7 +35007,7 @@
       0
     ],
     "Baby Dragon": [
-      15,
+      16,
       0
     ],
     "Lumberjack": [
@@ -35015,7 +35015,7 @@
       0
     ],
     "Wizard": [
-      14,
+      15,
       0
     ],
     "Inferno Dragon": [
@@ -35103,6 +35103,10 @@
       0
     ],
     "Goblinstein": [
+      11,
+      0
+    ],
+    "Barbarian King": [
       11,
       0
     ]
@@ -40163,7 +40167,7 @@
       0
     ],
     "Ram Rider": [
-      10,
+      11,
       0
     ],
     "Rocket": [
@@ -42505,7 +42509,7 @@
       0
     ],
     "Electro Dragon": [
-      7,
+      8,
       0
     ],
     "Knight": [
@@ -42517,7 +42521,7 @@
       0
     ],
     "Cannon Cart": [
-      7,
+      8,
       0
     ],
     "Ice Spirit": [
@@ -42633,7 +42637,7 @@
       0
     ],
     "Electro Giant": [
-      6,
+      8,
       0
     ],
     "X-Bow": [
@@ -42841,7 +42845,7 @@
       0
     ],
     "Minion Giant": [
-      7,
+      8,
       0
     ],
     "Suspicious Bush": [
@@ -42861,11 +42865,11 @@
       0
     ],
     "Rune Giant": [
-      6,
+      7,
       0
     ],
     "Goblin Demolisher": [
-      7,
+      8,
       0
     ],
     "Skeleton King": [
@@ -46947,7 +46951,7 @@
       0
     ],
     "Tornado": [
-      12,
+      13,
       0
     ],
     "Electro Giant": [
@@ -46959,7 +46963,7 @@
       0
     ],
     "Executioner": [
-      11,
+      12,
       0
     ],
     "Hunter": [
@@ -47047,7 +47051,7 @@
       0
     ],
     "Goblin Barrel": [
-      11,
+      12,
       0
     ],
     "Rocket": [
@@ -47068,7 +47072,7 @@
     ],
     "Wizard": [
       15,
-      2
+      3
     ],
     "Firecracker": [
       13,
@@ -47203,7 +47207,7 @@
       0
     ],
     "Giant Skeleton": [
-      11,
+      12,
       0
     ],
     "Royal Hogs": [
@@ -47355,6 +47359,10 @@
       0
     ],
     "Archer Queen": [
+      11,
+      0
+    ],
+    "Little Prince": [
       11,
       0
     ]
@@ -51129,7 +51137,7 @@
       0
     ],
     "X-Bow": [
-      6,
+      7,
       0
     ],
     "Goblin Hut": [
@@ -51213,7 +51221,7 @@
       0
     ],
     "Freeze": [
-      6,
+      7,
       0
     ],
     "Goblin Giant": [
@@ -51229,7 +51237,7 @@
       0
     ],
     "Cannon Cart": [
-      6,
+      7,
       0
     ],
     "Tesla": [
@@ -51241,7 +51249,7 @@
       0
     ],
     "Electro Dragon": [
-      6,
+      7,
       0
     ],
     "Rage": [
@@ -51273,7 +51281,7 @@
       0
     ],
     "Executioner": [
-      6,
+      7,
       0
     ],
     "Night Witch": [
@@ -51317,7 +51325,7 @@
       0
     ],
     "Lightning": [
-      6,
+      7,
       0
     ],
     "Electro Spirit": [
@@ -51389,7 +51397,7 @@
       0
     ],
     "Hog Rider": [
-      13,
+      15,
       0
     ],
     "Princess": [
@@ -51397,7 +51405,7 @@
       1
     ],
     "Baby Dragon": [
-      14,
+      15,
       1
     ],
     "Knight": [
@@ -51421,7 +51429,7 @@
       0
     ],
     "Berserker": [
-      6,
+      7,
       0
     ],
     "Goblin Demolisher": [
@@ -51461,7 +51469,7 @@
       0
     ],
     "Golden Knight": [
-      12,
+      13,
       0
     ],
     "Ronin": [
@@ -51477,11 +51485,23 @@
       0
     ],
     "Vines": [
-      6,
+      7,
       0
     ],
     "Goblin Machine": [
       9,
+      0
+    ],
+    "Barbarian King": [
+      11,
+      0
+    ],
+    "Phoenix": [
+      9,
+      0
+    ],
+    "Goblin Curse": [
+      7,
       0
     ]
   },
