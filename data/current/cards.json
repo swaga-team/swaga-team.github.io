@@ -4249,7 +4249,7 @@
       0
     ],
     "P.E.K.K.A": [
-      13,
+      14,
       0
     ],
     "Three Musketeers": [
@@ -11863,7 +11863,7 @@
       0
     ],
     "Witch": [
-      12,
+      13,
       0
     ],
     "Boss Bandit": [
@@ -23855,7 +23855,7 @@
       0
     ],
     "Giant": [
-      11,
+      12,
       0
     ],
     "Mini P.E.K.K.A": [
@@ -24031,7 +24031,7 @@
       0
     ],
     "Poison": [
-      9,
+      10,
       0
     ],
     "Goblin Giant": [
@@ -24091,7 +24091,7 @@
       0
     ],
     "X-Bow": [
-      9,
+      10,
       0
     ],
     "Tesla": [
@@ -25649,7 +25649,7 @@
       1
     ],
     "Bats": [
-      13,
+      14,
       0
     ],
     "Zap": [
@@ -41435,7 +41435,7 @@
       0
     ],
     "Barbarian King": [
-      12,
+      13,
       0
     ]
   },
@@ -47999,7 +47999,7 @@
       0
     ],
     "Minions": [
-      8,
+      9,
       0
     ],
     "Inferno Tower": [
@@ -48087,7 +48087,7 @@
       0
     ],
     "Skeleton Barrel": [
-      7,
+      8,
       0
     ],
     "Bomb Tower": [
@@ -48255,7 +48255,7 @@
       0
     ],
     "Royal Delivery": [
-      9,
+      10,
       0
     ],
     "Void": [
@@ -48284,6 +48284,10 @@
     ],
     "Clone": [
       12,
+      0
+    ],
+    "Goblin Curse": [
+      6,
       0
     ]
   },
@@ -48645,7 +48649,7 @@
       0
     ],
     "Princess": [
-      12,
+      13,
       1
     ],
     "Hog Rider": [
@@ -54125,7 +54129,7 @@
       0
     ],
     "Spear Goblins": [
-      12,
+      13,
       0
     ],
     "Mini P.E.K.K.A": [
@@ -54349,7 +54353,7 @@
       0
     ],
     "Goblin Drill": [
-      12,
+      13,
       1
     ],
     "Electro Dragon": [
@@ -54385,7 +54389,7 @@
       0
     ],
     "Bowler": [
-      12,
+      13,
       0
     ],
     "Electro Giant": [
@@ -54441,7 +54445,7 @@
       0
     ],
     "Goblinstein": [
-      12,
+      13,
       0
     ],
     "Suspicious Bush": [
@@ -55150,7 +55154,7 @@
     ],
     "Barbarians": [
       8,
-      0
+      1
     ],
     "Elixir Collector": [
       7,
@@ -55486,6 +55490,10 @@
     ],
     "Goblinstein": [
       11,
+      0
+    ],
+    "Minion Giant": [
+      3,
       0
     ]
   },
@@ -55936,6 +55944,464 @@
     ],
     "Goblin Machine": [
       10,
+      0
+    ]
+  },
+  "#PLV8R8LC2": {
+    "Prince": [
+      10,
+      0
+    ],
+    "Rascals": [
+      11,
+      0
+    ],
+    "Barbarian Hut": [
+      10,
+      0
+    ],
+    "Barbarians": [
+      10,
+      0
+    ],
+    "Mortar": [
+      11,
+      0
+    ],
+    "Battle Ram": [
+      10,
+      0
+    ],
+    "Ram Rider": [
+      10,
+      0
+    ],
+    "Dart Goblin": [
+      10,
+      0
+    ],
+    "Goblin Giant": [
+      11,
+      0
+    ],
+    "Cannon Cart": [
+      11,
+      0
+    ],
+    "Royal Giant": [
+      10,
+      0
+    ],
+    "Goblins": [
+      10,
+      0
+    ],
+    "Elixir Golem": [
+      9,
+      0
+    ],
+    "Elixir Collector": [
+      9,
+      0
+    ],
+    "Dark Prince": [
+      10,
+      0
+    ],
+    "Lava Hound": [
+      9,
+      0
+    ],
+    "Tombstone": [
+      10,
+      0
+    ],
+    "Electro Wizard": [
+      10,
+      0
+    ],
+    "Bomb Tower": [
+      10,
+      0
+    ],
+    "Lightning": [
+      10,
+      0
+    ],
+    "Electro Giant": [
+      9,
+      0
+    ],
+    "Spear Goblins": [
+      10,
+      0
+    ],
+    "Mirror": [
+      10,
+      0
+    ],
+    "Magic Archer": [
+      10,
+      0
+    ],
+    "Goblin Hut": [
+      9,
+      0
+    ],
+    "Elite Barbarians": [
+      11,
+      0
+    ],
+    "Skeleton Barrel": [
+      10,
+      1
+    ],
+    "Royal Delivery": [
+      9,
+      0
+    ],
+    "Ice Wizard": [
+      11,
+      0
+    ],
+    "Cannon": [
+      10,
+      0
+    ],
+    "Poison": [
+      10,
+      0
+    ],
+    "Witch": [
+      10,
+      0
+    ],
+    "Fisherman": [
+      10,
+      0
+    ],
+    "Furnace": [
+      9,
+      0
+    ],
+    "Mega Minion": [
+      10,
+      0
+    ],
+    "Goblin Barrel": [
+      11,
+      0
+    ],
+    "Inferno Tower": [
+      10,
+      0
+    ],
+    "Golem": [
+      10,
+      0
+    ],
+    "Skeleton Dragons": [
+      10,
+      0
+    ],
+    "Clone": [
+      10,
+      0
+    ],
+    "Guards": [
+      10,
+      0
+    ],
+    "Hunter": [
+      10,
+      0
+    ],
+    "Heal Spirit": [
+      10,
+      0
+    ],
+    "Royal Ghost": [
+      10,
+      0
+    ],
+    "Three Musketeers": [
+      10,
+      0
+    ],
+    "Minions": [
+      11,
+      0
+    ],
+    "Executioner": [
+      10,
+      0
+    ],
+    "Zappies": [
+      10,
+      0
+    ],
+    "Electro Spirit": [
+      9,
+      0
+    ],
+    "Goblin Cage": [
+      10,
+      0
+    ],
+    "Royal Hogs": [
+      10,
+      0
+    ],
+    "Flying Machine": [
+      10,
+      0
+    ],
+    "Giant": [
+      9,
+      0
+    ],
+    "Giant Snowball": [
+      10,
+      0
+    ],
+    "Graveyard": [
+      11,
+      0
+    ],
+    "Night Witch": [
+      10,
+      0
+    ],
+    "Bowler": [
+      10,
+      0
+    ],
+    "Freeze": [
+      10,
+      0
+    ],
+    "Baby Dragon": [
+      10,
+      0
+    ],
+    "Giant Skeleton": [
+      10,
+      0
+    ],
+    "Sparky": [
+      10,
+      0
+    ],
+    "Electro Dragon": [
+      10,
+      0
+    ],
+    "Battle Healer": [
+      9,
+      0
+    ],
+    "Princess": [
+      10,
+      0
+    ],
+    "Tornado": [
+      9,
+      0
+    ],
+    "P.E.K.K.A": [
+      12,
+      0
+    ],
+    "Goblin Gang": [
+      10,
+      0
+    ],
+    "Inferno Dragon": [
+      10,
+      0
+    ],
+    "Fire Spirit": [
+      10,
+      0
+    ],
+    "Earthquake": [
+      10,
+      0
+    ],
+    "Firecracker": [
+      10,
+      0
+    ],
+    "Rage": [
+      10,
+      0
+    ],
+    "Bomber": [
+      10,
+      0
+    ],
+    "Royal Recruits": [
+      10,
+      0
+    ],
+    "Ice Spirit": [
+      10,
+      0
+    ],
+    "X-Bow": [
+      10,
+      0
+    ],
+    "Archers": [
+      11,
+      0
+    ],
+    "Tesla": [
+      10,
+      0
+    ],
+    "Rocket": [
+      10,
+      0
+    ],
+    "Knight": [
+      10,
+      0
+    ],
+    "Mega Knight": [
+      10,
+      0
+    ],
+    "Miner": [
+      10,
+      0
+    ],
+    "Barbarian Barrel": [
+      10,
+      0
+    ],
+    "Zap": [
+      10,
+      0
+    ],
+    "Wall Breakers": [
+      11,
+      0
+    ],
+    "Bandit": [
+      10,
+      0
+    ],
+    "Mother Witch": [
+      9,
+      0
+    ],
+    "Arrows": [
+      10,
+      0
+    ],
+    "Minion Horde": [
+      10,
+      0
+    ],
+    "Skeleton Army": [
+      10,
+      0
+    ],
+    "Goblin Drill": [
+      7,
+      0
+    ],
+    "Wizard": [
+      10,
+      0
+    ],
+    "Valkyrie": [
+      10,
+      0
+    ],
+    "Balloon": [
+      13,
+      0
+    ],
+    "Lumberjack": [
+      10,
+      0
+    ],
+    "The Log": [
+      13,
+      0
+    ],
+    "Ice Golem": [
+      13,
+      0
+    ],
+    "Bats": [
+      14,
+      0
+    ],
+    "Musketeer": [
+      14,
+      0
+    ],
+    "Mini P.E.K.K.A": [
+      13,
+      0
+    ],
+    "Skeletons": [
+      14,
+      0
+    ],
+    "Hog Rider": [
+      14,
+      0
+    ],
+    "Fireball": [
+      13,
+      0
+    ],
+    "Goblin Curse": [
+      7,
+      0
+    ],
+    "Phoenix": [
+      9,
+      0
+    ],
+    "Void": [
+      6,
+      0
+    ],
+    "Minion Giant": [
+      3,
+      0
+    ],
+    "Barbarian King": [
+      11,
+      0
+    ],
+    "Berserker": [
+      1,
+      0
+    ],
+    "Suspicious Bush": [
+      3,
+      0
+    ],
+    "Vines": [
+      6,
+      0
+    ],
+    "Skeleton King": [
+      11,
+      0
+    ],
+    "Goblin Demolisher": [
+      3,
+      0
+    ],
+    "Rune Giant": [
+      6,
       0
     ]
   }
