@@ -24703,5 +24703,71 @@
     "months": 1,
     "approx": false,
     "at": "2026-12-30T22:02:56+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PJ82CJY0C",
+    "name": "Destroyee",
+    "cards": [
+      {
+        "name": "Knight",
+        "level": 14
+      },
+      {
+        "name": "Dart Goblin",
+        "level": 14
+      },
+      {
+        "name": "P.E.K.K.A",
+        "level": 14
+      },
+      {
+        "name": "Goblin Gang",
+        "level": 13
+      },
+      {
+        "name": "Cannon",
+        "level": 13
+      },
+      {
+        "name": "Goblin Barrel",
+        "level": 13
+      },
+      {
+        "name": "Skeleton Army",
+        "level": 12
+      }
+    ],
+    "at": "2026-12-31T02:37:01+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PLV8R8LC2",
+    "name": "Epiales",
+    "cards": [
+      {
+        "name": "Skeletons",
+        "level": 15
+      },
+      {
+        "name": "The Log",
+        "level": 14
+      },
+      {
+        "name": "Fireball",
+        "level": 14
+      }
+    ],
+    "at": "2026-12-31T02:37:01+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#PLV8R8LC2",
+    "name": "Epiales",
+    "cards": [
+      "Musketeer",
+      "Skeletons"
+    ],
+    "at": "2026-12-31T02:37:01+00:00"
   }
 ]
