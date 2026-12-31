@@ -25035,5 +25035,267 @@
       }
     ],
     "at": "2026-12-31T10:44:51+00:00"
+  },
+  {
+    "type": "league",
+    "tag": "#8UCG80RYR",
+    "name": "Daisy Sprout",
+    "league": 3,
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "arena": "Little Prince's Tavern",
+    "raw": "Arena_L17",
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      "Goblin Cage"
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#222YY9YCC",
+    "name": "king abolfazl",
+    "cards": [
+      {
+        "name": "Rascals",
+        "level": 11
+      },
+      {
+        "name": "Elixir Collector",
+        "level": 11
+      },
+      {
+        "name": "Zappies",
+        "level": 11
+      },
+      {
+        "name": "Royal Delivery",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#22JLP29RV",
+    "name": "Kale",
+    "arena": "Lumberlove Cabin",
+    "raw": "Arena_L11",
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#8JVQ8UCCY",
+    "name": "King Sombra",
+    "arena": "Legendary Arena",
+    "raw": "Arena_L10",
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#8JVQ8UCCY",
+    "name": "King Sombra",
+    "cards": [
+      {
+        "name": "Giant",
+        "level": 14
+      },
+      {
+        "name": "Bowler",
+        "level": 14
+      },
+      {
+        "name": "Ram Rider",
+        "level": 13
+      },
+      {
+        "name": "Electro Wizard",
+        "level": 12
+      },
+      {
+        "name": "Little Prince",
+        "level": 12
+      },
+      {
+        "name": "Firecracker",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#8JVQ8UCCY",
+    "name": "King Sombra",
+    "cards": [
+      "Firecracker"
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#VJJUCQLVY",
+    "name": "Monkey D Luffy",
+    "cards": [
+      {
+        "name": "Mortar",
+        "level": 10
+      },
+      {
+        "name": "Minion Horde",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "cards": [
+      {
+        "name": "Barbarian Hut",
+        "level": 9
+      },
+      {
+        "name": "Mega Minion",
+        "level": 9
+      },
+      {
+        "name": "Battle Ram",
+        "level": 9
+      },
+      {
+        "name": "Electro Dragon",
+        "level": 9
+      },
+      {
+        "name": "Freeze",
+        "level": 9
+      },
+      {
+        "name": "Cannon Cart",
+        "level": 9
+      },
+      {
+        "name": "Cannon",
+        "level": 9
+      },
+      {
+        "name": "Tornado",
+        "level": 9
+      },
+      {
+        "name": "Heal Spirit",
+        "level": 9
+      },
+      {
+        "name": "Battle Healer",
+        "level": 9
+      },
+      {
+        "name": "Electro Giant",
+        "level": 9
+      },
+      {
+        "name": "X-Bow",
+        "level": 9
+      },
+      {
+        "name": "Elixir Collector",
+        "level": 9
+      },
+      {
+        "name": "Goblin Giant",
+        "level": 9
+      },
+      {
+        "name": "Wall Breakers",
+        "level": 9
+      },
+      {
+        "name": "Spear Goblins",
+        "level": 9
+      },
+      {
+        "name": "Skeleton Dragons",
+        "level": 9
+      },
+      {
+        "name": "Minion Giant",
+        "level": 9
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 9
+      },
+      {
+        "name": "Goblin Drill",
+        "level": 9
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#2PGGQVVYY",
+    "name": "KBAHT",
+    "cards": [
+      "Skeleton Barrel"
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#82RGRG8",
+    "name": "iontly",
+    "cards": [
+      {
+        "name": "Princess",
+        "level": 15
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "arena",
+    "tag": "#PLV8R8LC2",
+    "name": "Epiales",
+    "arena": "Silent Sanctuary",
+    "raw": "Arena_L4",
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#PLV8R8LC2",
+    "name": "Epiales",
+    "cards": [
+      {
+        "name": "Bats",
+        "level": 15
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#228RGGVQV2",
+    "name": "Infamous",
+    "cards": [
+      {
+        "name": "Miner",
+        "level": 11
+      }
+    ],
+    "at": "2026-12-31T18:40:46+00:00"
   }
 ]
