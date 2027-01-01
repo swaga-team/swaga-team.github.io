@@ -25297,5 +25297,83 @@
       }
     ],
     "at": "2026-12-31T18:40:46+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#CGPUY8P2",
+    "name": "BIG BOY",
+    "cards": [
+      {
+        "name": "Tornado",
+        "level": 15
+      },
+      {
+        "name": "Goblin Hut",
+        "level": 15
+      },
+      {
+        "name": "Goblin Demolisher",
+        "level": 15
+      },
+      {
+        "name": "Vines",
+        "level": 14
+      },
+      {
+        "name": "Minion Giant",
+        "level": 14
+      },
+      {
+        "name": "Barbarian King",
+        "level": 12
+      }
+    ],
+    "at": "2027-01-01T00:28:00+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      {
+        "name": "Elixir Golem",
+        "level": 11
+      }
+    ],
+    "at": "2027-01-01T00:28:00+00:00"
+  },
+  {
+    "type": "joined",
+    "tag": "#82CYJRUPC",
+    "name": "артём/ка",
+    "at": "2027-01-01T00:28:00+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#V0QL9LC9Q",
+    "name": "Lucas",
+    "cards": [
+      {
+        "name": "Goblins",
+        "level": 8
+      },
+      {
+        "name": "Mega Minion",
+        "level": 8
+      }
+    ],
+    "at": "2027-01-01T00:28:00+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9VCGV2YQV",
+    "name": "Faafih",
+    "cards": [
+      {
+        "name": "Hog Rider",
+        "level": 16
+      }
+    ],
+    "at": "2027-01-01T00:28:00+00:00"
   }
 ]
