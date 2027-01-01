@@ -1780,13 +1780,13 @@
   {
     "date": "2027-01-01",
     "score": {
-      "trophies": 125671,
+      "trophies": 125711,
       "war": 2395
     },
     "global": {
       "trophies": {
         "rank": null,
-        "cutoff": 139932
+        "cutoff": 139937
       },
       "war": {
         "rank": null,
@@ -1796,11 +1796,11 @@
     "local": {
       "trophies": {
         "rank": null,
-        "cutoff": 134740
+        "cutoff": 134751
       },
       "war": {
         "rank": null,
-        "cutoff": 2662
+        "cutoff": 2663
       }
     }
   }
