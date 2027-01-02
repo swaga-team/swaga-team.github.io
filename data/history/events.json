@@ -25726,5 +25726,50 @@
       }
     ],
     "at": "2027-01-01T22:42:24+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      {
+        "name": "Goblin Drill",
+        "level": 13
+      }
+    ],
+    "at": "2027-01-02T03:25:45+00:00"
+  },
+  {
+    "type": "evolution",
+    "tag": "#YQ2VLPJ0L",
+    "name": "arch1tector",
+    "cards": [
+      "Electro Wizard"
+    ],
+    "at": "2027-01-02T03:25:45+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#28YQVQJYV",
+    "name": "Nastya",
+    "cards": [
+      {
+        "name": "Rascals",
+        "level": 15
+      }
+    ],
+    "at": "2027-01-02T03:25:45+00:00"
+  },
+  {
+    "type": "cards",
+    "tag": "#9RJPRQLL2",
+    "name": "Morj",
+    "cards": [
+      {
+        "name": "Goblins",
+        "level": 12
+      }
+    ],
+    "at": "2027-01-02T03:25:45+00:00"
   }
 ]
